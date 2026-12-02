@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01T18:42:06+00:00",
- "lastTradingDay": "2026-12-01",
+ "updatedAt": "2026-12-02T18:39:28+00:00",
+ "lastTradingDay": "2026-12-02",
  "firstDate": "2010-01-04",
  "universeAsOf": "2026-06-01",
  "benchmark": {
@@ -107,6 +107,12 @@
    "name": "Hexagon B",
    "sector": "it",
    "news": "\"Hexagon\" (aktie OR Octave OR rapport OR AB)"
+  },
+  {
+   "ticker": "INDU-C.ST",
+   "name": "Industrivärden C",
+   "sector": "finans",
+   "news": "\"Industrivärden\""
   },
   {
    "ticker": "INVE-B.ST",
