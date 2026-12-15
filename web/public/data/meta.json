@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T08:29:41+00:00",
- "lastTradingDay": "2026-12-10",
+ "updatedAt": "2026-12-15T13:04:39+00:00",
+ "lastTradingDay": "2026-12-15",
  "firstDate": "2010-01-04",
  "universeAsOf": "2026-06-01",
  "benchmark": {
@@ -125,12 +125,6 @@
    "name": "Lifco B",
    "sector": "industri",
    "news": "\"Lifco\""
-  },
-  {
-   "ticker": "NIBE-B.ST",
-   "name": "Nibe B",
-   "sector": "industri",
-   "news": "\"Nibe\""
   },
   {
    "ticker": "NDA-SE.ST",
