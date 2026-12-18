@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T20:50:52+00:00",
- "lastTradingDay": "2026-12-17",
+ "updatedAt": "2026-12-18T20:52:55+00:00",
+ "lastTradingDay": "2026-12-18",
  "firstDate": "2010-01-04",
  "universeAsOf": "2026-06-01",
  "benchmark": {
@@ -18,6 +18,12 @@
   "telekom": "Telekom & kommunikation"
  },
  "stocks": [
+  {
+   "ticker": "ABB.ST",
+   "name": "ABB",
+   "sector": "industri",
+   "news": "\"ABB\" (aktie OR koncernen OR order OR rapport)"
+  },
   {
    "ticker": "ADDT-B.ST",
    "name": "Addtech B",
