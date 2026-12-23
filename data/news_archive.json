@@ -1,9 +1,72 @@
 [
 {
+"t": "2026-12-23T19:45+00:00",
+"title": "Grön stängning på Stockholmsbörsen",
+"source": "EFN",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyekdFVjVsN1cyblU5aWMzOFdzb1VBNXRvakRPZXpKMDJlRmFicWhyZDg2N3gtal9aXzB6Y2dMNkpyZTZwYmJRTlZ1WGx3SVF1UmpzOEhRd0pwWXZZdzlR?oc=5",
+"kind": "borsen"
+},
+{
+"t": "2026-12-23T17:49+00:00",
+"title": "Börsen idag: Saab på rekordnivå inför julledigheten – OMXS30 upp 1,4 procent",
+"source": "Finanstid",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWl9KVFVzYk9TelR3TTlNeG9PZGJrNVJZZVJkTDBvRXFZbGZBeFdtVTFtQWN5Znc1SF8yeVduVngwcTU3dFB6Rnc2OWdncm8yMlZSRzZzRjVkTHprRUE?oc=5",
+"kind": "borsen"
+},
+{
+"t": "2026-12-23T16:30+00:00",
+"title": "Stockholmsbörsen tar julledigt på rekordnivå",
+"source": "DI",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tTnB3NUpqU0x2OHFXYnVEYXplcDU4QjZPM29yVkdZTTlRMmRaNEZ4SU5YT2NJMTM4TTcxM1lHZnE1eW02VHM5VUV3UU5kNVlMZXUtcUNVeTFuUi0zSnQ1N3pnbmFiM0VHeThlMlhvU0tyS2Y0Q05B?oc=5",
+"kind": "borsen"
+},
+{
+"t": "2026-12-23T13:34+00:00",
+"title": "PCE-inflationen i linje med förväntningarna",
+"source": "DI",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JRkJ6QTVxcDlIbHl1RGtBaWVWMVZhaVVQLUJXQjAzT0JvazZPTEN2S2VoMC1DZ2Z2VzlfdEdTVE5Zb1JnTHlKSk55ektHcWhzMkdMcDRhQXNsWUlIWEFPSVdzUjBPMm1hYjVYb01Fd0dEdkF2R1E?oc=5",
+"kind": "makro"
+},
+{
+"t": "2026-12-23T13:31+00:00",
+"title": "Inflationen steg i USA",
+"source": "Svenska Dagbladet",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LZEU1MEoydDBwYUFsMU52QXFaZHlmWE1LdjNOaExMRkJhY0FoVjdmMXd1ZGtnc1lfbktOS0hwajZvemtwLUhVaHRuZjRrUVRsYmF6clU1S1M2d0ZqZExvcW05YW01RTc3V1pJZl9oZmgtU28?oc=5",
+"kind": "makro"
+},
+{
+"t": "2026-12-23T08:01+00:00",
+"title": "Stockholmsbörsen på ny rekordnivå – Nibe vänder upp",
+"source": "DI",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zcklsSDFUZTZ3OGtzMHo5UEloVDRLa3dwaGFfblNieUczOXMxTFFZcUUwamo3ZlJGUEF6bkd1bi1LOVIzUTUwYzRaQ0hXTjBWWXZoTXBXa0V0WFdaeDRKaFd2UVloblBIUlo0akxldExYVnQ1Yzk4cHVMeHJVZw?oc=5",
+"kind": "borsen"
+},
+{
+"t": "2026-12-23T08:01+00:00",
+"title": "Stockholmsbörsen öppnar uppåt – Nibe vänder upp",
+"source": "Dagens industri",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMMlFldWVIdUp4aU1aU2NnR3dnU043SnZfQmxndlZ0RGZiOXlQcm0teGVTNUdfSjFIakZocWowR1lEVG5IbVoxX3pHRkRBdkt4c09TdTdpOFZ2bTZuekYyT1A0LXNndjA2OTE3VnA5eGRUN2gtY051ag?oc=5",
+"kind": "borsen"
+},
+{
+"t": "2026-12-22T23:04+00:00",
+"title": "Stockholmsbörsen öppnar uppåt – Nibe backar",
+"source": "Privata Affärer",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjh3eXFtY19hOGY1UHp1U0EydldyNzUxVk1KamM3V0pZcVZMOHhCeEFNMlhCREpQN3BQSDRjcjlaYXhWbS16QjBmc3UzYVZseWdJelctVzNRM3JJZVNKc19NTi05YjBiNjZvRGQ0aUpxdmtiWjJ5WTFvenVIM1gwTzR3Nm8xbkVXY2tUeS1qbU1IV0k2T3FYRmRXZWF6LWs?oc=5",
+"kind": "borsen"
+},
+{
 "t": "2026-12-22T20:13+00:00",
 "title": "Stockholmsbörsen steg fjärde dagen i rad",
 "source": "EFN",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Nc2RQQmxMNmU4clllWjk1TDNIZklJeV91MjRvV0dnTjhQbzRLeUdxdjc5SExLN1BHNjg5RFhNSXlMSkpwQ2RyX2VFR0w1Y1AxcHZKbWktWkVNVWpfelJGODVwdEpCal8w?oc=5",
+"kind": "borsen"
+},
+{
+"t": "2026-12-22T16:50+00:00",
+"title": "Börsen idag: SKF Vertevo steg 5,2 procent – OMXS30 upp 0,48 procent",
+"source": "Finanstid",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81NVlDRHIwaFhyV1Z2TDYxc3UyNWxhaEtlXzV5RERRVDNlX1liTXVDZmF0MEhNVDZmNGZZaGVWR21NcDJ6Rjl5RUJqVW84MFdpRlh1b043ODdyVllsWmc?oc=5",
 "kind": "borsen"
 },
 {
@@ -54,6 +117,13 @@
 "source": "Affärsvärlden",
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BR0RTYTFWLTBEWldlOHZuSEwwbXBVVzl5UUxlVlZUeF9GQWsxeUo0UlNHczc1SmxhWFR6ME9EWldYNFA5OWxfWnJFRU4zb0ZmRDVEUUh4Y3AzMUdMSm8xd2lIbVVBU2FQaElDdlVIWUlEZngxamFUanVaYWY?oc=5",
 "kind": "makro"
+},
+{
+"t": "2026-12-22T08:03+00:00",
+"title": "Stockholmsbörsen öppnar uppåt – rally i Medivir",
+"source": "Dagens industri",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5YU5JZ3NJbzBoQVl0V29VVWNmUENtU0NONFN5MEtJZkJvZFFubW45c3FSZmxDZWdieHJIeUJOVVh6REdDMGdqN1pDQmhzdHFQM1pFa3dXbjF4cWpuMG5TNHdQMnFXbmhBZUtsZlZIZVZMNkZtM2ExQw?oc=5",
+"kind": "borsen"
 },
 {
 "t": "2026-12-22T07:14+00:00",
@@ -235,6 +305,13 @@
 "title": "ECB höjer räntan – inflationen mer seglivad än väntat",
 "source": "Omni – Alla nyheter. Alla perspektiv.",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WNUl4cllqWGNiY2xJd2N3c1pUNHdEQWVmZzhIWmxQV3ZndTM1VHlCendjc0pwNEtCVy1URDVTUzdnQWk3NVpVbzBOY1lfV3ZOam1zREFOSVJpOFZkU2RlNmNpT2ZfcE5wT0d6dlVB?oc=5",
+"kind": "makro"
+},
+{
+"t": "2026-12-17T13:23+00:00",
+"title": "ECB höjer igen: ”Risk att grunden läggs för sänkning 2027”",
+"source": "EFN",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YNlBBNDBQcERYQUF1RDN6Tm1ycElWN1MwejhSeW1aRmN5RnJ6N2FoUjVhQnBMeWVXS0llbk00VGU5MldxWG1KNFBWUQ?oc=5",
 "kind": "makro"
 },
 {
