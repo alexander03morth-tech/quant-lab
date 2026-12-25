@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-24T22:39+01:00",
+ "generatedAt": "2026-12-25T22:42+01:00",
  "periods": {
   "day": {
    "label": "Dagen",
@@ -19,200 +19,200 @@
     "corr": 0.39677638082286437,
     "corrPct": 0.8461538461538461,
     "drawdown": 0.0,
-    "cycMinusDef": 0.0015627510883703764
+    "cycMinusDef": 0.0015969511133589916
    },
    "contrib": [
+    {
+     "ticker": "ASSA-B.ST",
+     "name": "Assa Abloy B",
+     "ret": 0.013646702047005466,
+     "c": 1.0068666677732414e-15
+    },
     {
      "ticker": "ADDT-B.ST",
      "name": "Addtech B",
      "ret": 0.004566210045662267,
-     "c": 3.100823055652725e-05
+     "c": 3.202887628702613e-05
     },
     {
      "ticker": "NIBE-B.ST",
      "name": "Nibe B",
      "ret": 0.005998080614203483,
-     "c": 3.621775592697749e-05
+     "c": 3.7409874835140684e-05
     },
     {
      "ticker": "TEL2-B.ST",
      "name": "Tele2 B",
      "ret": 0.00528789659224449,
-     "c": 4.4888361923307135e-05
+     "c": 4.636587657421867e-05
     },
     {
      "ticker": "EVO.ST",
      "name": "Evolution",
      "ret": 0.006862962143015405,
-     "c": 7.937157204790902e-05
+     "c": 8.181073156260339e-05
     },
     {
      "ticker": "SCA-B.ST",
      "name": "SCA B",
      "ret": 0.016361886429258732,
-     "c": 8.668136468450385e-05
+     "c": 8.953450925906364e-05
     },
     {
      "ticker": "SHB-A.ST",
      "name": "Handelsbanken A",
      "ret": 0.0041296060991105055,
-     "c": 9.346443498346639e-05
+     "c": 9.654084646542642e-05
     },
     {
      "ticker": "LIFCO-B.ST",
      "name": "Lifco B",
      "ret": 0.009646302250803762,
-     "c": 9.827267079353282e-05
+     "c": 0.0001015073468801703
     },
     {
      "ticker": "BOL.ST",
      "name": "Boliden",
      "ret": 0.013083690503045364,
-     "c": 0.00011918285668262188
+     "c": 0.00012310579816101496
     },
     {
      "ticker": "SKF-B.ST",
      "name": "SKF B",
      "ret": 0.013582966226138193,
-     "c": 0.00012197952658885658
+     "c": 0.0001259945213430472
     },
     {
      "ticker": "SKA-B.ST",
      "name": "Skanska B",
      "ret": 0.01256897608828944,
-     "c": 0.00012269611916115994
+     "c": 0.0001267347007868457
     },
     {
      "ticker": "ESSITY-B.ST",
      "name": "Essity B",
      "ret": 0.008943928448572391,
-     "c": 0.00012602847214032486
+     "c": 0.00013017673921982906
     },
     {
      "ticker": "HM-B.ST",
      "name": "H&M B",
      "ret": 0.008977700550246048,
-     "c": 0.00017833112249561085
+     "c": 0.00018420094787821085
     },
     {
      "ticker": "TELIA.ST",
      "name": "Telia",
      "ret": 0.012112036336108911,
-     "c": 0.00018193391477507165
+     "c": 0.0001879223272067199
     },
     {
      "ticker": "ALFA.ST",
      "name": "Alfa Laval",
      "ret": 0.01482030381622823,
-     "c": 0.00023969099044743737
+     "c": 0.0002475804953191601
     },
     {
      "ticker": "INDU-C.ST",
      "name": "Industrivärden C",
      "ret": 0.015544041450777257,
-     "c": 0.00026317212785418275
+     "c": 0.0002718345218012031
     },
     {
      "ticker": "HEXA-B.ST",
      "name": "Hexagon B",
      "ret": 0.013071895424836555,
-     "c": 0.0002719515138486468
+     "c": 0.00028090288406650975
     },
     {
      "ticker": "EQT.ST",
      "name": "EQT",
      "ret": 0.010458839406207954,
-     "c": 0.0002787730922568698
+     "c": 0.0002879489968887466
     },
     {
      "ticker": "SWED-A.ST",
      "name": "Swedbank A",
      "ret": 0.009405185561769391,
-     "c": 0.00029978014609965124
+     "c": 0.00030964750456266197
     },
     {
      "ticker": "SEB-A.ST",
      "name": "SEB A",
      "ret": 0.012260912211868646,
-     "c": 0.0003514069404457608
+     "c": 0.0003629736111972507
     },
     {
      "ticker": "EPI-A.ST",
      "name": "Epiroc A",
      "ret": 0.017394993635978073,
-     "c": 0.00036043604660743086
+     "c": 0.0003722999132481646
     },
     {
      "ticker": "NDA-SE.ST",
      "name": "Nordea",
      "ret": 0.008422234699607012,
-     "c": 0.00036668532061894497
-    },
-    {
-     "ticker": "ASSA-B.ST",
-     "name": "Assa Abloy B",
-     "ret": 0.013646702047005466,
-     "c": 0.000434296682900194
+     "c": 0.0003787548840931999
     },
     {
      "ticker": "SAND.ST",
      "name": "Sandvik",
      "ret": 0.015674891146589154,
-     "c": 0.0004914271909111167
+     "c": 0.0005076026725575179
     },
     {
      "ticker": "SAAB-B.ST",
      "name": "Saab B",
      "ret": 0.02349129202106104,
-     "c": 0.0006857107027160084
+     "c": 0.000708281087691979
     },
     {
      "ticker": "ERIC-B.ST",
      "name": "Ericsson B",
      "ret": 0.028271773825809365,
-     "c": 0.0007366568088016526
+     "c": 0.0007603881164766245
     },
     {
      "ticker": "VOLV-B.ST",
      "name": "Volvo B",
      "ret": 0.014942528735632177,
-     "c": 0.0007665813669149284
+     "c": 0.0007918136354184601
     },
     {
      "ticker": "INVE-B.ST",
      "name": "Investor B",
      "ret": 0.01271387832699622,
-     "c": 0.0011856826050847698
+     "c": 0.0012247097235912727
     },
     {
      "ticker": "ATCO-A.ST",
      "name": "Atlas Copco A",
      "ret": 0.017420696827873172,
-     "c": 0.0011881858960778122
+     "c": 0.0012272954112002585
     },
     {
      "ticker": "ABB.ST",
      "name": "ABB",
      "ret": 0.013802950975725814,
-     "c": 0.0015139588862872497
+     "c": 0.0015637913225697076
     },
     {
      "ticker": "AZN.ST",
      "name": "AstraZeneca",
      "ret": 0.013079019073569453,
-     "c": 0.002693548585233261
+     "c": 0.0027822075900867617
     }
    ],
    "sectors": [
     {
      "id": "it",
      "name": "Informationsteknik",
-     "ret": 0.021523610251639333
+     "ret": 0.02152106482340831
     },
     {
      "id": "industri",
      "name": "Industri",
-     "ret": 0.015218194337048279
+     "ret": 0.015353953508607866
     },
     {
      "id": "material",
@@ -242,7 +242,7 @@
     {
      "id": "sallanskop",
      "name": "Sällanköpsvaror",
-     "ret": 0.008199521424128763
+     "ret": 0.008200562352523635
     }
    ],
    "global": [
@@ -369,7 +369,7 @@
      "id": "varfor",
      "title": "Varför?",
      "bullets": [
-      "**Största bidragen till indexet** kom från AstraZeneca (+1,3 %), ABB (+1,4 %), Atlas Copco A (+1,7 %). De tre flyttade index ungefär 0,54 procentenheter av totalt 1,37. Stora bolag väger tyngst i indexet.",
+      "**Största bidragen till indexet** kom från AstraZeneca (+1,3 %), ABB (+1,4 %), Atlas Copco A (+1,7 %). De tre flyttade index ungefär 0,56 procentenheter av totalt 1,37. Stora bolag väger tyngst i indexet.",
       "**Sektorer:** bäst gick informationsteknik (+2,2 %), sämst sällanköpsvaror (+0,8 %).",
       "**Omvärlden** samma period: S&P 500 −0,4 % (gårdagens handel i USA), Euro Stoxx 50 +1,1 %, dollarn steg 0,1 % mot kronan (svagare krona), oljan −3,5 %, USA:s 10-årsränta +0 punkter.",
       "**Teman i nyheterna:** räntor och inflation.",
@@ -427,200 +427,200 @@
     "corr": 0.39677638082286437,
     "corrPct": 0.8461538461538461,
     "drawdown": 0.0,
-    "cycMinusDef": 0.026047796928453423
+    "cycMinusDef": 0.02634642037536363
    },
    "contrib": [
     {
      "ticker": "NIBE-B.ST",
      "name": "Nibe B",
      "ret": -0.00047675804529212495,
-     "c": -2.8787719991165962e-06
-    },
-    {
-     "ticker": "ESSITY-B.ST",
-     "name": "Essity B",
-     "ret": 0.00034106412005474596,
-     "c": 4.805918361214633e-06
-    },
-    {
-     "ticker": "SCA-B.ST",
-     "name": "SCA B",
-     "ret": 0.002849002849002913,
-     "c": 1.5093336334372793e-05
-    },
-    {
-     "ticker": "EVO.ST",
-     "name": "Evolution",
-     "ret": 0.020875420875420936,
-     "c": 0.000241428546087811
-    },
-    {
-     "ticker": "TEL2-B.ST",
-     "name": "Tele2 B",
-     "ret": 0.039805530233971265,
-     "c": 0.0003379046879079046
-    },
-    {
-     "ticker": "HEXA-B.ST",
-     "name": "Hexagon B",
-     "ret": 0.017823639774859235,
-     "c": 0.0003708081851585444
-    },
-    {
-     "ticker": "AZN.ST",
-     "name": "AstraZeneca",
-     "ret": 0.0018862840204796338,
-     "c": 0.00038846932068311473
-    },
-    {
-     "ticker": "BOL.ST",
-     "name": "Boliden",
-     "ret": 0.04905395935529078,
-     "c": 0.0004468457126982613
-    },
-    {
-     "ticker": "SKA-B.ST",
-     "name": "Skanska B",
-     "ret": 0.05057251908396965,
-     "c": 0.0004936799771294054
-    },
-    {
-     "ticker": "ADDT-B.ST",
-     "name": "Addtech B",
-     "ret": 0.07579462102689494,
-     "c": 0.0005147063013404793
-    },
-    {
-     "ticker": "LIFCO-B.ST",
-     "name": "Lifco B",
-     "ret": 0.06009453072248494,
-     "c": 0.0006122190535436029
-    },
-    {
-     "ticker": "HM-B.ST",
-     "name": "H&M B",
-     "ret": 0.031074282332050895,
-     "c": 0.0006172528943247377
-    },
-    {
-     "ticker": "SKF-B.ST",
-     "name": "SKF B",
-     "ret": 0.0743190661478601,
-     "c": 0.0006674097803318546
-    },
-    {
-     "ticker": "TELIA.ST",
-     "name": "Telia",
-     "ret": 0.04453124999999991,
-     "c": 0.0006689002920321607
-    },
-    {
-     "ticker": "ALFA.ST",
-     "name": "Alfa Laval",
-     "ret": 0.05427251732101612,
-     "c": 0.0008777575407398601
-    },
-    {
-     "ticker": "SHB-A.ST",
-     "name": "Handelsbanken A",
-     "ret": 0.04392338177014543,
-     "c": 0.0009941079030743353
-    },
-    {
-     "ticker": "INDU-C.ST",
-     "name": "Industrivärden C",
-     "ret": 0.060688055662929896,
-     "c": 0.0010274937052067445
-    },
-    {
-     "ticker": "EPI-A.ST",
-     "name": "Epiroc A",
-     "ret": 0.05731922398589062,
-     "c": 0.0011876931328879206
-    },
-    {
-     "ticker": "EQT.ST",
-     "name": "EQT",
-     "ret": 0.051246051246051305,
-     "c": 0.0013659278641697204
+     "c": -2.973527691306829e-06
     },
     {
      "ticker": "ASSA-B.ST",
      "name": "Assa Abloy B",
      "ret": 0.04344432882414173,
-     "c": 0.0013825851721654785
+     "c": 3.2053639367327686e-15
+    },
+    {
+     "ticker": "ESSITY-B.ST",
+     "name": "Essity B",
+     "ret": 0.00034106412005474596,
+     "c": 4.964106686329086e-06
+    },
+    {
+     "ticker": "SCA-B.ST",
+     "name": "SCA B",
+     "ret": 0.002849002849002913,
+     "c": 1.5590138280571508e-05
+    },
+    {
+     "ticker": "EVO.ST",
+     "name": "Evolution",
+     "ret": 0.020875420875420936,
+     "c": 0.00024884786159479704
+    },
+    {
+     "ticker": "TEL2-B.ST",
+     "name": "Tele2 B",
+     "ret": 0.039805530233971265,
+     "c": 0.00034902692774032743
+    },
+    {
+     "ticker": "HEXA-B.ST",
+     "name": "Hexagon B",
+     "ret": 0.017823639774859235,
+     "c": 0.00038301345402502084
+    },
+    {
+     "ticker": "AZN.ST",
+     "name": "AstraZeneca",
+     "ret": 0.0018862840204796338,
+     "c": 0.0004012559114194751
+    },
+    {
+     "ticker": "BOL.ST",
+     "name": "Boliden",
+     "ret": 0.04905395935529078,
+     "c": 0.0004615537808682847
+    },
+    {
+     "ticker": "SKA-B.ST",
+     "name": "Skanska B",
+     "ret": 0.05057251908396965,
+     "c": 0.0005099296099477425
+    },
+    {
+     "ticker": "ADDT-B.ST",
+     "name": "Addtech B",
+     "ret": 0.07579462102689494,
+     "c": 0.0005316480222802265
+    },
+    {
+     "ticker": "LIFCO-B.ST",
+     "name": "Lifco B",
+     "ret": 0.06009453072248494,
+     "c": 0.0006323704376088832
+    },
+    {
+     "ticker": "HM-B.ST",
+     "name": "H&M B",
+     "ret": 0.031074282332050895,
+     "c": 0.0006375699688537776
+    },
+    {
+     "ticker": "SKF-B.ST",
+     "name": "SKF B",
+     "ret": 0.0743190661478601,
+     "c": 0.0006893777846508082
+    },
+    {
+     "ticker": "TELIA.ST",
+     "name": "Telia",
+     "ret": 0.04453124999999991,
+     "c": 0.0006909173570158434
+    },
+    {
+     "ticker": "ALFA.ST",
+     "name": "Alfa Laval",
+     "ret": 0.05427251732101612,
+     "c": 0.0009066492082194398
+    },
+    {
+     "ticker": "SHB-A.ST",
+     "name": "Handelsbanken A",
+     "ret": 0.04392338177014543,
+     "c": 0.0010268292795836578
+    },
+    {
+     "ticker": "INDU-C.ST",
+     "name": "Industrivärden C",
+     "ret": 0.060688055662929896,
+     "c": 0.001061313985968072
+    },
+    {
+     "ticker": "EPI-A.ST",
+     "name": "Epiroc A",
+     "ret": 0.05731922398589062,
+     "c": 0.0012267864285538906
+    },
+    {
+     "ticker": "EQT.ST",
+     "name": "EQT",
+     "ret": 0.051246051246051305,
+     "c": 0.0014108878124709564
     },
     {
      "ticker": "SWED-A.ST",
      "name": "Swedbank A",
      "ret": 0.043626806833114484,
-     "c": 0.0013905574154171056
+     "c": 0.0014363280531989593
     },
     {
      "ticker": "SEB-A.ST",
      "name": "SEB A",
      "ret": 0.04931367564819533,
-     "c": 0.001413366932428746
+     "c": 0.0014598883526878597
     },
     {
      "ticker": "NDA-SE.ST",
      "name": "Nordea",
      "ret": 0.036951501154734556,
-     "c": 0.001608785973265194
+     "c": 0.0016617396731516247
     },
     {
      "ticker": "SAND.ST",
      "name": "Sandvik",
      "ret": 0.058058663441185265,
-     "c": 0.0018202107827181998
+     "c": 0.0018801235971757236
     },
     {
      "ticker": "ERIC-B.ST",
      "name": "Ericsson B",
      "ret": 0.07688634192932176,
-     "c": 0.0020033708402965905
+     "c": 0.0020679091832944444
     },
     {
      "ticker": "SAAB-B.ST",
      "name": "Saab B",
      "ret": 0.07076271186440675,
-     "c": 0.0020655632238162917
+     "c": 0.0021335518915869462
     },
     {
      "ticker": "VOLV-B.ST",
      "name": "Volvo B",
      "ret": 0.06674720628208997,
-     "c": 0.0034242640944342462
+     "c": 0.0035369748317242594
     },
     {
      "ticker": "ATCO-A.ST",
      "name": "Atlas Copco A",
      "ret": 0.06650313436903788,
-     "c": 0.0045358740286341025
+     "c": 0.004685173759006226
     },
     {
      "ticker": "INVE-B.ST",
      "name": "Investor B",
      "ret": 0.05105438401775797,
-     "c": 0.004761276888629414
+     "c": 0.004917995825533721
     },
     {
      "ticker": "ABB.ST",
      "name": "ABB",
      "ret": 0.04848634014275155,
-     "c": 0.005318161721486872
+     "c": 0.005493210699055685
     }
    ],
    "sectors": [
     {
      "id": "industri",
      "name": "Industri",
-     "ret": 0.0572131861602666
+     "ret": 0.058402659807142404
     },
     {
      "id": "it",
      "name": "Informationsteknik",
-     "ret": 0.050664765364255994
+     "ret": 0.05065487450424393
     },
     {
      "id": "finans",
@@ -640,7 +640,7 @@
     {
      "id": "sallanskop",
      "name": "Sällanköpsvaror",
-     "ret": 0.027321316448149977
+     "ret": 0.027326336588915038
     },
     {
      "id": "halsovard",
@@ -777,13 +777,13 @@
      "id": "varfor",
      "title": "Varför?",
      "bullets": [
-      "**Största bidragen till indexet** kom från ABB (+4,8 %), Investor B (+5,1 %), Atlas Copco A (+6,7 %). De tre flyttade index ungefär 1,46 procentenheter av totalt 4,79. Stora bolag väger tyngst i indexet.",
-      "**Sektorer:** bäst gick industri (+5,7 %), sämst dagligvaror (+0,0 %).",
+      "**Största bidragen till indexet** kom från ABB (+4,8 %), Investor B (+5,1 %), Atlas Copco A (+6,7 %). De tre flyttade index ungefär 1,51 procentenheter av totalt 4,79. Stora bolag väger tyngst i indexet.",
+      "**Sektorer:** bäst gick industri (+5,8 %), sämst dagligvaror (+0,0 %).",
       "**Riskaptit:** konjunkturkänsliga sektorer (industri, råvaror, banker) gick bättre än defensiva (hälsovård, dagligvaror, telekom) med 2,6 procentenheter. Det mönstret brukar betyda att investerarna vågar ta mer risk.",
       "**Omvärlden** samma period: S&P 500 +5,8 %, Euro Stoxx 50 +4,9 %, dollarn föll 0,3 % mot kronan (starkare krona), oljan +5,2 %, USA:s 10-årsränta +13 punkter.",
       "**Teman i nyheterna:** räntor och inflation, AI och teknik.",
       "Ericsson B (+7,7 %) – i nyheterna under perioden: ”Ericsson tecknar nya avtal med molnjättar – växer inom AI” (nyteknik).",
-      "Addtech B (+7,6 %) – i nyheterna under perioden: ”Boozt och Addtech får köpråd” (EFN)."
+      "Addtech B (+7,6 %) – i nyheterna under perioden: ”SEB ser köpläge i Addtech: ”Attraktiv uppsida”” (EFN)."
      ],
      "explain": "Börsen rör sig av många skäl samtidigt, och ingen vet exakt varför. Här visas det som syns i datan: vilka bolag som flyttade index mest, vilka branscher som drog och vad som hände i omvärlden. Nyheter visas som \"i nyheterna\" – att två saker händer samtidigt betyder inte att den ena orsakade den andra."
     },
@@ -837,200 +837,200 @@
     "corr": 0.39677638082286437,
     "corrPct": 0.8461538461538461,
     "drawdown": 0.0,
-    "cycMinusDef": -0.007501580729006021
+    "cycMinusDef": -0.006531031585486787
    },
    "contrib": [
     {
      "ticker": "AZN.ST",
      "name": "AstraZeneca",
      "ret": -0.005084292213005104,
-     "c": -0.0010470806732690908
+     "c": -0.0010815456652882832
     },
     {
      "ticker": "SEB-A.ST",
      "name": "SEB A",
      "ret": -0.03596450256889294,
-     "c": -0.0010307696192583887
+     "c": -0.0010646977277683587
     },
     {
      "ticker": "NDA-SE.ST",
      "name": "Nordea",
      "ret": -0.02205281786005997,
-     "c": -0.0009601305206971501
+     "c": -0.00099173352090333
     },
     {
      "ticker": "SWED-A.ST",
      "name": "Swedbank A",
      "ret": -0.029095354523227313,
-     "c": -0.0009273830455029671
+     "c": -0.0009579081521905011
     },
     {
      "ticker": "HM-B.ST",
      "name": "H&M B",
      "ret": -0.040484714954558076,
-     "c": -0.0008041797140987641
+     "c": -0.0008306495441089753
     },
     {
      "ticker": "SCA-B.ST",
      "name": "SCA B",
      "ret": -0.05461056401074316,
-     "c": -0.00028931371911839675
+     "c": -0.0002988365718221214
     },
     {
      "ticker": "NIBE-B.ST",
      "name": "Nibe B",
      "ret": -0.04791099000908261,
-     "c": -0.00028929730258372684
+     "c": -0.00029881961493201294
     },
     {
      "ticker": "SHB-A.ST",
      "name": "Handelsbanken A",
      "ret": -0.009401441554371615,
-     "c": -0.00021278068702453056
+     "c": -0.00021978443073535924
     },
     {
      "ticker": "BOL.ST",
      "name": "Boliden",
      "ret": -0.002443358507330018,
-     "c": -2.2257209977230594e-05
-    },
-    {
-     "ticker": "ESSITY-B.ST",
-     "name": "Essity B",
-     "ret": 0.012077294685990392,
-     "c": 0.00017018058738012208
-    },
-    {
-     "ticker": "EQT.ST",
-     "name": "EQT",
-     "ret": 0.009518121103074595,
-     "c": 0.0002536988999758924
-    },
-    {
-     "ticker": "EVO.ST",
-     "name": "Evolution",
-     "ret": 0.0395428571428571,
-     "c": 0.0004573212949875675
-    },
-    {
-     "ticker": "TEL2-B.ST",
-     "name": "Tele2 B",
-     "ret": 0.06108527131782937,
-     "c": 0.0005185460266223296
-    },
-    {
-     "ticker": "ALFA.ST",
-     "name": "Alfa Laval",
-     "ret": 0.038286580742987075,
-     "c": 0.0006192145972799557
-    },
-    {
-     "ticker": "ADDT-B.ST",
-     "name": "Addtech B",
-     "ret": 0.10137672090112626,
-     "c": 0.0006884292889139125
-    },
-    {
-     "ticker": "TELIA.ST",
-     "name": "Telia",
-     "ret": 0.05900990099009884,
-     "c": 0.000886382933447098
-    },
-    {
-     "ticker": "SKF-B.ST",
-     "name": "SKF B",
-     "ret": 0.11303986061403037,
-     "c": 0.0010151353138783453
-    },
-    {
-     "ticker": "SKA-B.ST",
-     "name": "Skanska B",
-     "ret": 0.10653266331658284,
-     "c": 0.0010399529970484718
-    },
-    {
-     "ticker": "LIFCO-B.ST",
-     "name": "Lifco B",
-     "ret": 0.11189801699716728,
-     "c": 0.0011399722609661638
-    },
-    {
-     "ticker": "INDU-C.ST",
-     "name": "Industrivärden C",
-     "ret": 0.07819253438113938,
-     "c": 0.0013238574871637912
+     "c": -2.2989813093511774e-05
     },
     {
      "ticker": "ASSA-B.ST",
      "name": "Assa Abloy B",
      "ret": 0.041818181818181976,
-     "c": 0.0013308341888023315
+     "c": 3.0853852626501604e-15
+    },
+    {
+     "ticker": "ESSITY-B.ST",
+     "name": "Essity B",
+     "ret": 0.012077294685990392,
+     "c": 0.00017578213531774695
+    },
+    {
+     "ticker": "EQT.ST",
+     "name": "EQT",
+     "ret": 0.009518121103074595,
+     "c": 0.0002620494796266925
+    },
+    {
+     "ticker": "EVO.ST",
+     "name": "Evolution",
+     "ret": 0.0395428571428571,
+     "c": 0.000471375188077501
+    },
+    {
+     "ticker": "TEL2-B.ST",
+     "name": "Tele2 B",
+     "ret": 0.06108527131782937,
+     "c": 0.0005356141333359464
+    },
+    {
+     "ticker": "ALFA.ST",
+     "name": "Alfa Laval",
+     "ret": 0.038286580742987075,
+     "c": 0.000639596241883128
+    },
+    {
+     "ticker": "ADDT-B.ST",
+     "name": "Addtech B",
+     "ret": 0.10137672090112626,
+     "c": 0.0007110891570156882
+    },
+    {
+     "ticker": "TELIA.ST",
+     "name": "Telia",
+     "ret": 0.05900990099009884,
+     "c": 0.0009155585084596945
+    },
+    {
+     "ticker": "SKF-B.ST",
+     "name": "SKF B",
+     "ret": 0.11303986061403037,
+     "c": 0.0010485488142746287
+    },
+    {
+     "ticker": "SKA-B.ST",
+     "name": "Skanska B",
+     "ret": 0.10653266331658284,
+     "c": 0.0010741833793471997
+    },
+    {
+     "ticker": "LIFCO-B.ST",
+     "name": "Lifco B",
+     "ret": 0.11189801699716728,
+     "c": 0.0011774948090174373
+    },
+    {
+     "ticker": "INDU-C.ST",
+     "name": "Industrivärden C",
+     "ret": 0.07819253438113938,
+     "c": 0.0013674326756802561
     },
     {
      "ticker": "EPI-A.ST",
      "name": "Epiroc A",
      "ret": 0.0767849124382578,
-     "c": 0.0015910353781964598
+     "c": 0.0016434048116237743
     },
     {
      "ticker": "HEXA-B.ST",
      "name": "Hexagon B",
      "ret": 0.07692307692307687,
-     "c": 0.0016003300622631953
+     "c": 0.00165300543316062
     },
     {
      "ticker": "ERIC-B.ST",
      "name": "Ericsson B",
      "ret": 0.08674698795180724,
-     "c": 0.002260302438448229
+     "c": 0.002333117800994816
     },
     {
      "ticker": "SAND.ST",
      "name": "Sandvik",
      "ret": 0.08227652335292279,
-     "c": 0.0025794705922444583
+     "c": 0.002664374683824992
     },
     {
      "ticker": "INVE-B.ST",
      "name": "Investor B",
      "ret": 0.029223523729018153,
-     "c": 0.0027253543610846554
+     "c": 0.0028150602631246543
     },
     {
      "ticker": "ATCO-A.ST",
      "name": "Atlas Copco A",
      "ret": 0.07029540481400431,
-     "c": 0.004794527416689876
+     "c": 0.004952340805257262
     },
     {
      "ticker": "ABB.ST",
      "name": "ABB",
      "ret": 0.06075697211155373,
-     "c": 0.006664050172601335
+     "c": 0.006883399494843267
     },
     {
      "ticker": "SAAB-B.ST",
      "name": "Saab B",
      "ret": 0.23509286412512242,
-     "c": 0.006862359589171526
+     "c": 0.007088236328673565
     },
     {
      "ticker": "VOLV-B.ST",
      "name": "Volvo B",
      "ret": 0.13386837881219904,
-     "c": 0.0068677133992608224
+     "c": 0.00709376636111775
     }
    ],
    "sectors": [
     {
      "id": "industri",
      "name": "Industri",
-     "ret": 0.08721287258742269
+     "ret": 0.09113446078170383
     },
     {
      "id": "it",
      "name": "Informationsteknik",
-     "ret": 0.08238554789214711
+     "ret": 0.08238390274342869
     },
     {
      "id": "telekom",
@@ -1055,7 +1055,7 @@
     {
      "id": "sallanskop",
      "name": "Sällanköpsvaror",
-     "ret": -0.011036256503563234
+     "ret": -0.011075648123767438
     },
     {
      "id": "material",
@@ -1187,8 +1187,8 @@
      "id": "varfor",
      "title": "Varför?",
      "bullets": [
-      "**Största bidragen till indexet** kom från Volvo B (+13,4 %), Saab B (+23,5 %), ABB (+6,1 %). De tre flyttade index ungefär 2,04 procentenheter av totalt 4,69. Stora bolag väger tyngst i indexet.",
-      "**Sektorer:** bäst gick industri (+8,7 %), sämst råvaror & material (−2,2 %).",
+      "**Största bidragen till indexet** kom från Volvo B (+13,4 %), Saab B (+23,5 %), ABB (+6,1 %). De tre flyttade index ungefär 2,11 procentenheter av totalt 4,69. Stora bolag väger tyngst i indexet.",
+      "**Sektorer:** bäst gick industri (+9,1 %), sämst råvaror & material (−2,2 %).",
       "**Omvärlden** samma period: S&P 500 +2,5 %, Euro Stoxx 50 +4,0 %, dollarn steg 2,3 % mot kronan (svagare krona), oljan −0,8 %, USA:s 10-årsränta +12 punkter.",
       "**Teman i nyheterna:** räntor och inflation, AI och teknik, olja och energi.",
       "Saab B (+23,5 %) – i nyheterna under perioden: ”Saabs miljardorder från Brasilien: Finansieringen inte klar” (Affärsvärlden).",

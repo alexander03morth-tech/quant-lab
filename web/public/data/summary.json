@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-24T22:39+01:00",
+ "generatedAt": "2026-12-25T22:41+01:00",
  "headline": "Stockholmsbörsen steg 1,4 % – informationsteknik drog uppåt",
  "index": {
   "level": 3364.9099,
@@ -79,12 +79,12 @@
    "name": "Saab B",
    "sector": "Industri",
    "ret": 0.02349129202106104,
-   "abn": 0.013945690167843536,
-   "beta": 0.697013149427581,
+   "abn": 0.013945690321368498,
+   "beta": 0.697013138217296,
    "volRatio": 1.0036029538108793,
-   "sigma": 0.9579670610467778,
+   "sigma": 0.9579669207410172,
    "news": {
-    "t": "2026-12-23T15:10+00:00",
+    "t": "2026-12-23T10:24+00:00",
     "title": "Saabs miljardorder från Brasilien: Finansieringen inte klar",
     "source": "Affärsvärlden",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQU9iVmhUVVYyeUJ6WVdZUkxLVEg5MGVkd2U2Tl9xaWd4QWpjSlNxZDVHQ2ZDWFZnZWR2VmRheWFZMHgycll2MU16TV8ySnJqM2ZROFZXWWt4MXkzbmJYM0xtSjc5U0NVaXd1NndnRzFUYWRWaXBaaGJjZkE5Nlk1VzdNZ1Zya2UtZDVEbXduREI0QVF5SC1lZFN5bw?oc=5"
@@ -95,10 +95,10 @@
    "name": "Atlas Copco A",
    "sector": "Industri",
    "ret": 0.017420696827873172,
-   "abn": -0.004847383907255701,
-   "beta": 1.625999630360464,
+   "abn": -0.004847399903074305,
+   "beta": 1.6260007983639146,
    "volRatio": 0.5096659425131038,
-   "sigma": 0.8837484416128099,
+   "sigma": 0.8837480333190517,
    "news": null
   },
   {
@@ -183,10 +183,10 @@
    "name": "Assa Abloy B",
    "sector": "Industri",
    "ret": 0.013646702047005466,
-   "abn": 0.0011131406981339607,
-   "beta": 0.9151918552287089,
+   "abn": 0.001113145261843482,
+   "beta": 0.9151915219898419,
    "volRatio": 0.8358029325046367,
-   "sigma": 1.0108847536678216,
+   "sigma": 1.0108850943311887,
    "news": null
   },
   {
@@ -194,10 +194,10 @@
    "name": "SKF B",
    "sector": "Industri",
    "ret": 0.013582966226138193,
-   "abn": -0.004738883969340978,
-   "beta": 1.337848645320017,
+   "abn": -0.004738863167243784,
+   "beta": 1.337847126365476,
    "volRatio": 0.453721004272681,
-   "sigma": 0.7306773990448556,
+   "sigma": 0.7306778499070529,
    "news": {
     "t": "2026-12-22T17:05+00:00",
     "title": "SKF förvärvar indiskt smörjbolag",
@@ -221,10 +221,10 @@
    "name": "AstraZeneca",
    "sector": "Hälsovård",
    "ret": 0.013079019073569453,
-   "abn": 0.009802997232037324,
-   "beta": 0.2392128161714795,
+   "abn": 0.009802995698961675,
+   "beta": 0.2392129281155878,
    "volRatio": 0.6443297432932608,
-   "sigma": 0.7806587245482736,
+   "sigma": 0.7806586954580811,
    "news": null
   },
   {
@@ -335,10 +335,10 @@
    "name": "H&M B",
    "sector": "Sällanköpsvaror",
    "ret": 0.008977700550246048,
-   "abn": 0.00041975025178764974,
-   "beta": 0.6248955259078391,
+   "abn": 0.0004197555523288484,
+   "beta": 0.6248951388660401,
    "volRatio": 0.46124217187622607,
-   "sigma": 0.6124054753037093,
+   "sigma": 0.6124057700324105,
    "news": null
   },
   {
@@ -362,10 +362,10 @@
    "volRatio": 0.5182756908411071,
    "sigma": 0.6532855776644609,
    "news": {
-    "t": "2026-12-23T08:47+00:00",
-    "title": "AI hotar bankjobben på Wall Street – Nordea pekas ut i Norden",
-    "source": "Dagens PS",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcnRJM1N4YkdxOURkSDlKemd1aFlkbTlBRjl1WlZ2aDlEdndPRnV1UGFYZHdzQlc2V184OXdfYm96LW9SSmZFRWhVaVJHN3JaU0VUdExwWGtFMFBQZnF2dHRoR3N3cThfUzBvaEZ6bUlCLWU0U2pzVHVfWkNKOFBVRkgwZmFtUnFFRUlhVUhuZFFkR2ZTRmh6VGxBWHI?oc=5"
+    "t": "2026-12-23T16:29+00:00",
+    "title": "Nordea aktie (NDA SE)",
+    "source": "DI",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EdHEwZVdzZ2JCTEVDa3dzZ2N0M0M1TW1iN1VVZGVYbXh1OV9ZcXI4UWh1RjUzWXNTcElkMmRWUllGdGhKS2FFajdWaXI2dWIzbkZnbQ?oc=5"
    }
   },
   {
@@ -400,10 +400,10 @@
    "name": "Tele2 B",
    "sector": "Telekom & kommunikation",
    "ret": 0.00528789659224449,
-   "abn": 0.003683394037534077,
-   "beta": 0.11715965070828331,
+   "abn": 0.003683395094054267,
+   "beta": 0.11715957356192036,
    "volRatio": 0.9606888544754028,
-   "sigma": 0.4023035443173639,
+   "sigma": 0.40230338081007977,
    "news": null
   },
   {
@@ -417,9 +417,9 @@
    "sigma": 0.26218624343751046,
    "news": {
     "t": "2026-12-23T10:29+00:00",
-    "title": "Boozt och Addtech får köpråd",
+    "title": "SEB ser köpläge i Addtech: ”Attraktiv uppsida”",
     "source": "EFN",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPdDdOMVBETnJsTHNfMHZOdDBpVTNFcU9PdGpyREVETGtqTzRvTzNtaURGbVhYT29VZGRKLVNUTUdvLUFLWmhlQVVmTVN3dE5sUGhiVTR3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OekNvTUxoOHIwOEVMVjcyUkRIQTVTVmhDNU10WGI1cVpvWElRTzVTNWJmS1kyRF9zcTJIZHJsam9yQkduNDViaXd6Ynd2aHJzTnRUOXpJR3gwVEZpVmlQUDBSM0pURzQxMEE?oc=5"
    }
   },
   {
@@ -488,7 +488,7 @@
      "y": "NIBE-B.ST",
      "x": "SKA-B.ST",
      "z": 1.68,
-     "p": 0.02888,
+     "p": 0.02889,
      "hl": 23.0
     }
    ]
