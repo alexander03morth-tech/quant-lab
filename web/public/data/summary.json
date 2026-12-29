@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-25T22:41+01:00",
+ "generatedAt": "2026-12-29T01:51+01:00",
  "headline": "Stockholmsbörsen steg 1,4 % – informationsteknik drog uppåt",
  "index": {
   "level": 3364.9099,
@@ -68,10 +68,10 @@
    "name": "Ericsson B",
    "sector": "Informationsteknik",
    "ret": 0.028271773825809365,
-   "abn": 0.01838524505329251,
-   "beta": 0.7219073938554885,
+   "abn": 0.018385261601397765,
+   "beta": 0.7219061855244543,
    "volRatio": 0.8942921140651082,
-   "sigma": 1.4111233126239235,
+   "sigma": 1.4111234334499159,
    "news": null
   },
   {
@@ -79,15 +79,15 @@
    "name": "Saab B",
    "sector": "Industri",
    "ret": 0.02349129202106104,
-   "abn": 0.013945690321368498,
-   "beta": 0.697013138217296,
+   "abn": 0.013945690167843536,
+   "beta": 0.697013149427581,
    "volRatio": 1.0036029538108793,
-   "sigma": 0.9579669207410172,
+   "sigma": 0.9579670610467778,
    "news": {
-    "t": "2026-12-23T10:24+00:00",
-    "title": "Saabs miljardorder från Brasilien: Finansieringen inte klar",
+    "t": "2026-12-23T14:51+00:00",
+    "title": "Brasilien vill ha svenskt lån på 10 miljarder för Saab-affär",
     "source": "Affärsvärlden",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQU9iVmhUVVYyeUJ6WVdZUkxLVEg5MGVkd2U2Tl9xaWd4QWpjSlNxZDVHQ2ZDWFZnZWR2VmRheWFZMHgycll2MU16TV8ySnJqM2ZROFZXWWt4MXkzbmJYM0xtSjc5U0NVaXd1NndnRzFUYWRWaXBaaGJjZkE5Nlk1VzdNZ1Zya2UtZDVEbXduREI0QVF5SC1lZFN5bw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTG5kZThuTVp1NWljX2JIS1R3V3hFcE9WUEluS2xIbkRxdDRPVWhjaXIzeW0wUzFILW92QWoyVkxESjQyLVY2M01iRk1UdG5DTDR0X0xoWFNrZ3R0NlNRUGhENHp2WjlyUFhEVERrUkgyRFU0TmdETlE1Z0FMdGN2bzNmVHhsVWRTdldYNVAxS3p5RXdkQlViLVhVRXQ?oc=5"
    }
   },
   {
@@ -95,10 +95,10 @@
    "name": "Atlas Copco A",
    "sector": "Industri",
    "ret": 0.017420696827873172,
-   "abn": -0.004847399903074305,
-   "beta": 1.6260007983639146,
+   "abn": -0.004847383907255701,
+   "beta": 1.625999630360464,
    "volRatio": 0.5096659425131038,
-   "sigma": 0.8837480333190517,
+   "sigma": 0.8837484416128099,
    "news": null
   },
   {
@@ -106,10 +106,10 @@
    "name": "Epiroc A",
    "sector": "Industri",
    "ret": 0.017394993635978073,
-   "abn": -0.0035760835058823194,
-   "beta": 1.5312933380528464,
+   "abn": -0.003576073797318873,
+   "beta": 1.5312926291403557,
    "volRatio": 1.0569089514924759,
-   "sigma": 0.8355837291183257,
+   "sigma": 0.8355837978586594,
    "news": null
   },
   {
@@ -194,10 +194,10 @@
    "name": "SKF B",
    "sector": "Industri",
    "ret": 0.013582966226138193,
-   "abn": -0.004738863167243784,
-   "beta": 1.337847126365476,
+   "abn": -0.004738883969340978,
+   "beta": 1.337848645320017,
    "volRatio": 0.453721004272681,
-   "sigma": 0.7306778499070529,
+   "sigma": 0.7306773990448556,
    "news": {
     "t": "2026-12-22T17:05+00:00",
     "title": "SKF förvärvar indiskt smörjbolag",
@@ -243,10 +243,10 @@
    "name": "Investor B",
    "sector": "Finans",
    "ret": 0.01271387832699622,
-   "abn": -0.0003956635901323658,
-   "beta": 0.9572495521726302,
+   "abn": -0.0003956716690923859,
+   "beta": 0.957250142092622,
    "volRatio": 0.8865533142033206,
-   "sigma": 1.157314581751311,
+   "sigma": 1.1573137741363895,
    "news": null
   },
   {
@@ -259,10 +259,10 @@
    "volRatio": 0.850212306497792,
    "sigma": 0.8788166391568537,
    "news": {
-    "t": "2026-12-23T08:18+00:00",
-    "title": "Skanska får stort kontrakt i Malmö",
-    "source": "Byggvärlden",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zSjRla2MyOU5KaGpaWkRJSWxJZmxqZlRhZzRxRGlZUHhfZTBfWEloTndrelJRN3JhWF93d3VaQVRvOG1CSjlyWVFwS2RvamprSmg3Yk1GWTF6VjlrbU9lVTJ6eUV5bnIzc0hzTHNNZmxRYkFD?oc=5"
+    "t": "2026-12-23T12:07+00:00",
+    "title": "Skanska och Entra tecknar tioårigt hyresavtal i Oslo",
+    "source": "Börsvärlden",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0ctN0gwcUwybTltLWhIV3pfeno3aFBwMm5NZVdPdi1zSENoWGlQTl9aQUJVa0RqWUlsZUJOWDFoUDVZV1oxNVVLVmQ3R1JqZlJqbW4xTzJ2eTJWcGxOaENEVldyX2tkT3RFS3FjYm5JSXhrRmlnajNBODl4RFFpOW1tQUJvR3ZNQTZJSm9n?oc=5"
    }
   },
   {
@@ -281,10 +281,10 @@
    "name": "Telia",
    "sector": "Telekom & kommunikation",
    "ret": 0.012112036336108911,
-   "abn": 0.01177015297023222,
-   "beta": 0.024964083485871834,
+   "abn": 0.011770157686125887,
+   "beta": 0.024963739134625317,
    "volRatio": 0.9716553772900207,
-   "sigma": 0.9337719837721455,
+   "sigma": 0.9337720907713087,
    "news": null
   },
   {
@@ -292,16 +292,11 @@
    "name": "EQT",
    "sector": "Finans",
    "ret": 0.010458839406207954,
-   "abn": -0.004116204294940444,
-   "beta": 1.0642594641382213,
+   "abn": -0.004116213295001284,
+   "beta": 1.0642601213163487,
    "volRatio": 0.7185699061601019,
-   "sigma": 0.47703262660889095,
-   "news": {
-    "t": "2026-12-23T05:44+00:00",
-    "title": "Analytiker slaktar prognos för EQT – aktien pressas",
-    "source": "EFN",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzVlFWUHA3eXNwLU5YbFBLc080bWNpOXBGZEVMTHB5ZndGdzdJbGgzV0VmcnZGekE5bGVNNi1SaEw5NlpJU09kWnliOFNHMDVRQXNzNTExMEo2QVJsRHV3RmRTVml5OWhlaXlGbnIySjFVdw?oc=5"
-   }
+   "sigma": 0.4770324542517749,
+   "news": null
   },
   {
    "ticker": "LIFCO-B.ST",
@@ -362,10 +357,10 @@
    "volRatio": 0.5182756908411071,
    "sigma": 0.6532855776644609,
    "news": {
-    "t": "2026-12-23T16:29+00:00",
-    "title": "Nordea aktie (NDA SE)",
+    "t": "2026-12-23T15:59+00:00",
+    "title": "Nordea aktie (NDA DK)",
     "source": "DI",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EdHEwZVdzZ2JCTEVDa3dzZ2N0M0M1TW1iN1VVZGVYbXh1OV9ZcXI4UWh1RjUzWXNTcElkMmRWUllGdGhKS2FFajdWaXI2dWIzbkZnbQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10cmxodDIxRm5ua0lZLUlmUzVUSVp1WDhpcW9CZ25GaXlIemJ5aEswMTdSUVNXZGJtZW1JVlFsOGt3X2xKUFotUC1OamdlS19YQURBRQ?oc=5"
    }
   },
   {
@@ -400,10 +395,10 @@
    "name": "Tele2 B",
    "sector": "Telekom & kommunikation",
    "ret": 0.00528789659224449,
-   "abn": 0.003683395094054267,
-   "beta": 0.11715957356192036,
+   "abn": 0.003683394037534077,
+   "beta": 0.11715965070828331,
    "volRatio": 0.9606888544754028,
-   "sigma": 0.40230338081007977,
+   "sigma": 0.4023035443173639,
    "news": null
   },
   {
@@ -432,10 +427,10 @@
    "volRatio": 0.7117129946955775,
    "sigma": 0.37776801574772445,
    "news": {
-    "t": "2026-12-23T07:57+00:00",
-    "title": "Handelsbanken sänker Cloetta till behåll efter stark kursuppgång",
+    "t": "2026-12-23T08:05+00:00",
+    "title": "Handelsbanken ser fortsatt stark tillväxtpotential i Dynavox - upprepar köp",
     "source": "Börsvärlden",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXg3N2RFY2FsMGstM2hoc1QxTE5VT3BtYUQ2NEMweXZ5Wlg0Z2dfT0NjbWt4am1sbGZNVHlETDZHVWtMY3ZGdnZrVzB4SlVMTVFtbzF2b1V1ZnhDTXlhekViaklnQ296U2k0UGpNTTh2ZnREcFlzS0g0WGdpNDl0YVlpdDEya0wtd2IwX01sdXpIbWJXYk9NaUVqRDNaZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcExnOHQzbEQ4VzRPQTcweGptWmRJSkxXaG1IZll3QVo2REExaTZLckVkU21JeHdlaEh1d1I5V0lkZDl3TGRvaDZWWmVrcnQ2TjF0VEVNLXNnUjZtaElzY2VMb0pQLWZNcjRjWG1vdjBhNHdHcXNYVUdvenotbkVKcVdkeXJlU183TlRrTVdINGdVUmhNMmhTWmU0bjZTcVc5TVN5MUhUcGlNZw?oc=5"
    }
   }
  ],
@@ -449,7 +444,7 @@
   {
    "id": "movers",
    "title": "Vinnare och förlorare",
-   "text": "Bäst gick **Ericsson B** +2,8 %; **Saab B** +2,3 %. I nyheterna samma dag: ”Saabs miljardorder från Brasilien: Finansieringen inte klar” (Affärsvärlden); **Atlas Copco A** +1,7 %. Rensat för hur mycket aktien brukar följa börsen ([[beta|beta]]) stack Ericsson B ut mest, med en [[abnormal-return|bolagsspecifik rörelse]] på +1,8 %.",
+   "text": "Bäst gick **Ericsson B** +2,8 %; **Saab B** +2,3 %. I nyheterna samma dag: ”Brasilien vill ha svenskt lån på 10 miljarder för Saab-affär” (Affärsvärlden); **Atlas Copco A** +1,7 %. Rensat för hur mycket aktien brukar följa börsen ([[beta|beta]]) stack Ericsson B ut mest, med en [[abnormal-return|bolagsspecifik rörelse]] på +1,8 %.",
    "explain": "En aktie kan röra sig av två skäl: hela marknaden rör sig, eller något händer i just det bolaget (en rapport, en order, en vinstvarning). Den bolagsspecifika delen är den intressanta för en kvant – det är den som kan få två annars likadana aktier att glida isär. Hög volym betyder att många handlade, vilket ofta tyder på ny information snarare än slump."
   },
   {
