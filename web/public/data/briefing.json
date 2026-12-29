@@ -1,248 +1,242 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-29T01:51+01:00",
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T23:29+01:00",
  "periods": {
   "day": {
    "label": "Dagen",
-   "from": "2026-12-22",
-   "to": "2026-12-23",
+   "from": "2026-12-28",
+   "to": "2026-12-29",
    "days": 1,
-   "headline": "OMXS30 steg 1,4 % idag – informationsteknik ledde",
+   "headline": "OMXS30 stod nästan still idag",
    "stats": {
-    "ret": 0.01369500971546489,
-    "z": 1.3581268135012496,
-    "sigma": 0.01008374886595396,
-    "up": 30,
-    "total": 30,
-    "vol": 0.14869646559249652,
-    "volPct": 0.5301587301587302,
-    "corr": 0.39677638082286437,
-    "corrPct": 0.8461538461538461,
+    "ret": 0.0010113114503180753,
+    "z": 0.09997713298113894,
+    "sigma": 0.010115427599917903,
+    "up": 15,
+    "total": 29,
+    "vol": 0.1301540530848589,
+    "volPct": 0.3738095238095238,
+    "corr": 0.34793222765879916,
+    "corrPct": 0.6538461538461539,
     "drawdown": 0.0,
-    "cycMinusDef": 0.001558361614196058
+    "cycMinusDef": 0.005337022280015028
    },
    "contrib": [
     {
-     "ticker": "ADDT-B.ST",
-     "name": "Addtech B",
-     "ret": 0.004566210045662267,
-     "c": 3.086846902649527e-05
-    },
-    {
-     "ticker": "NIBE-B.ST",
-     "name": "Nibe B",
-     "ret": 0.005998080614203483,
-     "c": 3.587394165696666e-05
-    },
-    {
-     "ticker": "TEL2-B.ST",
-     "name": "Tele2 B",
-     "ret": 0.00528789659224449,
-     "c": 4.4307343229387296e-05
-    },
-    {
-     "ticker": "EVO.ST",
-     "name": "Evolution",
-     "ret": 0.006862962143015405,
-     "c": 7.948818625147591e-05
-    },
-    {
-     "ticker": "SCA-B.ST",
-     "name": "SCA B",
-     "ret": 0.016361886429258732,
-     "c": 8.674010787255243e-05
-    },
-    {
-     "ticker": "SHB-A.ST",
-     "name": "Handelsbanken A",
-     "ret": 0.0041296060991105055,
-     "c": 9.377903882721619e-05
-    },
-    {
-     "ticker": "LIFCO-B.ST",
-     "name": "Lifco B",
-     "ret": 0.009646302250803762,
-     "c": 9.776741624156853e-05
-    },
-    {
-     "ticker": "BOL.ST",
-     "name": "Boliden",
-     "ret": 0.013083690503045364,
-     "c": 0.00011954389746481628
-    },
-    {
-     "ticker": "SKF-B.ST",
-     "name": "SKF B",
-     "ret": 0.013582966226138193,
-     "c": 0.00012169361840545269
-    },
-    {
-     "ticker": "SKA-B.ST",
-     "name": "Skanska B",
-     "ret": 0.01256897608828944,
-     "c": 0.00012277175502761116
-    },
-    {
-     "ticker": "ESSITY-B.ST",
-     "name": "Essity B",
-     "ret": 0.008943928448572391,
-     "c": 0.0001261448351689547
-    },
-    {
-     "ticker": "HM-B.ST",
-     "name": "H&M B",
-     "ret": 0.008977700550246048,
-     "c": 0.00017880122157958945
-    },
-    {
-     "ticker": "TELIA.ST",
-     "name": "Telia",
-     "ret": 0.012112036336108911,
-     "c": 0.0001807752474837049
-    },
-    {
-     "ticker": "ALFA.ST",
-     "name": "Alfa Laval",
-     "ret": 0.01482030381622823,
-     "c": 0.00023869777051048894
-    },
-    {
-     "ticker": "INDU-C.ST",
-     "name": "Industrivärden C",
-     "ret": 0.015544041450777257,
-     "c": 0.0002625587992805953
-    },
-    {
-     "ticker": "HEXA-B.ST",
-     "name": "Hexagon B",
-     "ret": 0.013071895424836555,
-     "c": 0.00027047624849844525
-    },
-    {
-     "ticker": "EQT.ST",
-     "name": "EQT",
-     "ret": 0.010458839406207954,
-     "c": 0.00028020372556106503
-    },
-    {
-     "ticker": "SWED-A.ST",
-     "name": "Swedbank A",
-     "ret": 0.009405185561769391,
-     "c": 0.0003024120003041772
-    },
-    {
-     "ticker": "SEB-A.ST",
-     "name": "SEB A",
-     "ret": 0.012260912211868646,
-     "c": 0.0003520263969278673
-    },
-    {
-     "ticker": "EPI-A.ST",
-     "name": "Epiroc A",
-     "ret": 0.017394993635978073,
-     "c": 0.0003600085299708454
-    },
-    {
-     "ticker": "NDA-SE.ST",
-     "name": "Nordea",
-     "ret": 0.008422234699607012,
-     "c": 0.00036655696094093027
-    },
-    {
-     "ticker": "ASSA-B.ST",
-     "name": "Assa Abloy B",
-     "ret": 0.013646702047005466,
-     "c": 0.00043320152460969827
-    },
-    {
-     "ticker": "SAND.ST",
-     "name": "Sandvik",
-     "ret": 0.015674891146589154,
-     "c": 0.0004913094252846684
-    },
-    {
-     "ticker": "SAAB-B.ST",
-     "name": "Saab B",
-     "ret": 0.02349129202106104,
-     "c": 0.0006873923781856341
-    },
-    {
-     "ticker": "ERIC-B.ST",
-     "name": "Ericsson B",
-     "ret": 0.028271773825809365,
-     "c": 0.0007305643022629777
-    },
-    {
-     "ticker": "VOLV-B.ST",
-     "name": "Volvo B",
-     "ret": 0.014942528735632177,
-     "c": 0.0007620458981927094
-    },
-    {
-     "ticker": "INVE-B.ST",
-     "name": "Investor B",
-     "ret": 0.01271387832699622,
-     "c": 0.0011826927382776785
+     "ticker": "AZN.ST",
+     "name": "AstraZeneca",
+     "ret": -0.003468516542155853,
+     "c": -0.0007720666110934102
     },
     {
      "ticker": "ATCO-A.ST",
      "name": "Atlas Copco A",
-     "ret": 0.017420696827873172,
-     "c": 0.0011849464825012257
+     "ret": -0.0033163265306123124,
+     "c": -0.00024299084440231665
+    },
+    {
+     "ticker": "HM-B.ST",
+     "name": "H&M B",
+     "ret": -0.007124536905101175,
+     "c": -0.00015226456025720626
+    },
+    {
+     "ticker": "ESSITY-B.ST",
+     "name": "Essity B",
+     "ret": -0.009494743981010356,
+     "c": -0.0001433584511941367
+    },
+    {
+     "ticker": "SAND.ST",
+     "name": "Sandvik",
+     "ret": -0.0034149117814455954,
+     "c": -0.00011528864261609658
+    },
+    {
+     "ticker": "INDU-C.ST",
+     "name": "Industrivärden C",
+     "ret": -0.0029090909090909722,
+     "c": -5.295375473157661e-05
+    },
+    {
+     "ticker": "ALFA.ST",
+     "name": "Alfa Laval",
+     "ret": -0.0021897810218979297,
+     "c": -3.803486817456042e-05
+    },
+    {
+     "ticker": "NIBE-B.ST",
+     "name": "Nibe B",
+     "ret": -0.005273250239693161,
+     "c": -3.390712837513714e-05
+    },
+    {
+     "ticker": "INVE-B.ST",
+     "name": "Investor B",
+     "ret": -0.00023419203747077066,
+     "c": -2.3539994728253512e-05
+    },
+    {
+     "ticker": "TEL2-B.ST",
+     "name": "Tele2 B",
+     "ret": -0.0023577954612438168,
+     "c": -2.1301773067860915e-05
+    },
+    {
+     "ticker": "SKF-B.ST",
+     "name": "SKF B",
+     "ret": -0.0018070112034694885,
+     "c": -1.7465885728070023e-05
+    },
+    {
+     "ticker": "BOL.ST",
+     "name": "Boliden",
+     "ret": -0.0006629834254143763,
+     "c": -6.54265290200846e-06
+    },
+    {
+     "ticker": "ASSA-B.ST",
+     "name": "Assa Abloy B",
+     "ret": -0.0027369992535455356,
+     "c": -2.1034605927083166e-16
+    },
+    {
+     "ticker": "HEXA-B.ST",
+     "name": "Hexagon B",
+     "ret": 0.0,
+     "c": 0.0
+    },
+    {
+     "ticker": "SKA-B.ST",
+     "name": "Skanska B",
+     "ret": 0.000301204819277201,
+     "c": 3.180777847822687e-06
+    },
+    {
+     "ticker": "TELIA.ST",
+     "name": "Telia",
+     "ret": 0.00112401648557503,
+     "c": 1.8151996181902417e-05
+    },
+    {
+     "ticker": "SCA-B.ST",
+     "name": "SCA B",
+     "ret": 0.004710315591144543,
+     "c": 2.711561643381002e-05
+    },
+    {
+     "ticker": "ERIC-B.ST",
+     "name": "Ericsson B",
+     "ret": 0.0013345195729537185,
+     "c": 3.731739325839497e-05
+    },
+    {
+     "ticker": "ADDT-B.ST",
+     "name": "Addtech B",
+     "ret": 0.005113636363636376,
+     "c": 3.755313917859965e-05
+    },
+    {
+     "ticker": "LIFCO-B.ST",
+     "name": "Lifco B",
+     "ret": 0.005736137667303964,
+     "c": 6.319445419523454e-05
+    },
+    {
+     "ticker": "EVO.ST",
+     "name": "Evolution",
+     "ret": 0.005670665212649917,
+     "c": 7.138760763122898e-05
+    },
+    {
+     "ticker": "EQT.ST",
+     "name": "EQT",
+     "ret": 0.0029761904761906877,
+     "c": 8.643383939223448e-05
+    },
+    {
+     "ticker": "EPI-A.ST",
+     "name": "Epiroc A",
+     "ret": 0.005403158769742289,
+     "c": 0.00012151181341351148
+    },
+    {
+     "ticker": "VOLV-B.ST",
+     "name": "Volvo B",
+     "ret": 0.0025517436915225566,
+     "c": 0.00014100773172708
+    },
+    {
+     "ticker": "SWED-A.ST",
+     "name": "Swedbank A",
+     "ret": 0.005467196819085585,
+     "c": 0.00019103210726209832
+    },
+    {
+     "ticker": "SHB-A.ST",
+     "name": "Handelsbanken A",
+     "ret": 0.00910232266164468,
+     "c": 0.00022543772870801067
+    },
+    {
+     "ticker": "SEB-A.ST",
+     "name": "SEB A",
+     "ret": 0.008184882041405883,
+     "c": 0.0002560631671877161
+    },
+    {
+     "ticker": "SAAB-B.ST",
+     "name": "Saab B",
+     "ret": 0.010479434110558072,
+     "c": 0.0003348923200260885
     },
     {
      "ticker": "ABB.ST",
      "name": "ABB",
-     "ret": 0.013802950975725814,
-     "c": 0.0015166295132274423
-    },
-    {
-     "ticker": "AZN.ST",
-     "name": "AstraZeneca",
-     "ret": 0.013079019073569453,
-     "c": 0.002703043855122683
+     "ret": 0.004897388059701413,
+     "c": 0.0005844345228864601
     }
    ],
    "sectors": [
     {
-     "id": "it",
-     "name": "Informationsteknik",
-     "ret": 0.02151285699200534
+     "id": "finans",
+     "name": "Finans",
+     "ret": 0.0028584798405289205
     },
     {
      "id": "industri",
      "name": "Industri",
-     "ret": 0.01522133018998955
+     "ret": 0.002103323572501316
     },
     {
      "id": "material",
      "name": "Råvaror & material",
-     "ret": 0.014287362021526645
+     "ret": 0.0013166572932969834
     },
     {
-     "id": "halsovard",
-     "name": "Hälsovård",
-     "ret": 0.013079019073569452
-    },
-    {
-     "id": "finans",
-     "name": "Finans",
-     "ret": 0.01076649438887933
+     "id": "it",
+     "name": "Informationsteknik",
+     "ret": 0.0007415087979393645
     },
     {
      "id": "telekom",
      "name": "Telekom & kommunikation",
-     "ret": 0.009658428133341522
-    },
-    {
-     "id": "dagligvaror",
-     "name": "Dagligvaror",
-     "ret": 0.008943928448572391
+     "ret": -0.00012507134857368227
     },
     {
      "id": "sallanskop",
      "name": "Sällanköpsvaror",
-     "ret": 0.00820009406369986
+     "ret": -0.0023814807485869624
+    },
+    {
+     "id": "halsovard",
+     "name": "Hälsovård",
+     "ret": -0.003468516542155853
+    },
+    {
+     "id": "dagligvaror",
+     "name": "Dagligvaror",
+     "ret": -0.009494743981010356
     }
    ],
    "global": [
@@ -250,111 +244,111 @@
      "ticker": "^GSPC",
      "label": "S&P 500",
      "desc": "USA:s storbolagsindex",
-     "level": 7318.06982421875,
-     "chg": -0.004230460538379943,
+     "level": 7418.97021484375,
+     "chg": -0.0016094836924291922,
      "isRate": false
     },
     {
      "ticker": "^STOXX50E",
      "label": "Euro Stoxx 50",
      "desc": "Europas storbolagsindex",
-     "level": 6241.5,
-     "chg": 0.01109183289677218,
+     "level": 6296.8798828125,
+     "chg": 0.000991909560575266,
      "isRate": false
     },
     {
      "ticker": "^VIX",
      "label": "VIX",
      "desc": "\"rädsloindex\" – förväntade svängningar i USA",
-     "level": 17.350000381469727,
-     "chg": 0.02058825773351325,
+     "level": 15.430000305175781,
+     "chg": 0.04116063582407503,
      "isRate": false
     },
     {
      "ticker": "SEK=X",
      "label": "USD/SEK",
      "desc": "kronor per dollar",
-     "level": 10.507089614868164,
-     "chg": 0.0008400984208729589,
+     "level": 10.556090354919434,
+     "chg": 0.006431732096904508,
      "isRate": false
     },
     {
      "ticker": "EURSEK=X",
      "label": "EUR/SEK",
      "desc": "kronor per euro",
-     "level": 11.246159553527832,
-     "chg": 0.0005569371983733529,
+     "level": 11.217809677124023,
+     "chg": 1.5132775653681207e-05,
      "isRate": false
     },
     {
      "ticker": "BZ=F",
      "label": "Brentolja",
      "desc": "dollar per fat",
-     "level": 90.6500015258789,
-     "chg": -0.03461128804246394,
+     "level": 86.91999816894531,
+     "chg": -0.03582921023031127,
      "isRate": false
     },
     {
      "ticker": "^TNX",
      "label": "USA 10 år",
      "desc": "amerikansk 10-årsränta, %",
-     "level": 5.011000156402588,
-     "chg": 0.0009999275207519531,
+     "level": 5.035999774932861,
+     "chg": 0.007999897003173828,
      "isRate": true
     },
     {
      "ticker": "GC=F",
      "label": "Guld",
      "desc": "dollar per uns",
-     "level": 3618.60009765625,
-     "chg": 0.003132550293895253,
+     "level": 3556.199951171875,
+     "chg": -0.013016609367828225,
      "isRate": false
     }
    ],
    "baseRates": {
     "n": 852,
-    "bucket": 4,
-    "hit": 0.48708920187793425,
-    "median": -0.0002410651850707768,
-    "p10": -0.012822727691200108,
-    "p90": 0.012287526860758579,
-    "allHit": 0.5295774647887324,
-    "allMedian": 0.0006838128838362323
+    "bucket": 2,
+    "hit": 0.5352112676056338,
+    "median": 0.0007651373240720183,
+    "p10": -0.01090676346011712,
+    "p90": 0.01130670122742574,
+    "allHit": 0.5297982167996246,
+    "allMedian": 0.0006892920830008364
    },
    "news": [
     {
-     "t": "2026-12-23T21:40+00:00",
-     "title": "Börsen idag – OMXS30, vinnare och förlorare",
-     "source": "Finanstid",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GcXZsWVFMTFJZcnM4WGhyQkZGYlVEQlpNVDZHeHFoWDJXSmRCX0VhaXZQSHlMVGZmQ2xLZDFYMkNDNHRvUmNF?oc=5",
-     "kind": "borsen"
-    },
-    {
-     "t": "2026-12-23T19:45+00:00",
-     "title": "Grön stängning på Stockholmsbörsen",
+     "t": "2026-12-29T20:03+00:00",
+     "title": "Stockholmsbörsen förlänger uppgångssviten",
      "source": "EFN",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyekdFVjVsN1cyblU5aWMzOFdzb1VBNXRvakRPZXpKMDJlRmFicWhyZDg2N3gtal9aXzB6Y2dMNkpyZTZwYmJRTlZ1WGx3SVF1UmpzOEhRd0pwWXZZdzlR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VEh5NGdBRUs1eVFoNUF4dUprZ3k4Z3BDOXVtQjJPeG1peUVLWjhtM3dxRE5hTXJxNXpJdmFScmJNdUlvc2MwT254VU9xc1pZbmVfSl8yazBWZG12czVsc2pRVE9YcVk?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T17:49+00:00",
-     "title": "Börsen idag: Saab på rekordnivå inför julledigheten – OMXS30 upp 1,4 procent",
+     "t": "2026-12-29T17:38+00:00",
+     "title": "Börsen idag: Sjunde raka uppgången gav nytt rekord – OMXS30 upp 0,1 procent",
      "source": "Finanstid",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWl9KVFVzYk9TelR3TTlNeG9PZGJrNVJZZVJkTDBvRXFZbGZBeFdtVTFtQWN5Znc1SF8yeVduVngwcTU3dFB6Rnc2OWdncm8yMlZSRzZzRjVkTHprRUE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXNrMFdoUnIwbW10Tk9IVjRlcGQxamJrdTNnZ09JUFRKUkE3aUNDeGYyLTVERDVvQTBKRnNhNThiQWYxTkFIVVJUWHJYN2dVTnBYd1ZVc1JnQ2ozdWNjXzhqUkpOeWtZRnNlVG5SWkpMWnNsRC01U2c4SDBPZWJxX1FuNmE?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T16:30+00:00",
-     "title": "Stockholmsbörsen tar julledigt på rekordnivå",
-     "source": "DI",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tTnB3NUpqU0x2OHFXYnVEYXplcDU4QjZPM29yVkdZTTlRMmRaNEZ4SU5YT2NJMTM4TTcxM1lHZnE1eW02VHM5VUV3UU5kNVlMZXUtcUNVeTFuUi0zSnQ1N3pnbmFiM0VHeThlMlhvU0tyS2Y0Q05B?oc=5",
+     "t": "2026-12-29T16:35+00:00",
+     "title": "Stockholmsbörsen inleder uppåt – mot sjunde raka plusdagen",
+     "source": "EFN",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBWTFKS2hxU1N2STVTQ0F0VGExZlJoakhGRU9sSWlYOFZuOGdQb19ObjBYTWRoU1Z3blhOeDBYd3hHX0NpcmFnTDZ3OHNMZkVWVlpPMk1NeElKLTlGcDdneFZ3WjlpSE0zWFpheS1YaHJMU0xOZWxhMTZsQQ?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T13:34+00:00",
-     "title": "PCE-inflationen i linje med förväntningarna",
-     "source": "DI",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JRkJ6QTVxcDlIbHl1RGtBaWVWMVZhaVVQLUJXQjAzT0JvazZPTEN2S2VoMC1DZ2Z2VzlfdEdTVE5Zb1JnTHlKSk55ektHcWhzMkdMcDRhQXNsWUlIWEFPSVdzUjBPMm1hYjVYb01Fd0dEdkF2R1E?oc=5",
+     "t": "2026-12-29T13:57+00:00",
+     "title": "Fyra utmaningar för Riksbanken 2027",
+     "source": "Dagens Nyheter",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10cnloWE1oVWVHVFdUbFdjTFFaUi1scDVHM3h1Q1Z2Ync5cmF3ZHRPZUhhT09KMG9BTUR3cV9hdGZibEVrdU1iNXdMRW1iNmhNcXhUd1M0Vy11VXdELUNid0dRMW15YWEwNXVidDludw?oc=5",
+     "kind": "makro"
+    },
+    {
+     "t": "2026-12-29T13:57+00:00",
+     "title": "Riksbanken utsätts för ständiga cyberhot: ”Attacker hela tiden”",
+     "source": "Dagens Nyheter",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUVmX2FobHpRUTF2ZHp2dnB1VkdweTc2RlFiY0F4b19LZ2RPVE9Jd2IyM1lqSmJ6bE5jMEFrcnlDdFVOZDdGQTB4N1g1Qmt5a0haWi1tRWphOXV1NGo0MVU4WjRyMGdhSEYtUEVESzJudVY1YW1fUENJZTlERlJIazk5UTRWQVZNMHNVSHVDNlM?oc=5",
      "kind": "makro"
     }
    ],
@@ -362,19 +356,20 @@
     {
      "id": "vad",
      "title": "Vad hände?",
-     "text": "[[index|OMXS30]] steg 1,4 % idag (onsdag 23 december) och står på 3365 punkter. En vanlig dag rör sig index ungefär ±1,0 %, så rörelsen var lite mer än vanligt (1,4 [[sigma-move|standardavvikelser]]). **30 av 30** aktier gick upp. Bäst gick Ericsson B (+2,8 %), Saab B (+2,3 %), Atlas Copco A (+1,7 %); sämst Handelsbanken A (+0,4 %), Addtech B (+0,5 %), Tele2 B (+0,5 %).",
+     "text": "[[index|OMXS30]] stod nästan still idag (tisdag 29 december) och står på 3381 punkter. En vanlig dag rör sig index ungefär ±1,0 %, så rörelsen var inom det normala (0,1 [[sigma-move|standardavvikelser]]). **15 av 29** aktier gick upp. Bäst gick Saab B (+1,0 %), Handelsbanken A (+0,9 %), SEB A (+0,8 %); sämst Essity B (−0,9 %), H&M B (−0,7 %), Nibe B (−0,5 %).",
      "explain": "Index är ett snitt av de 30 största bolagen, där stora bolag väger mer. Att jämföra med en \"vanlig\" period visar om något särskilt hände eller om det bara var normalt brus. Under 1 standardavvikelse är vardag – det händer ungefär två gånger av tre."
     },
     {
      "id": "varfor",
      "title": "Varför?",
      "bullets": [
-      "**Största bidragen till indexet** kom från AstraZeneca (+1,3 %), ABB (+1,4 %), Atlas Copco A (+1,7 %). De tre flyttade index ungefär 0,54 procentenheter av totalt 1,37. Stora bolag väger tyngst i indexet.",
-      "**Sektorer:** bäst gick informationsteknik (+2,2 %), sämst sällanköpsvaror (+0,8 %).",
-      "**Omvärlden** samma period: S&P 500 −0,4 % (gårdagens handel i USA), Euro Stoxx 50 +1,1 %, dollarn steg 0,1 % mot kronan (svagare krona), oljan −3,5 %, USA:s 10-årsränta +0 punkter.",
+      "**Största bidragen till indexet** kom från ABB (+0,5 %), Saab B (+1,0 %), SEB A (+0,8 %). De tre flyttade index ungefär 0,12 procentenheter av totalt 0,10. Stora bolag väger tyngst i indexet.",
+      "**Sektorer:** bäst gick finans (+0,3 %), sämst dagligvaror (−0,9 %).",
+      "**Riskaptit:** konjunkturkänsliga sektorer (industri, råvaror, banker) gick bättre än defensiva (hälsovård, dagligvaror, telekom) med 0,5 procentenheter. Det mönstret brukar betyda att investerarna vågar ta mer risk.",
+      "**Omvärlden** samma period: S&P 500 −0,2 % (gårdagens handel i USA), Euro Stoxx 50 +0,1 %, dollarn steg 0,6 % mot kronan (svagare krona), oljan −3,6 %, USA:s 10-årsränta +1 punkter.",
       "**Teman i nyheterna:** räntor och inflation.",
-      "Saab B (+2,3 %) – i nyheterna under perioden: ”Brasilien vill ha svenskt lån på 10 miljarder för Saab-affär” (Affärsvärlden).",
-      "Handelsbanken A (+0,4 %) – i nyheterna under perioden: ”Handelsbanken ser fortsatt stark tillväxtpotential i Dynavox - upprepar köp” (Börsvärlden)."
+      "Saab B (+1,0 %) – i nyheterna under perioden: ”Saab i topp när försvarsaktierna lyfter” (EFN).",
+      "Handelsbanken A (+0,9 %) – i nyheterna under perioden: ”Fonderna med störst utflöden – Handelsbanken i topp” (Placera.se)."
      ],
      "explain": "Börsen rör sig av många skäl samtidigt, och ingen vet exakt varför. Här visas det som syns i datan: vilka bolag som flyttade index mest, vilka branscher som drog och vad som hände i omvärlden. Nyheter visas som \"i nyheterna\" – att två saker händer samtidigt betyder inte att den ena orsakade den andra."
     },
@@ -382,7 +377,7 @@
      "id": "problem",
      "title": "Problem och risker",
      "bullets": [
-      "**Allt rör sig ihop:** [[avg-correlation|snittkorrelationen]] är 0,40, högre än 85 % av året. Då hjälper det mindre att sprida pengarna på många aktier."
+      "**Ingenting sticker ut som särskilt oroande** i datan just nu – men lugna perioder kan ta slut snabbt."
      ],
      "explain": "Det här är saker i datan som kan vara svagheter eller risker. Det betyder inte att börsen kommer att falla – bara att det finns mer att vara uppmärksam på."
     },
@@ -390,9 +385,10 @@
      "id": "fordelar",
      "title": "Det som ser bra ut",
      "bullets": [
-      "**Bred uppgång:** 30 av 30 aktier steg – det är inte bara några få bolag som drar.",
       "**Nära toppen:** index är bara 0,0 % från sin högsta nivå det senaste året.",
-      "**Billigare olja** (−3,5 %): lägre kostnader för industri och transporter, och mindre tryck på inflationen."
+      "**Svagare krona:** exportbolagens intäkter i dollar och euro blir fler kronor, vilket lyfter vinsterna räknat i SEK.",
+      "**Billigare olja** (−3,6 %): lägre kostnader för industri och transporter, och mindre tryck på inflationen.",
+      "**Lugn i USA:** VIX står på 15,4 – låg förväntad oro."
      ],
      "explain": "Ljuspunkter i datan. Precis som riskerna säger de något om läget just nu, inte om vad som händer i morgon."
     },
@@ -400,9 +396,10 @@
      "id": "framtid",
      "title": "Framtidspaning",
      "bullets": [
-      "**Vad historiken säger:** sedan 2010 har dagen efter en mycket stark dag (852 tillfällen) slutat plus i **49 %** av fallen, med en mittenavkastning på −0,0 %. Det kan jämföras med 53 % och +0,1 % för alla perioder. Skillnaden är liten – **historiken ger ingen tydlig riktning**.",
-      "**Svängningar:** de senaste veckornas svängningar är ungefär normala. Volatilitet är trögrörlig: när den legat på den här nivån har den nästa månad i snitt legat runt 14 % per år (normalt 15 %). Det säger något om *hur mycket* börsen kan röra sig – inte åt vilket håll.",
+      "**Vad historiken säger:** sedan 2010 har dagen efter en normal dag (852 tillfällen) slutat plus i **54 %** av fallen, med en mittenavkastning på +0,1 %. Det kan jämföras med 53 % och +0,1 % för alla perioder. Skillnaden är liten – **historiken ger ingen tydlig riktning**.",
+      "**Svängningar:** de senaste veckornas svängningar är ungefär normala. Volatilitet är trögrörlig: när den legat på den här nivån har den nästa månad i snitt legat runt 13 % per år (normalt 15 %). Det säger något om *hur mycket* börsen kan röra sig – inte åt vilket håll.",
       "**Att hålla koll på:** nyheter om räntor och inflation, kronans utveckling (viktigt för exportbolagen), räntorna i USA och besked från Riksbanken.",
+      "**Rapportsäsong för helåret** (slutet av januari–februari): många bolag rapporterar och ger utdelningsförslag – enskilda aktier kan röra sig mycket.",
       "**December**: Nasdaq ser över vilka bolag som ingår i OMXS30, och många fonder ombalanserar inför årsskiftet.",
       "*Det här är ingen prognos och inget investeringsråd. Ingen kan förutsäga börsen på kort sikt – historiska mönster är svaga och kan sluta gälla.*"
      ],
@@ -412,245 +409,239 @@
   },
   "week": {
    "label": "Veckan",
-   "from": "2026-12-16",
-   "to": "2026-12-23",
+   "from": "2026-12-18",
+   "to": "2026-12-29",
    "days": 5,
-   "headline": "OMXS30 steg 4,8 % den här veckan – industri ledde",
+   "headline": "OMXS30 steg 3,0 % den här veckan – finans ledde",
    "stats": {
-    "ret": 0.04794513167401648,
-    "z": 2.1263634197644574,
-    "sigma": 0.022547947932309468,
-    "up": 29,
-    "total": 30,
-    "vol": 0.14869646559249652,
-    "volPct": 0.5301587301587302,
-    "corr": 0.39677638082286437,
-    "corrPct": 0.8461538461538461,
+    "ret": 0.029881978591530745,
+    "z": 1.3211134136019809,
+    "sigma": 0.02261878373489398,
+    "up": 28,
+    "total": 29,
+    "vol": 0.1301540530848589,
+    "volPct": 0.3738095238095238,
+    "corr": 0.34793222765879916,
+    "corrPct": 0.6538461538461539,
     "drawdown": 0.0,
-    "cycMinusDef": 0.026049330674598144
+    "cycMinusDef": 0.014673880462132761
    },
    "contrib": [
     {
      "ticker": "NIBE-B.ST",
      "name": "Nibe B",
-     "ret": -0.00047675804529212495,
-     "c": -2.851443887032583e-06
-    },
-    {
-     "ticker": "ESSITY-B.ST",
-     "name": "Essity B",
-     "ret": 0.00034106412005474596,
-     "c": 4.810355701494662e-06
-    },
-    {
-     "ticker": "SCA-B.ST",
-     "name": "SCA B",
-     "ret": 0.002849002849002913,
-     "c": 1.510356495384363e-05
-    },
-    {
-     "ticker": "EVO.ST",
-     "name": "Evolution",
-     "ret": 0.020875420875420936,
-     "c": 0.00024178325743967068
-    },
-    {
-     "ticker": "TEL2-B.ST",
-     "name": "Tele2 B",
-     "ret": 0.039805530233971265,
-     "c": 0.000333530972048701
-    },
-    {
-     "ticker": "HEXA-B.ST",
-     "name": "Hexagon B",
-     "ret": 0.017823639774859235,
-     "c": 0.0003687966483982086
-    },
-    {
-     "ticker": "AZN.ST",
-     "name": "AstraZeneca",
-     "ret": 0.0018862840204796338,
-     "c": 0.0003898387487542728
-    },
-    {
-     "ticker": "BOL.ST",
-     "name": "Boliden",
-     "ret": 0.04905395935529078,
-     "c": 0.0004481993429947931
-    },
-    {
-     "ticker": "SKA-B.ST",
-     "name": "Skanska B",
-     "ret": 0.05057251908396965,
-     "c": 0.0004939843055227979
-    },
-    {
-     "ticker": "ADDT-B.ST",
-     "name": "Addtech B",
-     "ret": 0.07579462102689494,
-     "c": 0.0005123863966280415
-    },
-    {
-     "ticker": "LIFCO-B.ST",
-     "name": "Lifco B",
-     "ret": 0.06009453072248494,
-     "c": 0.0006090714188949827
-    },
-    {
-     "ticker": "HM-B.ST",
-     "name": "H&M B",
-     "ret": 0.031074282332050895,
-     "c": 0.000618880036105401
-    },
-    {
-     "ticker": "TELIA.ST",
-     "name": "Telia",
-     "ret": 0.04453124999999991,
-     "c": 0.0006646403227431938
-    },
-    {
-     "ticker": "SKF-B.ST",
-     "name": "SKF B",
-     "ret": 0.0743190661478601,
-     "c": 0.0006658454365176354
-    },
-    {
-     "ticker": "ALFA.ST",
-     "name": "Alfa Laval",
-     "ret": 0.05427251732101612,
-     "c": 0.0008741203314828821
-    },
-    {
-     "ticker": "SHB-A.ST",
-     "name": "Handelsbanken A",
-     "ret": 0.04392338177014543,
-     "c": 0.0009974540974579484
-    },
-    {
-     "ticker": "INDU-C.ST",
-     "name": "Industrivärden C",
-     "ret": 0.060688055662929896,
-     "c": 0.0010250991079759403
-    },
-    {
-     "ticker": "EPI-A.ST",
-     "name": "Epiroc A",
-     "ret": 0.05731922398589062,
-     "c": 0.0011862843987220483
-    },
-    {
-     "ticker": "EQT.ST",
-     "name": "EQT",
-     "ret": 0.051246051246051305,
-     "c": 0.0013729376579693633
+     "ret": -0.020995517810804443,
+     "c": -0.00013500169446820114
     },
     {
      "ticker": "ASSA-B.ST",
      "name": "Assa Abloy B",
-     "ret": 0.04344432882414173,
-     "c": 0.0013790987315058306
+     "ret": 0.025063938618925752,
+     "c": 1.926233889712433e-15
     },
     {
-     "ticker": "SWED-A.ST",
-     "name": "Swedbank A",
-     "ret": 0.043626806833114484,
-     "c": 0.001402765510009146
+     "ticker": "ESSITY-B.ST",
+     "name": "Essity B",
+     "ret": 0.0030906593406594407,
+     "c": 4.666499034958506e-05
     },
     {
-     "ticker": "SEB-A.ST",
-     "name": "SEB A",
-     "ret": 0.04931367564819533,
-     "c": 0.0014158584008863051
+     "ticker": "TEL2-B.ST",
+     "name": "Tele2 B",
+     "ret": 0.00864123957091767,
+     "c": 7.807026834617914e-05
     },
     {
-     "ticker": "NDA-SE.ST",
-     "name": "Nordea",
-     "ret": 0.036951501154734556,
-     "c": 0.001608222811235216
+     "ticker": "SCA-B.ST",
+     "name": "SCA B",
+     "ret": 0.02155172413793105,
+     "c": 0.00012406563295038684
+    },
+    {
+     "ticker": "HEXA-B.ST",
+     "name": "Hexagon B",
+     "ret": 0.010251630941286116,
+     "c": 0.0002292585762075271
+    },
+    {
+     "ticker": "BOL.ST",
+     "name": "Boliden",
+     "ret": 0.024699750736460357,
+     "c": 0.00024374952621746755
+    },
+    {
+     "ticker": "EVO.ST",
+     "name": "Evolution",
+     "ret": 0.019907100199070937,
+     "c": 0.00025060909166646836
+    },
+    {
+     "ticker": "ADDT-B.ST",
+     "name": "Addtech B",
+     "ret": 0.03997648442092894,
+     "c": 0.00029357630785125115
+    },
+    {
+     "ticker": "SKF-B.ST",
+     "name": "SKF B",
+     "ret": 0.034069636840134754,
+     "c": 0.0003293042028207247
+    },
+    {
+     "ticker": "ALFA.ST",
+     "name": "Alfa Laval",
+     "ret": 0.020911127707244015,
+     "c": 0.0003632107401483805
+    },
+    {
+     "ticker": "LIFCO-B.ST",
+     "name": "Lifco B",
+     "ret": 0.03543307086614167,
+     "c": 0.00039036259304064453
+    },
+    {
+     "ticker": "HM-B.ST",
+     "name": "H&M B",
+     "ret": 0.022600528324038693,
+     "c": 0.00048301518438010217
+    },
+    {
+     "ticker": "SKA-B.ST",
+     "name": "Skanska B",
+     "ret": 0.045984251968504086,
+     "c": 0.0004856020908334312
+    },
+    {
+     "ticker": "TELIA.ST",
+     "name": "Telia",
+     "ret": 0.031660231660231686,
+     "c": 0.0005112882342830279
+    },
+    {
+     "ticker": "INDU-C.ST",
+     "name": "Industrivärden C",
+     "ret": 0.037850113550340625,
+     "c": 0.0006889800601430376
+    },
+    {
+     "ticker": "EQT.ST",
+     "name": "EQT",
+     "ret": 0.02535496957403649,
+     "c": 0.0007363531956335876
     },
     {
      "ticker": "SAND.ST",
      "name": "Sandvik",
-     "ret": 0.058058663441185265,
-     "c": 0.0018197745873528243
+     "ret": 0.02427610412401293,
+     "c": 0.0008195699542433593
+    },
+    {
+     "ticker": "EPI-A.ST",
+     "name": "Epiroc A",
+     "ret": 0.036862408915559364,
+     "c": 0.0008289999137548301
     },
     {
      "ticker": "ERIC-B.ST",
      "name": "Ericsson B",
-     "ret": 0.07688634192932176,
-     "c": 0.001986801998743693
+     "ret": 0.030205949656750608,
+     "c": 0.0008446540050284709
     },
     {
-     "ticker": "SAAB-B.ST",
-     "name": "Saab B",
-     "ret": 0.07076271186440675,
-     "c": 0.002070628927167128
-    },
-    {
-     "ticker": "VOLV-B.ST",
-     "name": "Volvo B",
-     "ret": 0.06674720628208997,
-     "c": 0.003404004480299055
+     "ticker": "SHB-A.ST",
+     "name": "Handelsbanken A",
+     "ret": 0.03743142949338507,
+     "c": 0.0009270662841738952
     },
     {
      "ticker": "ATCO-A.ST",
      "name": "Atlas Copco A",
-     "ret": 0.06650313436903788,
-     "c": 0.004523507637180924
+     "ret": 0.01559656875487403,
+     "c": 0.0011427775210138586
+    },
+    {
+     "ticker": "SEB-A.ST",
+     "name": "SEB A",
+     "ret": 0.040755467196819106,
+     "c": 0.0012750304717696367
+    },
+    {
+     "ticker": "SWED-A.ST",
+     "name": "Swedbank A",
+     "ret": 0.04305233307553502,
+     "c": 0.0015043134868052467
     },
     {
      "ticker": "INVE-B.ST",
      "name": "Investor B",
-     "ret": 0.05105438401775797,
-     "c": 0.004749270653851545
+     "ret": 0.02681900180396868,
+     "c": 0.0026957328178215225
+    },
+    {
+     "ticker": "SAAB-B.ST",
+     "name": "Saab B",
+     "ret": 0.08510339006892664,
+     "c": 0.0027196575160059154
     },
     {
      "ticker": "ABB.ST",
      "name": "ABB",
-     "ret": 0.04848634014275155,
-     "c": 0.0053275429709344945
+     "ret": 0.02302943969610638,
+     "c": 0.002748240375698761
+    },
+    {
+     "ticker": "AZN.ST",
+     "name": "AstraZeneca",
+     "ret": 0.01246950393060442,
+     "c": 0.0027756210831659696
+    },
+    {
+     "ticker": "VOLV-B.ST",
+     "name": "Volvo B",
+     "ret": 0.055207400775887816,
+     "c": 0.0030507258169455392
     }
    ],
    "sectors": [
     {
-     "id": "industri",
-     "name": "Industri",
-     "ret": 0.05720853306377865
-    },
-    {
-     "id": "it",
-     "name": "Informationsteknik",
-     "ret": 0.05062298104505304
-    },
-    {
      "id": "finans",
      "name": "Finans",
-     "ret": 0.047655353885303946
+     "ret": 0.032784711190858795
     },
     {
-     "id": "telekom",
-     "name": "Telekom & kommunikation",
-     "ret": 0.042832125243310544
+     "id": "industri",
+     "name": "Industri",
+     "ret": 0.03271864370753556
     },
     {
      "id": "material",
      "name": "Råvaror & material",
-     "ret": 0.03208865544695286
+     "ret": 0.023539948979880283
+    },
+    {
+     "id": "telekom",
+     "name": "Telekom & kommunikation",
+     "ret": 0.023402248916678435
     },
     {
      "id": "sallanskop",
      "name": "Sällanköpsvaror",
-     "ret": 0.027324078147483676
+     "ret": 0.021602100887512805
+    },
+    {
+     "id": "it",
+     "name": "Informationsteknik",
+     "ret": 0.021338993902665613
     },
     {
      "id": "halsovard",
      "name": "Hälsovård",
-     "ret": 0.0018862840204796336
+     "ret": 0.01246950393060442
     },
     {
      "id": "dagligvaror",
      "name": "Dagligvaror",
-     "ret": 0.000341064120054746
+     "ret": 0.003090659340659441
     }
    ],
    "global": [
@@ -658,64 +649,64 @@
      "ticker": "^GSPC",
      "label": "S&P 500",
      "desc": "USA:s storbolagsindex",
-     "level": 7378.43994140625,
-     "chg": 0.0579803871982445,
+     "level": 7393.39990234375,
+     "chg": 0.01261000711289495,
      "isRate": false
     },
     {
      "ticker": "^STOXX50E",
      "label": "Euro Stoxx 50",
      "desc": "Europas storbolagsindex",
-     "level": 6241.5,
-     "chg": 0.049217272721228555,
+     "level": 6296.8798828125,
+     "chg": 0.02880278593451524,
      "isRate": false
     },
     {
      "ticker": "^VIX",
      "label": "VIX",
      "desc": "\"rädsloindex\" – förväntade svängningar i USA",
-     "level": 15.680000305175781,
-     "chg": -0.3403449725195762,
+     "level": 15.550000190734863,
+     "chg": -0.10580789324287443,
      "isRate": false
     },
     {
      "ticker": "SEK=X",
      "label": "USD/SEK",
      "desc": "kronor per dollar",
-     "level": 10.507089614868164,
-     "chg": -0.0028197145783425137,
+     "level": 10.556090354919434,
+     "chg": 0.0012701244759978358,
      "isRate": false
     },
     {
      "ticker": "EURSEK=X",
      "label": "EUR/SEK",
      "desc": "kronor per euro",
-     "level": 11.246159553527832,
-     "chg": -0.00805912588400226,
+     "level": 11.217809677124023,
+     "chg": -0.008414218202846935,
      "isRate": false
     },
     {
      "ticker": "BZ=F",
      "label": "Brentolja",
      "desc": "dollar per fat",
-     "level": 90.6500015258789,
-     "chg": 0.05186819685395916,
+     "level": 86.91999816894531,
+     "chg": -0.03443677615777674,
      "isRate": false
     },
     {
      "ticker": "^TNX",
      "label": "USA 10 år",
      "desc": "amerikansk 10-årsränta, %",
-     "level": 5.0279998779296875,
-     "chg": 0.13299989700317383,
+     "level": 5.064000129699707,
+     "chg": 0.08500003814697266,
      "isRate": true
     },
     {
      "ticker": "GC=F",
      "label": "Guld",
      "desc": "dollar per uns",
-     "level": 3618.60009765625,
-     "chg": -0.005551267148734995,
+     "level": 3556.199951171875,
+     "chg": -0.03308952239138463,
      "isRate": false
     }
    ],
@@ -726,43 +717,43 @@
     "median": 0.002675755155521431,
     "p10": -0.026593678338986626,
     "p90": 0.025920125121156046,
-    "allHit": 0.5611476952022577,
-    "allMedian": 0.0029677423744747244
+    "allHit": 0.5613540197461213,
+    "allMedian": 0.0029905996118387845
    },
    "news": [
     {
-     "t": "2026-12-23T21:40+00:00",
-     "title": "Börsen idag – OMXS30, vinnare och förlorare",
-     "source": "Finanstid",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GcXZsWVFMTFJZcnM4WGhyQkZGYlVEQlpNVDZHeHFoWDJXSmRCX0VhaXZQSHlMVGZmQ2xLZDFYMkNDNHRvUmNF?oc=5",
-     "kind": "borsen"
-    },
-    {
-     "t": "2026-12-23T19:45+00:00",
-     "title": "Grön stängning på Stockholmsbörsen",
+     "t": "2026-12-29T20:03+00:00",
+     "title": "Stockholmsbörsen förlänger uppgångssviten",
      "source": "EFN",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyekdFVjVsN1cyblU5aWMzOFdzb1VBNXRvakRPZXpKMDJlRmFicWhyZDg2N3gtal9aXzB6Y2dMNkpyZTZwYmJRTlZ1WGx3SVF1UmpzOEhRd0pwWXZZdzlR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VEh5NGdBRUs1eVFoNUF4dUprZ3k4Z3BDOXVtQjJPeG1peUVLWjhtM3dxRE5hTXJxNXpJdmFScmJNdUlvc2MwT254VU9xc1pZbmVfSl8yazBWZG12czVsc2pRVE9YcVk?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T17:49+00:00",
-     "title": "Börsen idag: Saab på rekordnivå inför julledigheten – OMXS30 upp 1,4 procent",
+     "t": "2026-12-29T17:38+00:00",
+     "title": "Börsen idag: Sjunde raka uppgången gav nytt rekord – OMXS30 upp 0,1 procent",
      "source": "Finanstid",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWl9KVFVzYk9TelR3TTlNeG9PZGJrNVJZZVJkTDBvRXFZbGZBeFdtVTFtQWN5Znc1SF8yeVduVngwcTU3dFB6Rnc2OWdncm8yMlZSRzZzRjVkTHprRUE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXNrMFdoUnIwbW10Tk9IVjRlcGQxamJrdTNnZ09JUFRKUkE3aUNDeGYyLTVERDVvQTBKRnNhNThiQWYxTkFIVVJUWHJYN2dVTnBYd1ZVc1JnQ2ozdWNjXzhqUkpOeWtZRnNlVG5SWkpMWnNsRC01U2c4SDBPZWJxX1FuNmE?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T16:30+00:00",
-     "title": "Stockholmsbörsen tar julledigt på rekordnivå",
-     "source": "DI",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tTnB3NUpqU0x2OHFXYnVEYXplcDU4QjZPM29yVkdZTTlRMmRaNEZ4SU5YT2NJMTM4TTcxM1lHZnE1eW02VHM5VUV3UU5kNVlMZXUtcUNVeTFuUi0zSnQ1N3pnbmFiM0VHeThlMlhvU0tyS2Y0Q05B?oc=5",
+     "t": "2026-12-29T16:35+00:00",
+     "title": "Stockholmsbörsen inleder uppåt – mot sjunde raka plusdagen",
+     "source": "EFN",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBWTFKS2hxU1N2STVTQ0F0VGExZlJoakhGRU9sSWlYOFZuOGdQb19ObjBYTWRoU1Z3blhOeDBYd3hHX0NpcmFnTDZ3OHNMZkVWVlpPMk1NeElKLTlGcDdneFZ3WjlpSE0zWFpheS1YaHJMU0xOZWxhMTZsQQ?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T13:34+00:00",
-     "title": "PCE-inflationen i linje med förväntningarna",
-     "source": "DI",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JRkJ6QTVxcDlIbHl1RGtBaWVWMVZhaVVQLUJXQjAzT0JvazZPTEN2S2VoMC1DZ2Z2VzlfdEdTVE5Zb1JnTHlKSk55ektHcWhzMkdMcDRhQXNsWUlIWEFPSVdzUjBPMm1hYjVYb01Fd0dEdkF2R1E?oc=5",
+     "t": "2026-12-29T13:57+00:00",
+     "title": "Fyra utmaningar för Riksbanken 2027",
+     "source": "Dagens Nyheter",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10cnloWE1oVWVHVFdUbFdjTFFaUi1scDVHM3h1Q1Z2Ync5cmF3ZHRPZUhhT09KMG9BTUR3cV9hdGZibEVrdU1iNXdMRW1iNmhNcXhUd1M0Vy11VXdELUNid0dRMW15YWEwNXVidDludw?oc=5",
+     "kind": "makro"
+    },
+    {
+     "t": "2026-12-29T13:57+00:00",
+     "title": "Riksbanken utsätts för ständiga cyberhot: ”Attacker hela tiden”",
+     "source": "Dagens Nyheter",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUVmX2FobHpRUTF2ZHp2dnB1VkdweTc2RlFiY0F4b19LZ2RPVE9Jd2IyM1lqSmJ6bE5jMEFrcnlDdFVOZDdGQTB4N1g1Qmt5a0haWi1tRWphOXV1NGo0MVU4WjRyMGdhSEYtUEVESzJudVY1YW1fUENJZTlERlJIazk5UTRWQVZNMHNVSHVDNlM?oc=5",
      "kind": "makro"
     }
    ],
@@ -770,20 +761,20 @@
     {
      "id": "vad",
      "title": "Vad hände?",
-     "text": "[[index|OMXS30]] steg 4,8 % den här veckan (16 december–23 december) och står på 3365 punkter. En vanlig vecka rör sig index ungefär ±2,3 %, så rörelsen var ovanligt mycket (2,1 [[sigma-move|standardavvikelser]]). **29 av 30** aktier gick upp. Bäst gick Ericsson B (+7,7 %), Addtech B (+7,6 %), SKF B (+7,4 %); sämst Nibe B (−0,0 %), Essity B (+0,0 %), AstraZeneca (+0,2 %).",
+     "text": "[[index|OMXS30]] steg 3,0 % den här veckan (18 december–29 december) och står på 3381 punkter. En vanlig vecka rör sig index ungefär ±2,3 %, så rörelsen var lite mer än vanligt (1,3 [[sigma-move|standardavvikelser]]). **28 av 29** aktier gick upp. Bäst gick Saab B (+8,5 %), Volvo B (+5,5 %), Skanska B (+4,6 %); sämst Nibe B (−2,1 %), Essity B (+0,3 %), Tele2 B (+0,9 %).",
      "explain": "Index är ett snitt av de 30 största bolagen, där stora bolag väger mer. Att jämföra med en \"vanlig\" period visar om något särskilt hände eller om det bara var normalt brus. Under 1 standardavvikelse är vardag – det händer ungefär två gånger av tre."
     },
     {
      "id": "varfor",
      "title": "Varför?",
      "bullets": [
-      "**Största bidragen till indexet** kom från ABB (+4,8 %), Investor B (+5,1 %), Atlas Copco A (+6,7 %). De tre flyttade index ungefär 1,46 procentenheter av totalt 4,79. Stora bolag väger tyngst i indexet.",
-      "**Sektorer:** bäst gick industri (+5,7 %), sämst dagligvaror (+0,0 %).",
-      "**Riskaptit:** konjunkturkänsliga sektorer (industri, råvaror, banker) gick bättre än defensiva (hälsovård, dagligvaror, telekom) med 2,6 procentenheter. Det mönstret brukar betyda att investerarna vågar ta mer risk.",
-      "**Omvärlden** samma period: S&P 500 +5,8 %, Euro Stoxx 50 +4,9 %, dollarn föll 0,3 % mot kronan (starkare krona), oljan +5,2 %, USA:s 10-årsränta +13 punkter.",
+      "**Största bidragen till indexet** kom från Volvo B (+5,5 %), AstraZeneca (+1,2 %), ABB (+2,3 %). De tre flyttade index ungefär 0,86 procentenheter av totalt 2,99. Stora bolag väger tyngst i indexet.",
+      "**Sektorer:** bäst gick finans (+3,3 %), sämst dagligvaror (+0,3 %).",
+      "**Riskaptit:** konjunkturkänsliga sektorer (industri, råvaror, banker) gick bättre än defensiva (hälsovård, dagligvaror, telekom) med 1,5 procentenheter. Det mönstret brukar betyda att investerarna vågar ta mer risk.",
+      "**Omvärlden** samma period: S&P 500 +1,3 %, Euro Stoxx 50 +2,9 %, dollarn steg 0,1 % mot kronan (svagare krona), oljan −3,4 %, USA:s 10-årsränta +9 punkter.",
       "**Teman i nyheterna:** räntor och inflation, AI och teknik.",
-      "Ericsson B (+7,7 %) – i nyheterna under perioden: ”Ericsson tecknar nya avtal med molnjättar – växer inom AI” (nyteknik).",
-      "Addtech B (+7,6 %) – i nyheterna under perioden: ”SEB ser köpläge i Addtech: ”Attraktiv uppsida”” (EFN)."
+      "Saab B (+8,5 %) – i nyheterna under perioden: ”Saab i topp när försvarsaktierna lyfter” (EFN).",
+      "Nibe B (−2,1 %) – i nyheterna under perioden: ”Nibe får en ny publik blankare” (Affärsvärlden)."
      ],
      "explain": "Börsen rör sig av många skäl samtidigt, och ingen vet exakt varför. Här visas det som syns i datan: vilka bolag som flyttade index mest, vilka branscher som drog och vad som hände i omvärlden. Nyheter visas som \"i nyheterna\" – att två saker händer samtidigt betyder inte att den ena orsakade den andra."
     },
@@ -791,7 +782,7 @@
      "id": "problem",
      "title": "Problem och risker",
      "bullets": [
-      "**Allt rör sig ihop:** [[avg-correlation|snittkorrelationen]] är 0,40, högre än 85 % av året. Då hjälper det mindre att sprida pengarna på många aktier."
+      "**Ingenting sticker ut som särskilt oroande** i datan just nu – men lugna perioder kan ta slut snabbt."
      ],
      "explain": "Det här är saker i datan som kan vara svagheter eller risker. Det betyder inte att börsen kommer att falla – bara att det finns mer att vara uppmärksam på."
     },
@@ -799,9 +790,9 @@
      "id": "fordelar",
      "title": "Det som ser bra ut",
      "bullets": [
-      "**Bred uppgång:** 29 av 30 aktier steg – det är inte bara några få bolag som drar.",
+      "**Bred uppgång:** 28 av 29 aktier steg – det är inte bara några få bolag som drar.",
       "**Nära toppen:** index är bara 0,0 % från sin högsta nivå det senaste året.",
-      "**Lugn i USA:** VIX står på 15,7 – låg förväntad oro."
+      "**Lugn i USA:** VIX står på 15,6 – låg förväntad oro."
      ],
      "explain": "Ljuspunkter i datan. Precis som riskerna säger de något om läget just nu, inte om vad som händer i morgon."
     },
@@ -810,7 +801,7 @@
      "title": "Framtidspaning",
      "bullets": [
       "**Vad historiken säger:** sedan 2010 har veckan efter en mycket stark vecka (851 tillfällen) slutat plus i **55 %** av fallen, med en mittenavkastning på +0,3 %. Det kan jämföras med 56 % och +0,3 % för alla perioder. Skillnaden är liten – **historiken ger ingen tydlig riktning**.",
-      "**Svängningar:** de senaste veckornas svängningar är ungefär normala. Volatilitet är trögrörlig: när den legat på den här nivån har den nästa månad i snitt legat runt 14 % per år (normalt 15 %). Det säger något om *hur mycket* börsen kan röra sig – inte åt vilket håll.",
+      "**Svängningar:** de senaste veckornas svängningar är ungefär normala. Volatilitet är trögrörlig: när den legat på den här nivån har den nästa månad i snitt legat runt 13 % per år (normalt 15 %). Det säger något om *hur mycket* börsen kan röra sig – inte åt vilket håll.",
       "**Att hålla koll på:** nyheter om räntor och inflation, kronans utveckling (viktigt för exportbolagen), räntorna i USA och besked från Riksbanken.",
       "**Rapportsäsong för helåret** (slutet av januari–februari): många bolag rapporterar och ger utdelningsförslag – enskilda aktier kan röra sig mycket.",
       "**December**: Nasdaq ser över vilka bolag som ingår i OMXS30, och många fonder ombalanserar inför årsskiftet.",
@@ -822,245 +813,239 @@
   },
   "month": {
    "label": "Månaden",
-   "from": "2026-11-24",
-   "to": "2026-12-23",
+   "from": "2026-11-26",
+   "to": "2026-12-29",
    "days": 21,
-   "headline": "OMXS30 steg 4,7 % den senaste månaden – industri ledde",
+   "headline": "OMXS30 steg 4,0 % den senaste månaden – industri ledde",
    "stats": {
-    "ret": 0.04690835019346862,
-    "z": 1.0151225848385348,
-    "sigma": 0.04620954246715913,
-    "up": 21,
-    "total": 30,
-    "vol": 0.14869646559249652,
-    "volPct": 0.5301587301587302,
-    "corr": 0.39677638082286437,
-    "corrPct": 0.8461538461538461,
+    "ret": 0.03971713671478394,
+    "z": 0.8568090369392753,
+    "sigma": 0.04635471266346927,
+    "up": 22,
+    "total": 29,
+    "vol": 0.1301540530848589,
+    "volPct": 0.3738095238095238,
+    "corr": 0.34793222765879916,
+    "corrPct": 0.6538461538461539,
     "drawdown": 0.0,
-    "cycMinusDef": -0.007513352395832326
+    "cycMinusDef": -0.0034481253606190466
    },
    "contrib": [
     {
      "ticker": "AZN.ST",
      "name": "AstraZeneca",
-     "ret": -0.005084292213005104,
-     "c": -0.0010507718313358858
-    },
-    {
-     "ticker": "SEB-A.ST",
-     "name": "SEB A",
-     "ret": -0.03596450256889294,
-     "c": -0.0010325866491707693
-    },
-    {
-     "ticker": "NDA-SE.ST",
-     "name": "Nordea",
-     "ret": -0.02205281786005997,
-     "c": -0.0009597944231291299
-    },
-    {
-     "ticker": "SWED-A.ST",
-     "name": "Swedbank A",
-     "ret": -0.029095354523227313,
-     "c": -0.0009355248020511199
+     "ret": -0.007440871644964098,
+     "c": -0.0016562840294075043
     },
     {
      "ticker": "HM-B.ST",
      "name": "H&M B",
-     "ret": -0.040484714954558076,
-     "c": -0.0008062996141008588
-    },
-    {
-     "ticker": "SCA-B.ST",
-     "name": "SCA B",
-     "ret": -0.05461056401074316,
-     "c": -0.0002895097844464989
+     "ret": -0.054032039098561024,
+     "c": -0.00115476483352229
     },
     {
      "ticker": "NIBE-B.ST",
      "name": "Nibe B",
-     "ret": -0.04791099000908261,
-     "c": -0.0002865510103754391
+     "ret": -0.08489525909592066,
+     "c": -0.000545878598162906
     },
     {
-     "ticker": "SHB-A.ST",
-     "name": "Handelsbanken A",
-     "ret": -0.009401441554371615,
-     "c": -0.00021349691263511156
+     "ticker": "SEB-A.ST",
+     "name": "SEB A",
+     "ret": -0.016439643024894313,
+     "c": -0.0005143124896723398
+    },
+    {
+     "ticker": "SCA-B.ST",
+     "name": "SCA B",
+     "ret": -0.07421875,
+     "c": -0.0004272510234728944
     },
     {
      "ticker": "BOL.ST",
      "name": "Boliden",
-     "ret": -0.002443358507330018,
-     "c": -2.2324633772257116e-05
+     "ret": -0.022481625594466093,
+     "c": -0.0002218599550140605
     },
     {
      "ticker": "ESSITY-B.ST",
      "name": "Essity B",
-     "ret": 0.012077294685990392,
-     "c": 0.00017033771638617326
-    },
-    {
-     "ticker": "EQT.ST",
-     "name": "EQT",
-     "ret": 0.009518121103074595,
-     "c": 0.0002550008552421086
-    },
-    {
-     "ticker": "EVO.ST",
-     "name": "Evolution",
-     "ret": 0.0395428571428571,
-     "c": 0.00045799320001871596
-    },
-    {
-     "ticker": "TEL2-B.ST",
-     "name": "Tele2 B",
-     "ret": 0.06108527131782937,
-     "c": 0.0005118341547202055
-    },
-    {
-     "ticker": "ALFA.ST",
-     "name": "Alfa Laval",
-     "ret": 0.038286580742987075,
-     "c": 0.0006166487257713109
-    },
-    {
-     "ticker": "ADDT-B.ST",
-     "name": "Addtech B",
-     "ret": 0.10137672090112626,
-     "c": 0.0006853263730425268
-    },
-    {
-     "ticker": "TELIA.ST",
-     "name": "Telia",
-     "ret": 0.05900990099009884,
-     "c": 0.0008807379006675825
-    },
-    {
-     "ticker": "SKF-B.ST",
-     "name": "SKF B",
-     "ret": 0.11303986061403037,
-     "c": 0.0010127559351283495
-    },
-    {
-     "ticker": "SKA-B.ST",
-     "name": "Skanska B",
-     "ret": 0.10653266331658284,
-     "c": 0.0010405940747495275
-    },
-    {
-     "ticker": "LIFCO-B.ST",
-     "name": "Lifco B",
-     "ret": 0.11189801699716728,
-     "c": 0.0011341112604528443
-    },
-    {
-     "ticker": "INDU-C.ST",
-     "name": "Industrivärden C",
-     "ret": 0.07819253438113938,
-     "c": 0.0013207722074616598
+     "ret": -0.005447735784814278,
+     "c": -8.225382023863102e-05
     },
     {
      "ticker": "ASSA-B.ST",
      "name": "Assa Abloy B",
-     "ret": 0.041818181818181976,
-     "c": 0.0013274782476852842
+     "ret": 0.025588536335721557,
+     "c": 1.9665506937040777e-15
     },
     {
-     "ticker": "EPI-A.ST",
-     "name": "Epiroc A",
-     "ret": 0.0767849124382578,
-     "c": 0.0015891482359420232
+     "ticker": "SWED-A.ST",
+     "name": "Swedbank A",
+     "ret": 0.0017331022530331364,
+     "c": 6.055720810010729e-05
+    },
+    {
+     "ticker": "SHB-A.ST",
+     "name": "Handelsbanken A",
+     "ret": 0.0031201248049921304,
+     "c": 7.727630358423877e-05
+    },
+    {
+     "ticker": "TEL2-B.ST",
+     "name": "Tele2 B",
+     "ret": 0.03866216630868369,
+     "c": 0.0003492977684268742
+    },
+    {
+     "ticker": "EVO.ST",
+     "name": "Evolution",
+     "ret": 0.0326987681970885,
+     "c": 0.0004116425051634188
+    },
+    {
+     "ticker": "EQT.ST",
+     "name": "EQT",
+     "ret": 0.015873483725928006,
+     "c": 0.0004609940640352359
+    },
+    {
+     "ticker": "SKF-B.ST",
+     "name": "SKF B",
+     "ret": 0.062307692307692175,
+     "c": 0.0006022425493192435
+    },
+    {
+     "ticker": "ALFA.ST",
+     "name": "Alfa Laval",
+     "ret": 0.034822104466313286,
+     "c": 0.0006048340631745291
+    },
+    {
+     "ticker": "ADDT-B.ST",
+     "name": "Addtech B",
+     "ret": 0.08394607843137258,
+     "c": 0.0006164769144025008
     },
     {
      "ticker": "HEXA-B.ST",
      "name": "Hexagon B",
-     "ret": 0.07692307692307687,
-     "c": 0.0015916486930870092
+     "ret": 0.03732057416267942,
+     "c": 0.0008346049272341351
+    },
+    {
+     "ticker": "TELIA.ST",
+     "name": "Telia",
+     "ret": 0.056544088572558326,
+     "c": 0.0009131432617317406
+    },
+    {
+     "ticker": "SKA-B.ST",
+     "name": "Skanska B",
+     "ret": 0.09712586719524285,
+     "c": 0.0010256668786593377
+    },
+    {
+     "ticker": "LIFCO-B.ST",
+     "name": "Lifco B",
+     "ret": 0.10118632240055825,
+     "c": 0.0011147595798780305
+    },
+    {
+     "ticker": "INDU-C.ST",
+     "name": "Industrivärden C",
+     "ret": 0.06526806526806528,
+     "c": 0.0011880650100032958
+    },
+    {
+     "ticker": "EPI-A.ST",
+     "name": "Epiroc A",
+     "ret": 0.055410122164048836,
+     "c": 0.001246120040618188
     },
     {
      "ticker": "ERIC-B.ST",
      "name": "Ericsson B",
-     "ret": 0.08674698795180724,
-     "c": 0.0022416086488557183
-    },
-    {
-     "ticker": "SAND.ST",
-     "name": "Sandvik",
-     "ret": 0.08227652335292279,
-     "c": 0.002578852447836051
+     "ret": 0.06682464454976311,
+     "c": 0.0018686286739853257
     },
     {
      "ticker": "INVE-B.ST",
      "name": "Investor B",
-     "ret": 0.029223523729018153,
-     "c": 0.0027184819936341893
+     "ret": 0.022637441609773656,
+     "c": 0.0022754200437823495
     },
     {
-     "ticker": "ATCO-A.ST",
-     "name": "Atlas Copco A",
-     "ret": 0.07029540481400431,
-     "c": 0.004781455844928074
-    },
-    {
-     "ticker": "ABB.ST",
-     "name": "ABB",
-     "ret": 0.06075697211155373,
-     "c": 0.006675805572356866
+     "ticker": "SAND.ST",
+     "name": "Sandvik",
+     "ret": 0.07258805513016853,
+     "c": 0.002450598692349511
     },
     {
      "ticker": "VOLV-B.ST",
      "name": "Volvo B",
-     "ret": 0.13386837881219904,
-     "c": 0.0068270806619418
+     "ret": 0.08566165182683472,
+     "c": 0.004733608340142366
+    },
+    {
+     "ticker": "ATCO-A.ST",
+     "name": "Atlas Copco A",
+     "ret": 0.06865426695842447,
+     "c": 0.0050303726566302475
     },
     {
      "ticker": "SAAB-B.ST",
      "name": "Saab B",
-     "ret": 0.23509286412512242,
-     "c": 0.006879189225546095
+     "ret": 0.2360198686107995,
+     "c": 0.007542510457858489
+    },
+    {
+     "ticker": "ABB.ST",
+     "name": "ABB",
+     "ret": 0.07725000000000004,
+     "c": 0.009218703182718923
     }
    ],
    "sectors": [
     {
      "id": "industri",
      "name": "Industri",
-     "ret": 0.08723103587916729
+     "ret": 0.08442536764663075
     },
     {
      "id": "it",
      "name": "Informationsteknik",
-     "ret": 0.08237859789800069
+     "ret": 0.0537141349694519
     },
     {
      "id": "telekom",
      "name": "Telekom & kommunikation",
-     "ret": 0.05975609697245368
-    },
-    {
-     "id": "dagligvaror",
-     "name": "Dagligvaror",
-     "ret": 0.012077294685990392
+     "ret": 0.05012901162637054
     },
     {
      "id": "finans",
      "name": "Finans",
-     "ret": 0.0043701316352920865
+     "ret": 0.01486049336829349
+    },
+    {
+     "id": "dagligvaror",
+     "name": "Dagligvaror",
+     "ret": -0.005447735784814278
     },
     {
      "id": "halsovard",
      "name": "Hälsovård",
-     "ret": -0.005084292213005104
+     "ret": -0.007440871644964098
     },
     {
      "id": "sallanskop",
      "name": "Sällanköpsvaror",
-     "ret": -0.011057926774649745
+     "ret": -0.021881777952441565
     },
     {
      "id": "material",
      "name": "Råvaror & material",
-     "ret": -0.021597851062553648
+     "ret": -0.04154271224283597
     }
    ],
    "global": [
@@ -1068,111 +1053,111 @@
      "ticker": "^GSPC",
      "label": "S&P 500",
      "desc": "USA:s storbolagsindex",
-     "level": 7378.43994140625,
-     "chg": 0.02462823010188897,
+     "level": 7393.39990234375,
+     "chg": 0.029322925592506932,
      "isRate": false
     },
     {
      "ticker": "^STOXX50E",
      "label": "Euro Stoxx 50",
      "desc": "Europas storbolagsindex",
-     "level": 6241.5,
-     "chg": 0.039598558845775456,
+     "level": 6296.8798828125,
+     "chg": 0.046908035500026424,
      "isRate": false
     },
     {
      "ticker": "^VIX",
      "label": "VIX",
      "desc": "\"rädsloindex\" – förväntade svängningar i USA",
-     "level": 15.680000305175781,
-     "chg": -0.40515933451768393,
+     "level": 15.550000190734863,
+     "chg": -0.41977609576826225,
      "isRate": false
     },
     {
      "ticker": "SEK=X",
      "label": "USD/SEK",
      "desc": "kronor per dollar",
-     "level": 10.507089614868164,
-     "chg": 0.02281975644456402,
+     "level": 10.556090354919434,
+     "chg": 0.031487743557921055,
      "isRate": false
     },
     {
      "ticker": "EURSEK=X",
      "label": "EUR/SEK",
      "desc": "kronor per euro",
-     "level": 11.246159553527832,
-     "chg": 0.0036106296938185345,
+     "level": 11.217809677124023,
+     "chg": -0.0007722682063440178,
      "isRate": false
     },
     {
      "ticker": "BZ=F",
      "label": "Brentolja",
      "desc": "dollar per fat",
-     "level": 90.6500015258789,
-     "chg": -0.008205689140909356,
+     "level": 86.91999816894531,
+     "chg": -0.08128107379554195,
      "isRate": false
     },
     {
      "ticker": "^TNX",
      "label": "USA 10 år",
      "desc": "amerikansk 10-årsränta, %",
-     "level": 5.0279998779296875,
-     "chg": 0.12400007247924805,
+     "level": 5.064000129699707,
+     "chg": 0.21600008010864258,
      "isRate": true
     },
     {
      "ticker": "GC=F",
      "label": "Guld",
      "desc": "dollar per uns",
-     "level": 3618.60009765625,
-     "chg": 0.015918525749471835,
+     "level": 3556.199951171875,
+     "chg": 0.005769529402690932,
      "isRate": false
     }
    ],
    "baseRates": {
     "n": 844,
-    "bucket": 4,
-    "hit": 0.580568720379147,
-    "median": 0.00804433321635134,
-    "p10": -0.039931872375596936,
-    "p90": 0.055272527719257884,
-    "allHit": 0.5988151658767773,
-    "allMedian": 0.009852523732407303
+    "bucket": 3,
+    "hit": 0.5580568720379147,
+    "median": 0.004088720298808579,
+    "p10": -0.05001540700550252,
+    "p90": 0.04351720629270632,
+    "allHit": 0.5990052108005685,
+    "allMedian": 0.0098686273505324
    },
    "news": [
     {
-     "t": "2026-12-23T21:40+00:00",
-     "title": "Börsen idag – OMXS30, vinnare och förlorare",
-     "source": "Finanstid",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GcXZsWVFMTFJZcnM4WGhyQkZGYlVEQlpNVDZHeHFoWDJXSmRCX0VhaXZQSHlMVGZmQ2xLZDFYMkNDNHRvUmNF?oc=5",
-     "kind": "borsen"
-    },
-    {
-     "t": "2026-12-23T19:45+00:00",
-     "title": "Grön stängning på Stockholmsbörsen",
+     "t": "2026-12-29T20:03+00:00",
+     "title": "Stockholmsbörsen förlänger uppgångssviten",
      "source": "EFN",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyekdFVjVsN1cyblU5aWMzOFdzb1VBNXRvakRPZXpKMDJlRmFicWhyZDg2N3gtal9aXzB6Y2dMNkpyZTZwYmJRTlZ1WGx3SVF1UmpzOEhRd0pwWXZZdzlR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92VEh5NGdBRUs1eVFoNUF4dUprZ3k4Z3BDOXVtQjJPeG1peUVLWjhtM3dxRE5hTXJxNXpJdmFScmJNdUlvc2MwT254VU9xc1pZbmVfSl8yazBWZG12czVsc2pRVE9YcVk?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T17:49+00:00",
-     "title": "Börsen idag: Saab på rekordnivå inför julledigheten – OMXS30 upp 1,4 procent",
+     "t": "2026-12-29T17:38+00:00",
+     "title": "Börsen idag: Sjunde raka uppgången gav nytt rekord – OMXS30 upp 0,1 procent",
      "source": "Finanstid",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VWl9KVFVzYk9TelR3TTlNeG9PZGJrNVJZZVJkTDBvRXFZbGZBeFdtVTFtQWN5Znc1SF8yeVduVngwcTU3dFB6Rnc2OWdncm8yMlZSRzZzRjVkTHprRUE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNXNrMFdoUnIwbW10Tk9IVjRlcGQxamJrdTNnZ09JUFRKUkE3aUNDeGYyLTVERDVvQTBKRnNhNThiQWYxTkFIVVJUWHJYN2dVTnBYd1ZVc1JnQ2ozdWNjXzhqUkpOeWtZRnNlVG5SWkpMWnNsRC01U2c4SDBPZWJxX1FuNmE?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T16:30+00:00",
-     "title": "Stockholmsbörsen tar julledigt på rekordnivå",
-     "source": "DI",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tTnB3NUpqU0x2OHFXYnVEYXplcDU4QjZPM29yVkdZTTlRMmRaNEZ4SU5YT2NJMTM4TTcxM1lHZnE1eW02VHM5VUV3UU5kNVlMZXUtcUNVeTFuUi0zSnQ1N3pnbmFiM0VHeThlMlhvU0tyS2Y0Q05B?oc=5",
+     "t": "2026-12-29T16:35+00:00",
+     "title": "Stockholmsbörsen inleder uppåt – mot sjunde raka plusdagen",
+     "source": "EFN",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBWTFKS2hxU1N2STVTQ0F0VGExZlJoakhGRU9sSWlYOFZuOGdQb19ObjBYTWRoU1Z3blhOeDBYd3hHX0NpcmFnTDZ3OHNMZkVWVlpPMk1NeElKLTlGcDdneFZ3WjlpSE0zWFpheS1YaHJMU0xOZWxhMTZsQQ?oc=5",
      "kind": "borsen"
     },
     {
-     "t": "2026-12-23T13:34+00:00",
-     "title": "PCE-inflationen i linje med förväntningarna",
-     "source": "DI",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JRkJ6QTVxcDlIbHl1RGtBaWVWMVZhaVVQLUJXQjAzT0JvazZPTEN2S2VoMC1DZ2Z2VzlfdEdTVE5Zb1JnTHlKSk55ektHcWhzMkdMcDRhQXNsWUlIWEFPSVdzUjBPMm1hYjVYb01Fd0dEdkF2R1E?oc=5",
+     "t": "2026-12-29T13:57+00:00",
+     "title": "Fyra utmaningar för Riksbanken 2027",
+     "source": "Dagens Nyheter",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10cnloWE1oVWVHVFdUbFdjTFFaUi1scDVHM3h1Q1Z2Ync5cmF3ZHRPZUhhT09KMG9BTUR3cV9hdGZibEVrdU1iNXdMRW1iNmhNcXhUd1M0Vy11VXdELUNid0dRMW15YWEwNXVidDludw?oc=5",
+     "kind": "makro"
+    },
+    {
+     "t": "2026-12-29T13:57+00:00",
+     "title": "Riksbanken utsätts för ständiga cyberhot: ”Attacker hela tiden”",
+     "source": "Dagens Nyheter",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUVmX2FobHpRUTF2ZHp2dnB1VkdweTc2RlFiY0F4b19LZ2RPVE9Jd2IyM1lqSmJ6bE5jMEFrcnlDdFVOZDdGQTB4N1g1Qmt5a0haWi1tRWphOXV1NGo0MVU4WjRyMGdhSEYtUEVESzJudVY1YW1fUENJZTlERlJIazk5UTRWQVZNMHNVSHVDNlM?oc=5",
      "kind": "makro"
     }
    ],
@@ -1180,19 +1165,19 @@
     {
      "id": "vad",
      "title": "Vad hände?",
-     "text": "[[index|OMXS30]] steg 4,7 % den senaste månaden (24 november–23 december) och står på 3365 punkter. En vanlig månad rör sig index ungefär ±4,6 %, så rörelsen var lite mer än vanligt (1,0 [[sigma-move|standardavvikelser]]). **21 av 30** aktier gick upp. Bäst gick Saab B (+23,5 %), Volvo B (+13,4 %), SKF B (+11,3 %); sämst SCA B (−5,5 %), Nibe B (−4,8 %), H&M B (−4,0 %).",
+     "text": "[[index|OMXS30]] steg 4,0 % den senaste månaden (26 november–29 december) och står på 3381 punkter. En vanlig månad rör sig index ungefär ±4,6 %, så rörelsen var inom det normala (0,9 [[sigma-move|standardavvikelser]]). **22 av 29** aktier gick upp. Bäst gick Saab B (+23,6 %), Lifco B (+10,1 %), Skanska B (+9,7 %); sämst Nibe B (−8,5 %), SCA B (−7,4 %), H&M B (−5,4 %).",
      "explain": "Index är ett snitt av de 30 största bolagen, där stora bolag väger mer. Att jämföra med en \"vanlig\" period visar om något särskilt hände eller om det bara var normalt brus. Under 1 standardavvikelse är vardag – det händer ungefär två gånger av tre."
     },
     {
      "id": "varfor",
      "title": "Varför?",
      "bullets": [
-      "**Största bidragen till indexet** kom från Saab B (+23,5 %), Volvo B (+13,4 %), ABB (+6,1 %). De tre flyttade index ungefär 2,04 procentenheter av totalt 4,69. Stora bolag väger tyngst i indexet.",
-      "**Sektorer:** bäst gick industri (+8,7 %), sämst råvaror & material (−2,2 %).",
-      "**Omvärlden** samma period: S&P 500 +2,5 %, Euro Stoxx 50 +4,0 %, dollarn steg 2,3 % mot kronan (svagare krona), oljan −0,8 %, USA:s 10-årsränta +12 punkter.",
+      "**Största bidragen till indexet** kom från ABB (+7,7 %), Saab B (+23,6 %), Atlas Copco A (+6,9 %). De tre flyttade index ungefär 2,18 procentenheter av totalt 3,97. Stora bolag väger tyngst i indexet.",
+      "**Sektorer:** bäst gick industri (+8,4 %), sämst råvaror & material (−4,2 %).",
+      "**Omvärlden** samma period: S&P 500 +2,9 %, Euro Stoxx 50 +4,7 %, dollarn steg 3,1 % mot kronan (svagare krona), oljan −8,1 %, USA:s 10-årsränta +22 punkter.",
       "**Teman i nyheterna:** räntor och inflation, AI och teknik, olja och energi.",
-      "Saab B (+23,5 %) – i nyheterna under perioden: ”Brasilien vill ha svenskt lån på 10 miljarder för Saab-affär” (Affärsvärlden).",
-      "Volvo B (+13,4 %) – i nyheterna under perioden: ”AB Volvo inviger nya jättefabriken” (DI)."
+      "Saab B (+23,6 %) – i nyheterna under perioden: ”Saab i topp när försvarsaktierna lyfter” (EFN).",
+      "Lifco B (+10,1 %) – i nyheterna under perioden: ”Lifco köper Ravelli – årets 16:e nyförvärv” (Affärsvärlden)."
      ],
      "explain": "Börsen rör sig av många skäl samtidigt, och ingen vet exakt varför. Här visas det som syns i datan: vilka bolag som flyttade index mest, vilka branscher som drog och vad som hände i omvärlden. Nyheter visas som \"i nyheterna\" – att två saker händer samtidigt betyder inte att den ena orsakade den andra."
     },
@@ -1200,7 +1185,7 @@
      "id": "problem",
      "title": "Problem och risker",
      "bullets": [
-      "**Allt rör sig ihop:** [[avg-correlation|snittkorrelationen]] är 0,40, högre än 85 % av året. Då hjälper det mindre att sprida pengarna på många aktier."
+      "**Stigande räntor i USA:** högre ränta gör framtida vinster mindre värda idag ([[dcf|diskontering]]) och brukar pressa tillväxtbolag mest."
      ],
      "explain": "Det här är saker i datan som kan vara svagheter eller risker. Det betyder inte att börsen kommer att falla – bara att det finns mer att vara uppmärksam på."
     },
@@ -1208,10 +1193,10 @@
      "id": "fordelar",
      "title": "Det som ser bra ut",
      "bullets": [
-      "**Bred uppgång:** 21 av 30 aktier steg – det är inte bara några få bolag som drar.",
+      "**Bred uppgång:** 22 av 29 aktier steg – det är inte bara några få bolag som drar.",
       "**Nära toppen:** index är bara 0,0 % från sin högsta nivå det senaste året.",
       "**Svagare krona:** exportbolagens intäkter i dollar och euro blir fler kronor, vilket lyfter vinsterna räknat i SEK.",
-      "**Lugn i USA:** VIX står på 15,7 – låg förväntad oro."
+      "**Billigare olja** (−8,1 %): lägre kostnader för industri och transporter, och mindre tryck på inflationen."
      ],
      "explain": "Ljuspunkter i datan. Precis som riskerna säger de något om läget just nu, inte om vad som händer i morgon."
     },
@@ -1219,8 +1204,8 @@
      "id": "framtid",
      "title": "Framtidspaning",
      "bullets": [
-      "**Vad historiken säger:** sedan 2010 har månaden efter en mycket stark månad (844 tillfällen) slutat plus i **58 %** av fallen, med en mittenavkastning på +0,8 %. Det kan jämföras med 60 % och +1,0 % för alla perioder. Skillnaden är liten – **historiken ger ingen tydlig riktning**.",
-      "**Svängningar:** de senaste veckornas svängningar är ungefär normala. Volatilitet är trögrörlig: när den legat på den här nivån har den nästa månad i snitt legat runt 14 % per år (normalt 15 %). Det säger något om *hur mycket* börsen kan röra sig – inte åt vilket håll.",
+      "**Vad historiken säger:** sedan 2010 har månaden efter en stark månad (844 tillfällen) slutat plus i **56 %** av fallen, med en mittenavkastning på +0,4 %. Det kan jämföras med 60 % och +1,0 % för alla perioder. Skillnaden är liten – **historiken ger ingen tydlig riktning**.",
+      "**Svängningar:** de senaste veckornas svängningar är ungefär normala. Volatilitet är trögrörlig: när den legat på den här nivån har den nästa månad i snitt legat runt 13 % per år (normalt 15 %). Det säger något om *hur mycket* börsen kan röra sig – inte åt vilket håll.",
       "**Att hålla koll på:** nyheter om räntor och inflation, kronans utveckling (viktigt för exportbolagen), räntorna i USA och besked från Riksbanken.",
       "**Rapportsäsong för helåret** (slutet av januari–februari): många bolag rapporterar och ger utdelningsförslag – enskilda aktier kan röra sig mycket.",
       "**December**: Nasdaq ser över vilka bolag som ingår i OMXS30, och många fonder ombalanserar inför årsskiftet.",
