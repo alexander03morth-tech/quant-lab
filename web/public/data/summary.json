@@ -1,445 +1,441 @@
 {
- "date": "2026-12-29",
- "generatedAt": "2026-12-29T23:28+01:00",
- "headline": "Stockholmsbörsen stod nästan still (+0,1 %)",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T23:35+01:00",
+ "headline": "Stockholmsbörsen stod nästan still (+0,0 %)",
  "index": {
-  "level": 3380.5154,
-  "r1d": 0.0010113114503180753,
-  "r5d": 0.029881978591530745,
-  "r1m": 0.03971713671478394,
-  "rYtd": 0.1725808454475768,
-  "sigma": 0.0971460635435006,
-  "sd": 0.010410215436729712
+  "level": 3380.7053,
+  "r1d": 5.481405227603098e-05,
+  "r5d": 0.023367660458118777,
+  "r1m": 0.02517380424399529,
+  "rYtd": 0.1726467150195805,
+  "sigma": 0.005266006094152521,
+  "sd": 0.010409036999956685
  },
  "breadth": {
-  "up": 15,
-  "down": 13,
-  "total": 29
+  "up": 14,
+  "down": 14,
+  "total": 30
  },
  "sectors": [
   {
-   "name": "Finans",
-   "ret": 0.003764551508627515,
-   "n": 6
-  },
-  {
-   "name": "Råvaror & material",
-   "ret": 0.002023666082865083,
-   "n": 2
-  },
-  {
-   "name": "Industri",
-   "ret": 0.0012111094962367576,
-   "n": 13
-  },
-  {
    "name": "Informationsteknik",
-   "ret": 0.0006672597864768592,
+   "ret": 0.006355518908365387,
    "n": 2
+  },
+  {
+   "name": "Dagligvaror",
+   "ret": 0.003765833618623704,
+   "n": 1
   },
   {
    "name": "Telekom & kommunikation",
-   "ret": -0.0006168894878343933,
+   "ret": 0.002284924243094344,
+   "n": 2
+  },
+  {
+   "name": "Råvaror & material",
+   "ret": 0.0007916705804387192,
    "n": 2
   },
   {
    "name": "Sällanköpsvaror",
-   "ret": -0.0007269358462256292,
+   "ret": 0.0005772585946699493,
    "n": 2
   },
   {
    "name": "Hälsovård",
-   "ret": -0.003468516542155853,
+   "ret": -0.0013386880856760541,
    "n": 1
   },
   {
-   "name": "Dagligvaror",
-   "ret": -0.009494743981010356,
-   "n": 1
+   "name": "Industri",
+   "ret": -0.0014089906947104462,
+   "n": 13
+  },
+  {
+   "name": "Finans",
+   "ret": -0.002092866255613446,
+   "n": 7
   }
  ],
  "dispersion": {
-  "today": 0.004931498995260242,
-  "percentile": 0.003968253968253968
+  "today": 0.00412514750342575,
+  "percentile": 0.0
  },
  "movers": [
   {
-   "ticker": "SAAB-B.ST",
-   "name": "Saab B",
-   "sector": "Industri",
-   "ret": 0.010479434110558072,
-   "abn": 0.009768608507522354,
-   "beta": 0.7028750666396114,
-   "volRatio": 0.6467890792280361,
-   "sigma": 0.4267857173334306,
-   "news": {
-    "t": "2026-12-29T09:41+00:00",
-    "title": "Saab i topp när försvarsaktierna lyfter",
-    "source": "EFN",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yVmlvWDdFQkloZG5PTUhKMF9PR04yakdMWnFxWHp3b1ByLU9WX0p0NDJ6b2x3WHFnaGZiY0FzWVRULTJiVVppcHdzYXY5TnVHTlRJUGkybFdPV1VCbHg0TUJnWHY?oc=5"
-   }
-  },
-  {
-   "ticker": "SHB-A.ST",
-   "name": "Handelsbanken A",
-   "sector": "Finans",
-   "ret": 0.00910232266164468,
-   "abn": 0.008487537711560685,
-   "beta": 0.6079086219093364,
-   "volRatio": 0.4800180488227518,
-   "sigma": 0.8331272301806465,
-   "news": {
-    "t": "2026-12-29T10:19+00:00",
-    "title": "Fonderna med störst utflöden – Handelsbanken i topp",
-    "source": "Placera.se",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0dLTkJjcTI0bjNkdXltRXFuTTF4TFFOWFVOakJwYy1ublAxd2JxNmpGMXJuWjJPQXFhcHZUQ2dRWXF1OVQ1M0MwVFU4Zm9PLU1uaEwzSE1PeUpJNlktZENKTVowU3JILXF1S0hNQ1hZRUdHQlZxa05la2UxOGRFOGJrNzlFek9Dc0tVaDNZcXVZRVFXd1E?oc=5"
-   }
-  },
-  {
-   "ticker": "SEB-A.ST",
-   "name": "SEB A",
-   "sector": "Finans",
-   "ret": 0.008184882041405883,
-   "abn": 0.0073164973611411265,
-   "beta": 0.8586718562235542,
-   "volRatio": 0.5108546814635316,
-   "sigma": 0.598812788291795,
-   "news": null
-  },
-  {
-   "ticker": "LIFCO-B.ST",
-   "name": "Lifco B",
-   "sector": "Industri",
-   "ret": 0.005736137667303964,
-   "abn": 0.004764935487262621,
-   "beta": 0.9603393492043254,
-   "volRatio": 0.6592206259986105,
-   "sigma": 0.3369662306700983,
-   "news": {
-    "t": "2026-12-29T14:18+00:00",
-    "title": "Lifco köper Ravelli – årets 16:e nyförvärv",
-    "source": "Affärsvärlden",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1J4RjVtVWgxZ3ZESXRLRmMwYzhYai1BNUZZRVlxTDAyT1VXSkpvdTlWSXotYlZyMzYyTFBYQmhld2otYWtrSHdTcTdIWlRVM3VaVXBGeGgtUGxLTG9IQTlmQnkwY3YzRjlod1ZzakNnNHFWczFFRGZKTkxReFpPWDlMWQ?oc=5"
-   }
-  },
-  {
-   "ticker": "EVO.ST",
-   "name": "Evolution",
-   "sector": "Sällanköpsvaror",
-   "ret": 0.005670665212649917,
-   "abn": 0.005408388956845059,
-   "beta": 0.25934271358478905,
-   "volRatio": 0.5965074047322668,
-   "sigma": 0.3376592109487844,
-   "news": null
-  },
-  {
-   "ticker": "SWED-A.ST",
-   "name": "Swedbank A",
-   "sector": "Finans",
-   "ret": 0.005467196819085585,
-   "abn": 0.004714319453512109,
-   "beta": 0.7444564830514698,
-   "volRatio": 0.6505377278329929,
-   "sigma": 0.45730313913103143,
-   "news": {
-    "t": "2026-12-29T05:44+00:00",
-    "title": "Hushållens köpkraft stärks marginellt 2027 – Swedbank",
-    "source": "Börsvärlden",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSm9xR05LSVo2RlRNZ290YjdDM19LWjdieGxEdGZxNEJNZDJQeEw2Wmphb0c0NlZKNTg0eGt6T0U0aDRUQjRqdENHMTA0SkNBT3FGSGZxN1UybkExWHdoWTlXY0JmVUxHelZjaWdwWjFIbEF6VE1CQnBhU1ZMSUNvaDNKZjlVbi11TVNaTg?oc=5"
-   }
-  },
-  {
-   "ticker": "EPI-A.ST",
-   "name": "Epiroc A",
-   "sector": "Industri",
-   "ret": 0.005403158769742289,
-   "abn": 0.003854211126905889,
-   "beta": 1.5316227679902448,
-   "volRatio": 0.5076347280483032,
-   "sigma": 0.25928773227085755,
-   "news": null
-  },
-  {
-   "ticker": "ADDT-B.ST",
-   "name": "Addtech B",
-   "sector": "Industri",
-   "ret": 0.005113636363636376,
-   "abn": 0.0038343397527791515,
-   "beta": 1.2649877646049228,
-   "volRatio": 0.3851948995696654,
-   "sigma": 0.2936560295076997,
-   "news": null
-  },
-  {
-   "ticker": "ABB.ST",
-   "name": "ABB",
-   "sector": "Industri",
-   "ret": 0.004897388059701413,
-   "abn": 0.0036381621975772886,
-   "beta": 1.2451415058418212,
-   "volRatio": 0.6532586754339837,
-   "sigma": 0.26208261393766286,
-   "news": null
-  },
-  {
-   "ticker": "SCA-B.ST",
-   "name": "SCA B",
-   "sector": "Råvaror & material",
-   "ret": 0.004710315591144543,
-   "abn": 0.0041780384704553815,
-   "beta": 0.5263236370178052,
-   "volRatio": 0.7202681391189456,
-   "sigma": 0.3593377902629892,
-   "news": null
-  },
-  {
-   "ticker": "EQT.ST",
-   "name": "EQT",
-   "sector": "Finans",
-   "ret": 0.0029761904761906877,
-   "abn": 0.0019035400371250945,
-   "beta": 1.0606529162981648,
-   "volRatio": 0.3966107594424388,
-   "sigma": 0.1360092799468963,
-   "news": {
-    "t": "2026-12-29T08:17+00:00",
-    "title": "EQT höjer miljardbudet på Kakaku – med en enda yen",
-    "source": "Dagens PS",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yQTVsOHN3NTdhY0d6TGlOMnZNaFRIRWJURm8zbXB1eDM1VGNMcTgzejJDVWVValRwMFZQNGF2czlwY0tERU9PVkZwVjdLZ3pmdUNWRzRDUk05STd6YVRzRHhSb3JZQjZEQlZwdlR5NFJQS3hRYVVNTXZB?oc=5"
-   }
-  },
-  {
-   "ticker": "VOLV-B.ST",
-   "name": "Volvo B",
-   "sector": "Industri",
-   "ret": 0.0025517436915225566,
-   "abn": 0.0013552992178007316,
-   "beta": 1.1830623230316655,
-   "volRatio": 0.4692554341854938,
-   "sigma": 0.16643674146146384,
+   "ticker": "HEXA-B.ST",
+   "name": "Hexagon B",
+   "sector": "Informationsteknik",
+   "ret": 0.007380073800737907,
+   "abn": 0.007325368579654789,
+   "beta": 0.9980145384551249,
+   "volRatio": 0.9676618134875893,
+   "sigma": 0.3745087491266011,
    "news": null
   },
   {
    "ticker": "ERIC-B.ST",
    "name": "Ericsson B",
    "sector": "Informationsteknik",
-   "ret": 0.0013345195729537185,
-   "abn": 0.0005959602178850623,
-   "beta": 0.7302986185278197,
-   "volRatio": 0.4121566392431102,
-   "sigma": 0.0663633633080503,
-   "news": {
-    "t": "2026-12-29T10:15+00:00",
-    "title": "Ericssons vd: Så kan vi möta hotet från Musk",
-    "source": "EFN",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WMmZSZFdNN01JSTdsdDEyYnRGYVNpY0traGJwSW9ybVdpeTNSMngyaENCNGtzSUFJb0V3ektPOUJ5OVFkUU5tYW9LdjNOM1ZXblk5M0VtMGZRcU1JSGxWS2Nock9vYnEzUkE?oc=5"
-   }
+   "ret": 0.005330964015992867,
+   "abn": 0.005290918966775497,
+   "beta": 0.7305617365363383,
+   "volRatio": 0.6222002738100572,
+   "sigma": 0.265214668216877,
+   "news": null
   },
   {
    "ticker": "TELIA.ST",
    "name": "Telia",
    "sector": "Telekom & kommunikation",
-   "ret": 0.00112401648557503,
-   "abn": 0.0010934247414510158,
-   "beta": 0.030249577530633807,
-   "volRatio": 0.6198852408491815,
-   "sigma": 0.08654376593315669,
-   "news": {
-    "t": "2026-12-29T14:03+00:00",
-    "title": "Eastnine förlänger hyresavtal med Telia i Vilnius",
-    "source": "DI",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zaUNtbW8zMnpqbF9LdWlwM3ZuZnRiOEJCQS01R2hlc281emMxX0xGV05qNTYyVG9iSklZTWlfMnZYZElIUklyXzYwa2Etb2ZEcEdrMXY2N3g2bENWYkNYTmVjM3RNd2prbFlHRW9BVnMwNk1hT3hBcnVwYXJsQQ?oc=5"
-   }
-  },
-  {
-   "ticker": "SKA-B.ST",
-   "name": "Skanska B",
-   "sector": "Industri",
-   "ret": 0.000301204819277201,
-   "abn": -0.0007721929368649373,
-   "beta": 1.0613918746836455,
-   "volRatio": 0.46082938021516145,
-   "sigma": 0.021054791836187987,
-   "news": {
-    "t": "2026-12-29T15:02+00:00",
-    "title": "Skanska får broorder i Kalifornien",
-    "source": "Affärsvärlden",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lQTBlS21rb2tfLVpnT284TVpHUDVMYTgtSHhXcTJxckhScFpCSmVNdmxHWmJ3bGNmX1JFMnRsN3FSal8zNW5NdlhQWTU1QzJMazBQREFQYmY0ZUs2OGdXMTBsbHhwVnU4dTI1emZ6dWp0MEM0ckVyaUVQbw?oc=5"
-   }
-  },
-  {
-   "ticker": "HEXA-B.ST",
-   "name": "Hexagon B",
-   "sector": "Informationsteknik",
-   "ret": 0.0,
-   "abn": -0.0010091547861914914,
-   "beta": 0.997867458016118,
-   "volRatio": 0.5453929087384279,
-   "sigma": 0.0,
-   "news": {
-    "t": "2026-12-29T09:46+00:00",
-    "title": "Hexagon om Ryssland: ”Tar uppgifterna på allvar”",
-    "source": "DI",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04UFgwVDQzZFBweVJvMkV1M3BIWk1zQUZfTUFmYTVlSXlpOWJRZEVPY1BVbXFRZ2EwNG5tWkx2azdwYlMxRHhfUnNSOWVlVFRfMnRuS3luMzkza1N4cmxxS2M5aE14SU1ZLU95a2xMalZUUzVKXzhfekFFVkE?oc=5"
-   }
-  },
-  {
-   "ticker": "INVE-B.ST",
-   "name": "Investor B",
-   "sector": "Finans",
-   "ret": -0.00023419203747077066,
-   "abn": -0.0012013274274142384,
-   "beta": 0.9563180458792259,
-   "volRatio": 0.7199423244393051,
-   "sigma": -0.021281892062764752,
+   "ret": 0.0048652694610780145,
+   "abn": 0.004863624134947678,
+   "beta": 0.030016502375183763,
+   "volRatio": 0.7755962956440213,
+   "sigma": 0.37490843280201136,
    "news": null
   },
   {
    "ticker": "BOL.ST",
    "name": "Boliden",
    "sector": "Råvaror & material",
-   "ret": -0.0006629834254143763,
-   "abn": -0.002679177277547522,
-   "beta": 1.9936428599706024,
-   "volRatio": 0.4114015151402011,
-   "sigma": -0.022362901946302208,
-   "news": null
-  },
-  {
-   "ticker": "SKF-B.ST",
-   "name": "SKF B",
-   "sector": "Industri",
-   "ret": -0.0018070112034694885,
-   "abn": -0.0031581733318276654,
-   "beta": 1.3360494711428537,
-   "volRatio": 0.38998147003249484,
-   "sigma": -0.09711559984488595,
-   "news": {
-    "t": "2026-12-29T12:34+00:00",
-    "title": "SKF Vertevo klättrar på trevande börs",
-    "source": "DI",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YNEptTldSWUZVSHhvTFlGblNEaDVrOGdaZ3pxd0NBUVp6T2JJRHd5LVc1bEczR1dPRzBBdUc0YVN6ZkFaSzVMMGJKb3lZZ0xGSE1pZXBQcFJ4MWYyODVsaEdJQXVmN1RpU2ZQLUN3?oc=5"
-   }
-  },
-  {
-   "ticker": "ALFA.ST",
-   "name": "Alfa Laval",
-   "sector": "Industri",
-   "ret": -0.0021897810218979297,
-   "abn": -0.0032697117392229773,
-   "beta": 1.0678517651366355,
-   "volRatio": 0.5875125205801139,
-   "sigma": -0.1524039166604885,
-   "news": null
-  },
-  {
-   "ticker": "TEL2-B.ST",
-   "name": "Tele2 B",
-   "sector": "Telekom & kommunikation",
-   "ret": -0.0023577954612438168,
-   "abn": -0.0024769173422939457,
-   "beta": 0.11778951085015682,
-   "volRatio": 0.7651099404204175,
-   "sigma": -0.17931604226007342,
-   "news": null
-  },
-  {
-   "ticker": "ASSA-B.ST",
-   "name": "Assa Abloy B",
-   "sector": "Industri",
-   "ret": -0.0027369992535455356,
-   "abn": -0.003663319267862243,
-   "beta": 0.9159591874742082,
-   "volRatio": 0.5072984536522612,
-   "sigma": -0.20237075572700738,
-   "news": null
-  },
-  {
-   "ticker": "INDU-C.ST",
-   "name": "Industrivärden C",
-   "sector": "Finans",
-   "ret": -0.0029090909090909722,
-   "abn": -0.004075223534048284,
-   "beta": 1.1530895102498266,
-   "volRatio": 0.7023810870791557,
-   "sigma": -0.21784167012265943,
-   "news": null
-  },
-  {
-   "ticker": "ATCO-A.ST",
-   "name": "Atlas Copco A",
-   "sector": "Industri",
-   "ret": -0.0033163265306123124,
-   "abn": -0.004958234442497591,
-   "beta": 1.6235432827037306,
-   "volRatio": 0.43596710470287225,
-   "sigma": -0.16802090257926622,
+   "ret": 0.0048651039363112325,
+   "abn": 0.0047558305330935476,
+   "beta": 1.9935290072591165,
+   "volRatio": 0.6299320308723185,
+   "sigma": 0.16411274101054393,
    "news": null
   },
   {
    "ticker": "SAND.ST",
    "name": "Sandvik",
    "sector": "Industri",
-   "ret": -0.0034149117814455954,
-   "abn": -0.005151936078150365,
-   "beta": 1.7175957971784501,
-   "volRatio": 0.4768397237437485,
-   "sigma": -0.1605485075483964,
-   "news": null
-  },
-  {
-   "ticker": "AZN.ST",
-   "name": "AstraZeneca",
-   "sector": "Hälsovård",
-   "ret": -0.003468516542155853,
-   "abn": -0.003714901334381687,
-   "beta": 0.24362899495337617,
-   "volRatio": 0.5499251142807613,
-   "sigma": -0.20689956227661258,
-   "news": null
-  },
-  {
-   "ticker": "NIBE-B.ST",
-   "name": "Nibe B",
-   "sector": "Industri",
-   "ret": -0.005273250239693161,
-   "abn": -0.0060600417145006335,
-   "beta": 0.777991265262558,
-   "volRatio": 0.8027724204307112,
-   "sigma": -0.2349049667413662,
+   "ret": 0.003997715591090856,
+   "abn": 0.0039035625731018617,
+   "beta": 1.7176803042194524,
+   "volRatio": 0.6854363861413488,
+   "sigma": 0.18794574901232106,
    "news": {
-    "t": "2026-12-29T15:02+00:00",
-    "title": "Nibe får en ny publik blankare",
-    "source": "Affärsvärlden",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVWVUVHhiZVlydmctbk9BUjJJeFZ2Tmp2VFlGUF90V2l5WHZnLThOUUU4WnVTOTVVTURxWm1YU0huMDZsX2x3R0NVN1hfYUoyTUdsV3BxdG1PZ3JGaW9aVk5SNGRMWkhoTWdfSEdmaHZROTV6ZVE?oc=5"
-   }
-  },
-  {
-   "ticker": "HM-B.ST",
-   "name": "H&M B",
-   "sector": "Sällanköpsvaror",
-   "ret": -0.007124536905101175,
-   "abn": -0.007761186254046771,
-   "beta": 0.6295284689453067,
-   "volRatio": 0.39521920341959754,
-   "sigma": -0.48730346457776125,
-   "news": {
-    "t": "2026-12-29T10:28+00:00",
-    "title": "H&M börjar sälja hantlar",
-    "source": "Placera.se",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QdUJpblVhamtxRUp4SUppTEVyUzJBTXpzb3hMVGRDQ0FvVVp2OF9OT2t1bWdmOVV2ejJZZENpcTkzOW55T3dRZC1XdDBsYjBUYUZ3aTZrTUlCdGFIWGNjYmNuVTNDMkZDWXMxaTZaTDJCdy1R?oc=5"
+    "t": "2026-12-30T15:55+00:00",
+    "title": "Swedbank Robur minskar innehav i Sandvik",
+    "source": "EFN",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XV0M3bjU2X1lublhlcFM3Ym80cUxUSGRHbFk1VUh0M0NIVnNId1NXT25VSG1JOGJDblNJNm9GYnlHdFJfYVJrVjFabk5HZk93bEtBMWM4YlE5OEd1Z1Q1cG1iSHVkQQ?oc=5"
    }
   },
   {
    "ticker": "ESSITY-B.ST",
    "name": "Essity B",
    "sector": "Dagligvaror",
-   "ret": -0.009494743981010356,
-   "abn": -0.009807042873868186,
-   "beta": 0.3088058508183678,
-   "volRatio": 0.5718012491694758,
-   "sigma": -0.7721049456215815,
+   "ret": 0.003765833618623704,
+   "abn": 0.0037489099541003694,
+   "beta": 0.3087468234990338,
+   "volRatio": 0.569729545634643,
+   "sigma": 0.3058333561058245,
+   "news": null
+  },
+  {
+   "ticker": "ASSA-B.ST",
+   "name": "Assa Abloy B",
+   "sector": "Industri",
+   "ret": 0.0032435129740520097,
+   "abn": 0.0031933033873176417,
+   "beta": 0.9159984465575329,
+   "volRatio": 1.081843592568103,
+   "sigma": 0.2398060991181431,
+   "news": {
+    "t": "2026-12-30T11:28+00:00",
+    "title": "Assa Abloy slutför försäljning – reavinst på 850 miljoner",
+    "source": "EFN",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOZkVFTWNlVkVycFdTZkpWTzNqTk5jUnBDMl9lRGxKZ2RVUDJITXh3TWtxTnJHTXZPX0h5YlJvZmkwWk42d2xHY2NyZDRHbXNJcnhLeldnQ1JzdTFoV05oYWxiaXdURnotdk9Gd0RZdE5vREVKS1Bac2ln?oc=5"
+   }
+  },
+  {
+   "ticker": "VOLV-B.ST",
+   "name": "Volvo B",
+   "sector": "Industri",
+   "ret": 0.0016968325791855143,
+   "abn": 0.0016319762332146495,
+   "beta": 1.1832065552144055,
+   "volRatio": 0.5671757594879671,
+   "sigma": 0.11068898390768052,
+   "news": null
+  },
+  {
+   "ticker": "SKA-B.ST",
+   "name": "Skanska B",
+   "sector": "Industri",
+   "ret": 0.001505570611261664,
+   "abn": 0.001447380447102287,
+   "beta": 1.061592087122931,
+   "volRatio": 2.062919639287024,
+   "sigma": 0.10529639513621263,
+   "news": null
+  },
+  {
+   "ticker": "SWED-A.ST",
+   "name": "Swedbank A",
+   "sector": "Finans",
+   "ret": 0.0012357884330203017,
+   "abn": 0.0011949891426042173,
+   "beta": 0.7443217336063493,
+   "volRatio": 0.9316912619043061,
+   "sigma": 0.10341711206879392,
+   "news": {
+    "t": "2026-12-30T15:55+00:00",
+    "title": "Swedbank Robur minskar innehav i Sandvik",
+    "source": "EFN",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XV0M3bjU2X1lublhlcFM3Ym80cUxUSGRHbFk1VUh0M0NIVnNId1NXT25VSG1JOGJDblNJNm9GYnlHdFJfYVJrVjFabk5HZk93bEtBMWM4YlE5OEd1Z1Q1cG1iSHVkQQ?oc=5"
+   }
+  },
+  {
+   "ticker": "EVO.ST",
+   "name": "Evolution",
+   "sector": "Sällanköpsvaror",
+   "ret": 0.000867490782910485,
+   "abn": 0.000853268653700905,
+   "beta": 0.2594613720211869,
+   "volRatio": 0.7239195135569865,
+   "sigma": 0.05165147298344786,
+   "news": null
+  },
+  {
+   "ticker": "SEB-A.ST",
+   "name": "SEB A",
+   "sector": "Finans",
+   "ret": 0.00047755491881562584,
+   "abn": 0.00043048256211175497,
+   "beta": 0.8587643998080148,
+   "volRatio": 0.7997491484079211,
+   "sigma": 0.034917250229088564,
+   "news": null
+  },
+  {
+   "ticker": "SKF-B.ST",
+   "name": "SKF B",
+   "sector": "Industri",
+   "ret": 0.00036205648081111264,
+   "abn": 0.0002888209465579853,
+   "beta": 1.3360722517709516,
+   "volRatio": 0.516554854832915,
+   "sigma": 0.019457692665343855,
+   "news": null
+  },
+  {
+   "ticker": "HM-B.ST",
+   "name": "H&M B",
+   "sector": "Sällanköpsvaror",
+   "ret": 0.0002870264064294137,
+   "abn": 0.0002525239003376732,
+   "beta": 0.6294463674751464,
+   "volRatio": 0.6415728258194371,
+   "sigma": 0.01962258906895251,
+   "news": {
+    "t": "2026-12-30T06:18+00:00",
+    "title": "H&M-ägarens lyxhem efter fasankonflikten",
+    "source": "Expressen",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHVhdDdCUV9CNE5iS21yMG1sQVZ2TlEtNTNQZUhKRG9kVVBLLXp2dUdfR3B6V0oyQXZkeUhEbE4teU5QNE91dzluZV96ZkdmSi1HUWpyNmY0Z3pKMGZsREdpUWE4NkNaeUNXaHVrNU45cXJsSzB2aTNXdm53aWp1anl3?oc=5"
+   }
+  },
+  {
+   "ticker": "EPI-A.ST",
+   "name": "Epiroc A",
+   "sector": "Industri",
+   "ret": 0.0,
+   "abn": -8.396898278946124e-05,
+   "beta": 1.531887888284791,
+   "volRatio": 0.497997371301177,
+   "sigma": 0.0,
+   "news": null
+  },
+  {
+   "ticker": "NIBE-B.ST",
+   "name": "Nibe B",
+   "sector": "Industri",
+   "ret": 0.0,
+   "abn": -4.264234228486241e-05,
+   "beta": 0.7779454449038974,
+   "volRatio": 0.5330992539119019,
+   "sigma": 0.0,
+   "news": {
+    "t": "2026-12-30T15:17+00:00",
+    "title": "Citadel Advisors inte längre publik blankare i Nibe",
+    "source": "Börsvärlden",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOVlyVDYwNmJVWFo5MWNnRFhFU1U1WktkWXBRaHpXbkNMZl9ncFk0eWFjU0tCSEtiZnZNc0pRR01TV1l5Wjl4MHI3c1RCUXVQT1VBRklrNHlhNkFaYTA1dFlSVkR3aWdLWllXZkYxZDdQckdZLXJLWms3ZDItdzF3S0Q2VTNQZHhfeFlfcg?oc=5"
+   }
+  },
+  {
+   "ticker": "TEL2-B.ST",
+   "name": "Tele2 B",
+   "sector": "Telekom & kommunikation",
+   "ret": -0.0002954209748893266,
+   "abn": -0.0003018676695910654,
+   "beta": 0.11761025565624522,
+   "volRatio": 0.5050997349055278,
+   "sigma": -0.022472799540454603,
+   "news": {
+    "t": "2026-12-30T14:57+00:00",
+    "title": "Hacksaw, Handelsbanken, Tele2: här är högutdelarna 2027 enligt analytikerna",
+    "source": "Finanstid",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IR3duaTZrbldmcnZxN1ZWTXlTMnZTZFlWbEpmc3VESkFJWUw0eXEtTVlDRWYxMGlzRUNXaVZIQTlhTmI1V0VpU3M3YUdJQTJpNktaMllmU2ppTzJ6WnNmVjZnZHl5TnA5Z3IzSkNfTHBfMnM?oc=5"
+   }
+  },
+  {
+   "ticker": "SHB-A.ST",
+   "name": "Handelsbanken A",
+   "sector": "Finans",
+   "ret": -0.0009331259720062324,
+   "abn": -0.0009664445440821642,
+   "beta": 0.6078472707718654,
+   "volRatio": 0.6625979201942528,
+   "sigma": -0.08537076804844658,
+   "news": {
+    "t": "2026-12-30T14:57+00:00",
+    "title": "Hacksaw, Handelsbanken, Tele2: här är högutdelarna 2027 enligt analytikerna",
+    "source": "Finanstid",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IR3duaTZrbldmcnZxN1ZWTXlTMnZTZFlWbEpmc3VESkFJWUw0eXEtTVlDRWYxMGlzRUNXaVZIQTlhTmI1V0VpU3M3YUdJQTJpNktaMllmU2ppTzJ6WnNmVjZnZHl5TnA5Z3IzSkNfTHBfMnM?oc=5"
+   }
+  },
+  {
+   "ticker": "NDA-SE.ST",
+   "name": "Nordea",
+   "sector": "Finans",
+   "ret": -0.001098901098900984,
+   "abn": -0.001139254023268273,
+   "beta": 0.7361784559200452,
+   "volRatio": 0.4230822701771293,
+   "sigma": -0.08515761231057264,
+   "news": null
+  },
+  {
+   "ticker": "AZN.ST",
+   "name": "AstraZeneca",
+   "sector": "Hälsovård",
+   "ret": -0.0013386880856760541,
+   "abn": -0.0013520340314162097,
+   "beta": 0.2434767214974094,
+   "volRatio": 0.867321362006247,
+   "sigma": -0.07985459374758602,
+   "news": null
+  },
+  {
+   "ticker": "SAAB-B.ST",
+   "name": "Saab B",
+   "sector": "Industri",
+   "ret": -0.0014259787399533153,
+   "abn": -0.0014644684309990975,
+   "beta": 0.7021865643495409,
+   "volRatio": 0.5004521636054007,
+   "sigma": -0.058230368545618694,
+   "news": {
+    "t": "2026-12-30T15:04+00:00",
+    "title": "Saab avslutar året på rekordnivå: ”Genombrottsår globalt”",
+    "source": "DI",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHYxcWlBM2tyZ3h3LVk1RHVKYm56LXhvUWNCR3k5a0Q1cXRJc1FsQm1FR3RSa3FMMUZjSURPR1RWYlUzZVpudWdHRHV5SzljckpkTXBaTm1FQkZzQTVnRGRLQnJZSlZ0SmpaU3A0N25zN1hZcXcxVlg0U1FhY29UaFJocFVXX2dq?oc=5"
+   }
+  },
+  {
+   "ticker": "INVE-B.ST",
+   "name": "Investor B",
+   "sector": "Finans",
+   "ret": -0.0015226048254860514,
+   "abn": -0.0015750216715519063,
+   "beta": 0.9562665756199832,
+   "volRatio": 0.7219124302254201,
+   "sigma": -0.1383680284529849,
+   "news": {
+    "t": "2026-12-30T10:50+00:00",
+    "title": "Investor-tricket som ger fler aktier för samma pengar",
+    "source": "Dagens PS",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYWNVWkdteVdYaXo4Ui12VlNqdUpuTGJObUlvT21zSlF3SFhLRVJhbUpaVFNkMlMyRGt4NnFDeGpyQnNKeHdyb21oZ0dyZ3N2aUotQVNoY1FqN0lxRkpQZzN1R1RERW1zNnZqbzJ6R2lmZEsyUUc1ZXY4clZmeEs3cU9jemQzN1pETEJRY0ZxRGhHNkVC?oc=5"
+   }
+  },
+  {
+   "ticker": "ALFA.ST",
+   "name": "Alfa Laval",
+   "sector": "Industri",
+   "ret": -0.001828822238478467,
+   "abn": -0.00188735614035023,
+   "beta": 1.0678630650585692,
+   "volRatio": 0.7205298698722227,
+   "sigma": -0.12727204894207503,
+   "news": null
+  },
+  {
+   "ticker": "INDU-C.ST",
+   "name": "Industrivärden C",
+   "sector": "Finans",
+   "ret": -0.0029175784099197966,
+   "abn": -0.002980777830430407,
+   "beta": 1.1529784404983028,
+   "volRatio": 0.8880221508501343,
+   "sigma": -0.21845680993461944,
+   "news": null
+  },
+  {
+   "ticker": "SCA-B.ST",
+   "name": "SCA B",
+   "sector": "Råvaror & material",
+   "ret": -0.003281762775433794,
+   "abn": -0.003310620570287182,
+   "beta": 0.5264670947527582,
+   "volRatio": 0.9296353847765139,
+   "sigma": -0.25031062643875723,
+   "news": null
+  },
+  {
+   "ticker": "ATCO-A.ST",
+   "name": "Atlas Copco A",
+   "sector": "Industri",
+   "ret": -0.003839262861530579,
+   "abn": -0.0039282521013761194,
+   "beta": 1.623474932986358,
+   "volRatio": 0.4923294205766463,
+   "sigma": -0.1945001511290049,
+   "news": null
+  },
+  {
+   "ticker": "ABB.ST",
+   "name": "ABB",
+   "sector": "Industri",
+   "ret": -0.005105592944998794,
+   "abn": -0.00517384269611872,
+   "beta": 1.2451141319790742,
+   "volRatio": 0.48175625974410496,
+   "sigma": -0.27321889163642754,
+   "news": null
+  },
+  {
+   "ticker": "ADDT-B.ST",
+   "name": "Addtech B",
+   "sector": "Industri",
+   "ret": -0.006783493499152193,
+   "abn": -0.00685284256047501,
+   "beta": 1.2651693944025566,
+   "volRatio": 0.5278407537202136,
+   "sigma": -0.38954000762790497,
+   "news": null
+  },
+  {
+   "ticker": "EQT.ST",
+   "name": "EQT",
+   "sector": "Finans",
+   "ret": -0.009891196834816984,
+   "abn": -0.009949344447495992,
+   "beta": 1.060815799317113,
+   "volRatio": 0.6313719549566009,
+   "sigma": -0.4520302700313194,
+   "news": null
+  },
+  {
+   "ticker": "LIFCO-B.ST",
+   "name": "Lifco B",
+   "sector": "Industri",
+   "ret": -0.010139416983523608,
+   "abn": -0.010192071103618992,
+   "beta": 0.960595283673427,
+   "volRatio": 1.3030338189102408,
+   "sigma": -0.5956649239326551,
    "news": null
   }
  ],
@@ -447,46 +443,53 @@
   {
    "id": "day",
    "title": "Dagen i korthet",
-   "text": "[[index|OMXS30]] stod nästan still (+0,1 %) och stängde på 3380,5 punkter tisdag 29 december. 15 av 29 aktier gick upp och 13 ner. En vanlig dag rör sig index ungefär ±1,0 %, så dagens rörelse var 0,1 [[sigma-move|standardavvikelser]] – en helt normal dag.",
+   "text": "[[index|OMXS30]] stod nästan still (+0,0 %) och stängde på 3380,7 punkter onsdag 30 december. 14 av 30 aktier gick upp och 14 ner. En vanlig dag rör sig index ungefär ±1,0 %, så dagens rörelse var 0,0 [[sigma-move|standardavvikelser]] – en helt normal dag.",
    "explain": "OMXS30 är ett mått på hur de 30 största och mest handlade bolagen på Stockholmsbörsen gick tillsammans. Att jämföra dagens rörelse med en \"vanlig dag\" är ett sätt att avgöra om något speciellt hände, eller om det bara var vardagligt brus. Under 1 standardavvikelse händer ungefär två dagar av tre."
   },
   {
    "id": "movers",
    "title": "Vinnare och förlorare",
-   "text": "Bäst gick **Saab B** +1,0 %. I nyheterna samma dag: ”Saab i topp när försvarsaktierna lyfter” (EFN); **Handelsbanken A** +0,9 %. I nyheterna samma dag: ”Fonderna med störst utflöden – Handelsbanken i topp” (Placera.se); **SEB A** +0,8 %. Sämst gick **Essity B** −0,9 %; **H&M B** −0,7 %. I nyheterna samma dag: ”H&M börjar sälja hantlar” (Placera.se); **Nibe B** −0,5 %. I nyheterna samma dag: ”Nibe får en ny publik blankare” (Affärsvärlden). Rensat för hur mycket aktien brukar följa börsen ([[beta|beta]]) stack Essity B ut mest, med en [[abnormal-return|bolagsspecifik rörelse]] på −1,0 %.",
+   "text": "Bäst gick **Hexagon B** +0,7 %; **Ericsson B** +0,5 %; **Telia** +0,5 %. Sämst gick **Lifco B** −1,0 %; **EQT** −1,0 %; **Addtech B** −0,7 %. Rensat för hur mycket aktien brukar följa börsen ([[beta|beta]]) stack Lifco B ut mest, med en [[abnormal-return|bolagsspecifik rörelse]] på −1,0 %.",
    "explain": "En aktie kan röra sig av två skäl: hela marknaden rör sig, eller något händer i just det bolaget (en rapport, en order, en vinstvarning). Den bolagsspecifika delen är den intressanta för en kvant – det är den som kan få två annars likadana aktier att glida isär. Hög volym betyder att många handlade, vilket ofta tyder på ny information snarare än slump."
   },
   {
    "id": "sectors",
    "title": "Sektorer",
-   "text": "Bäst gick finans (+0,4 % i snitt) och sämst dagligvaror (−0,9 %). Spridningen mellan aktierna ([[dispersion|dispersion]]) var 0,49 %, högre än 0 % av dagarna det senaste året.",
+   "text": "Bäst gick informationsteknik (+0,6 % i snitt) och sämst finans (−0,2 %). Spridningen mellan aktierna ([[dispersion|dispersion]]) var 0,41 %, högre än 0 % av dagarna det senaste året.",
    "explain": "Bolag i samma bransch påverkas av samma saker – räntor för bankerna, världskonjunkturen för verkstadsbolagen. Därför rör de sig ofta i flock. När spridningen mellan aktierna är stor går marknaden \"isär\": det är just då par som brukar följas åt kan få tillfälliga avvikelser att handla på."
   },
   {
    "id": "trend",
    "title": "Veckan, månaden och året",
-   "text": "Senaste veckan har OMXS30 gått +3,0 %, senaste månaden +4,0 % och hittills i år +17,3 %.",
+   "text": "Senaste veckan har OMXS30 gått +2,3 %, senaste månaden +2,5 % och hittills i år +17,3 %.",
    "explain": "En enskild dag säger lite. Längre perioder visar trenden. Tänk på att aktier i snitt har stigit ungefär 7–9 % per år historiskt, men med stora svängningar på vägen."
   },
   {
    "id": "statarb",
    "title": "För stat arb-spanaren",
-   "text": "Par som är [[cointegration|samintegrerade]] på tre år och där avståndet nu är ovanligt stort: **Nibe B/Skanska B** z = 1,6; **Epiroc A/Industrivärden C** z = −1,5. Det är inte en köprekommendation – se [[multiple-testing|multipel testning]] innan du litar på ett enskilt par.",
+   "text": "Par som är [[cointegration|samintegrerade]] på tre år och där avståndet nu är ovanligt stort: **SKF B/Nordea** z = 1,6; **Nibe B/Skanska B** z = 1,6; **Epiroc A/Industrivärden C** z = −1,5. Det är inte en köprekommendation – se [[multiple-testing|multipel testning]] innan du litar på ett enskilt par.",
    "explain": "Ett z-värde på ±2 betyder att avståndet mellan två aktier som brukar följas åt är ovanligt stort. Pairs trading satsar på att det krymper igen. Klicka på ett par för att se hela analysen.",
    "pairs": [
     {
+     "y": "SKF-B.ST",
+     "x": "NDA-SE.ST",
+     "z": 1.59,
+     "p": 0.00869,
+     "hl": 16.23
+    },
+    {
      "y": "NIBE-B.ST",
      "x": "SKA-B.ST",
-     "z": 1.58,
-     "p": 0.02787,
-     "hl": 22.88
+     "z": 1.57,
+     "p": 0.03115,
+     "hl": 23.13
     },
     {
      "y": "EPI-A.ST",
      "x": "INDU-C.ST",
-     "z": -1.54,
-     "p": 0.01465,
-     "hl": 17.92
+     "z": -1.5,
+     "p": 0.01477,
+     "hl": 17.94
     }
    ]
   }

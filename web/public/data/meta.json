@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T22:28:17+00:00",
- "lastTradingDay": "2026-12-29",
+ "updatedAt": "2026-12-30T22:34:18+00:00",
+ "lastTradingDay": "2026-12-30",
  "firstDate": "2010-01-04",
  "universeAsOf": "2026-06-01",
  "benchmark": {
@@ -131,6 +131,12 @@
    "name": "Nibe B",
    "sector": "industri",
    "news": "\"Nibe\""
+  },
+  {
+   "ticker": "NDA-SE.ST",
+   "name": "Nordea",
+   "sector": "finans",
+   "news": "\"Nordea\""
   },
   {
    "ticker": "SAAB-B.ST",
