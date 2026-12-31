@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T23:35+01:00",
+ "generatedAt": "2026-12-31T23:19+01:00",
  "periods": {
   "day": {
    "label": "Dagen",
@@ -9,12 +9,12 @@
    "days": 1,
    "headline": "OMXS30 stod nästan still idag",
    "stats": {
-    "ret": 5.481405227603098e-05,
-    "z": 0.0054188979015372335,
+    "ret": 5.620437092512809e-05,
+    "z": 0.005556344313492345,
     "sigma": 0.010115350625167033,
     "up": 14,
     "total": 30,
-    "vol": 0.12230810371318562,
+    "vol": 0.12230794209749138,
     "volPct": 0.2761904761904762,
     "corr": 0.33657470288360886,
     "corrPct": 0.6538461538461539,
@@ -274,24 +274,24 @@
      "ticker": "SEK=X",
      "label": "USD/SEK",
      "desc": "kronor per dollar",
-     "level": 10.586799621582031,
-     "chg": 0.007999754471162746,
+     "level": 10.56266975402832,
+     "chg": 0.005702280122070746,
      "isRate": false
     },
     {
      "ticker": "EURSEK=X",
      "label": "EUR/SEK",
      "desc": "kronor per euro",
-     "level": 11.223799705505371,
-     "chg": 0.0012578459042207335,
+     "level": 11.223600387573242,
+     "chg": 0.0012400650591761764,
      "isRate": false
     },
     {
      "ticker": "BZ=F",
      "label": "Brentolja",
      "desc": "dollar per fat",
-     "level": 85.44000244140625,
-     "chg": -0.043974490146539535,
+     "level": 87.02999877929688,
+     "chg": -0.02618332656786959,
      "isRate": false
     },
     {
@@ -306,8 +306,8 @@
      "ticker": "GC=F",
      "label": "Guld",
      "desc": "dollar per uns",
-     "level": 3537.0,
-     "chg": -0.0076314324517433585,
+     "level": 3533.60009765625,
+     "chg": -0.008585335821455264,
      "isRate": false
     }
    ],
@@ -351,10 +351,10 @@
      "kind": "borsen"
     },
     {
-     "t": "2026-12-30T16:53+00:00",
-     "title": "Irankriget och AI präglade börsåret 2026 - OMXS30 steg 17,26 procent",
-     "source": "Börsvärlden",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDMta09ZZVVtYVM5a3ROMU8zZG16eWNxdDJ5TDlNa21JM2I5dm1HUWNhQk9VMjVsYkRUTjlUZi1BeXhGLTVTZkRaT1k5SzZPMUNSU3dpSWFrREhZMF9laVhnT2ZsbEJZMlliajdINmk3YlZ1Ml83anhtTVpVSVN4R082TWZ0Y3FIdlZFcU8yUW41b0oxZzlqdUhpTHNhZGM?oc=5",
+     "t": "2026-12-30T17:07+00:00",
+     "title": "Börsåret slutar på plus 17% för storbolagen",
+     "source": "Affärsvärlden",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR1pwbWkyelpPYk9sUzMxWHVhR0M3M2hnVDNmdHlwTWg5S1JaMzhyTVZqSm5NUXYxR005N3ZIMHJpQ0MzZ1NkOFZYb25MMmo0aTI0ZS1fRVV0UXdlQXhMZ3NncFZGR1pqMzByU3V3bzhwOFZoU2dUQUE4NlhxZFVjUjZxclotQQ?oc=5",
      "kind": "borsen"
     }
    ],
@@ -371,7 +371,7 @@
      "bullets": [
       "**Största bidragen till indexet** kom från Hexagon B (+0,7 %), Ericsson B (+0,5 %), Sandvik (+0,4 %). De tre flyttade index ungefär 0,04 procentenheter av totalt 0,01. Stora bolag väger tyngst i indexet.",
       "**Sektorer:** bäst gick informationsteknik (+0,6 %), sämst industri (−0,2 %).",
-      "**Omvärlden** samma period: S&P 500 −0,3 % (gårdagens handel i USA), Euro Stoxx 50 +0,2 %, dollarn steg 0,8 % mot kronan (svagare krona), oljan −4,4 %, USA:s 10-årsränta +3 punkter.",
+      "**Omvärlden** samma period: S&P 500 −0,3 % (gårdagens handel i USA), Euro Stoxx 50 +0,2 %, dollarn steg 0,6 % mot kronan (svagare krona), oljan −2,6 %, USA:s 10-årsränta +3 punkter.",
       "**Teman i nyheterna:** räntor och inflation, geopolitik."
      ],
      "explain": "Börsen rör sig av många skäl samtidigt, och ingen vet exakt varför. Här visas det som syns i datan: vilka bolag som flyttade index mest, vilka branscher som drog och vad som hände i omvärlden. Nyheter visas som \"i nyheterna\" – att två saker händer samtidigt betyder inte att den ena orsakade den andra."
@@ -391,7 +391,7 @@
       "**Lugnt:** svängningarna är mindre än vanligt (12 % per år), vilket gör det lättare att sitta still.",
       "**Nära toppen:** index är bara 0,0 % från sin högsta nivå det senaste året.",
       "**Svagare krona:** exportbolagens intäkter i dollar och euro blir fler kronor, vilket lyfter vinsterna räknat i SEK.",
-      "**Billigare olja** (−4,4 %): lägre kostnader för industri och transporter, och mindre tryck på inflationen."
+      "**Lugn i USA:** VIX står på 15,6 – låg förväntad oro."
      ],
      "explain": "Ljuspunkter i datan. Precis som riskerna säger de något om läget just nu, inte om vad som händer i morgon."
     },
@@ -417,12 +417,12 @@
    "days": 5,
    "headline": "OMXS30 steg 2,3 % den här veckan – råvaror & material ledde",
    "stats": {
-    "ret": 0.023367660458118777,
-    "z": 1.0331164819830383,
+    "ret": 0.023369083187276596,
+    "z": 1.0331793828003868,
     "sigma": 0.022618611614118482,
     "up": 29,
     "total": 30,
-    "vol": 0.12230810371318562,
+    "vol": 0.12230794209749138,
     "volPct": 0.2761904761904762,
     "corr": 0.33657470288360886,
     "corrPct": 0.6538461538461539,
@@ -682,24 +682,24 @@
      "ticker": "SEK=X",
      "label": "USD/SEK",
      "desc": "kronor per dollar",
-     "level": 10.586799621582031,
-     "chg": 0.005087700888493751,
+     "level": 10.56266975402832,
+     "chg": 0.0027968638112658706,
      "isRate": false
     },
     {
      "ticker": "EURSEK=X",
      "label": "EUR/SEK",
      "desc": "kronor per euro",
-     "level": 11.223799705505371,
-     "chg": -0.0023466752114363887,
+     "level": 11.223600387573242,
+     "chg": -0.0023643920455653777,
      "isRate": false
     },
     {
      "ticker": "BZ=F",
      "label": "Brentolja",
      "desc": "dollar per fat",
-     "level": 85.44000244140625,
-     "chg": -0.057057699306037435,
+     "level": 87.02999877929688,
+     "chg": -0.0395100078020052,
      "isRate": false
     },
     {
@@ -714,8 +714,8 @@
      "ticker": "GC=F",
      "label": "Guld",
      "desc": "dollar per uns",
-     "level": 3537.0,
-     "chg": -0.02720094199512968,
+     "level": 3533.60009765625,
+     "chg": -0.028136034389053544,
      "isRate": false
     }
    ],
@@ -759,10 +759,10 @@
      "kind": "borsen"
     },
     {
-     "t": "2026-12-30T16:53+00:00",
-     "title": "Irankriget och AI präglade börsåret 2026 - OMXS30 steg 17,26 procent",
-     "source": "Börsvärlden",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDMta09ZZVVtYVM5a3ROMU8zZG16eWNxdDJ5TDlNa21JM2I5dm1HUWNhQk9VMjVsYkRUTjlUZi1BeXhGLTVTZkRaT1k5SzZPMUNSU3dpSWFrREhZMF9laVhnT2ZsbEJZMlliajdINmk3YlZ1Ml83anhtTVpVSVN4R082TWZ0Y3FIdlZFcU8yUW41b0oxZzlqdUhpTHNhZGM?oc=5",
+     "t": "2026-12-30T17:07+00:00",
+     "title": "Börsåret slutar på plus 17% för storbolagen",
+     "source": "Affärsvärlden",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR1pwbWkyelpPYk9sUzMxWHVhR0M3M2hnVDNmdHlwTWg5S1JaMzhyTVZqSm5NUXYxR005N3ZIMHJpQ0MzZ1NkOFZYb25MMmo0aTI0ZS1fRVV0UXdlQXhMZ3NncFZGR1pqMzByU3V3bzhwOFZoU2dUQUE4NlhxZFVjUjZxclotQQ?oc=5",
      "kind": "borsen"
     }
    ],
@@ -779,9 +779,9 @@
      "bullets": [
       "**Största bidragen till indexet** kom från AstraZeneca (+1,8 %), ABB (+2,0 %), Volvo B (+3,9 %). De tre flyttade index ungefär 0,82 procentenheter av totalt 2,34. Stora bolag väger tyngst i indexet.",
       "**Sektorer:** bäst gick råvaror & material (+2,6 %), sämst dagligvaror (+1,4 %).",
-      "**Omvärlden** samma period: S&P 500 −0,2 %, Euro Stoxx 50 +2,5 %, dollarn steg 0,5 % mot kronan (svagare krona), oljan −5,7 %, USA:s 10-årsränta +5 punkter.",
+      "**Omvärlden** samma period: S&P 500 −0,2 %, Euro Stoxx 50 +2,5 %, dollarn steg 0,3 % mot kronan (svagare krona), oljan −4,0 %, USA:s 10-årsränta +5 punkter.",
       "**Teman i nyheterna:** räntor och inflation, AI och teknik, geopolitik.",
-      "Saab B (+4,8 %) – i nyheterna under perioden: ”Saab avslutar året på rekordnivå: ”Genombrottsår globalt”” (DI).",
+      "Saab B (+4,8 %) – i nyheterna under perioden: ”Saab avslutar året på rekordnivå: ”Genombrottsår globalt”” (Dagens industri).",
       "Swedbank A (+4,1 %) – i nyheterna under perioden: ”Swedbank Robur minskar innehav i Sandvik” (EFN)."
      ],
      "explain": "Börsen rör sig av många skäl samtidigt, och ingen vet exakt varför. Här visas det som syns i datan: vilka bolag som flyttade index mest, vilka branscher som drog och vad som hände i omvärlden. Nyheter visas som \"i nyheterna\" – att två saker händer samtidigt betyder inte att den ena orsakade den andra."
@@ -826,12 +826,12 @@
    "days": 21,
    "headline": "OMXS30 steg 2,5 % den senaste månaden – industri ledde",
    "stats": {
-    "ret": 0.02517380424399529,
-    "z": 0.5430730633964369,
+    "ret": 0.025175229484130757,
+    "z": 0.543103810021736,
     "sigma": 0.046354359920846806,
     "up": 19,
     "total": 30,
-    "vol": 0.12230810371318562,
+    "vol": 0.12230794209749138,
     "volPct": 0.2761904761904762,
     "corr": 0.33657470288360886,
     "corrPct": 0.6538461538461539,
@@ -1091,24 +1091,24 @@
      "ticker": "SEK=X",
      "label": "USD/SEK",
      "desc": "kronor per dollar",
-     "level": 10.586799621582031,
-     "chg": 0.037153829365494495,
+     "level": 10.56266975402832,
+     "chg": 0.0347899058541441,
      "isRate": false
     },
     {
      "ticker": "EURSEK=X",
      "label": "EUR/SEK",
      "desc": "kronor per euro",
-     "level": 11.223799705505371,
-     "chg": 0.0023218867657137654,
+     "level": 11.223600387573242,
+     "chg": 0.002304087024891599,
      "isRate": false
     },
     {
      "ticker": "BZ=F",
      "label": "Brentolja",
      "desc": "dollar per fat",
-     "level": 85.44000244140625,
-     "chg": -0.10477786823338908,
+     "level": 87.02999877929688,
+     "chg": -0.08811822555508164,
      "isRate": false
     },
     {
@@ -1123,8 +1123,8 @@
      "ticker": "GC=F",
      "label": "Guld",
      "desc": "dollar per uns",
-     "level": 3537.0,
-     "chg": -0.028189937054436287,
+     "level": 3533.60009765625,
+     "chg": -0.02912407878773815,
      "isRate": false
     }
    ],
@@ -1168,10 +1168,10 @@
      "kind": "borsen"
     },
     {
-     "t": "2026-12-30T16:53+00:00",
-     "title": "Irankriget och AI präglade börsåret 2026 - OMXS30 steg 17,26 procent",
-     "source": "Börsvärlden",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDMta09ZZVVtYVM5a3ROMU8zZG16eWNxdDJ5TDlNa21JM2I5dm1HUWNhQk9VMjVsYkRUTjlUZi1BeXhGLTVTZkRaT1k5SzZPMUNSU3dpSWFrREhZMF9laVhnT2ZsbEJZMlliajdINmk3YlZ1Ml83anhtTVpVSVN4R082TWZ0Y3FIdlZFcU8yUW41b0oxZzlqdUhpTHNhZGM?oc=5",
+     "t": "2026-12-30T17:07+00:00",
+     "title": "Börsåret slutar på plus 17% för storbolagen",
+     "source": "Affärsvärlden",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR1pwbWkyelpPYk9sUzMxWHVhR0M3M2hnVDNmdHlwTWg5S1JaMzhyTVZqSm5NUXYxR005N3ZIMHJpQ0MzZ1NkOFZYb25MMmo0aTI0ZS1fRVV0UXdlQXhMZ3NncFZGR1pqMzByU3V3bzhwOFZoU2dUQUE4NlhxZFVjUjZxclotQQ?oc=5",
      "kind": "borsen"
     }
    ],
@@ -1189,9 +1189,9 @@
       "**Största bidragen till indexet** kom från ABB (+6,1 %), Saab B (+19,8 %), Volvo B (+6,4 %). De tre flyttade index ungefär 1,63 procentenheter av totalt 2,52. Stora bolag väger tyngst i indexet.",
       "**Sektorer:** bäst gick industri (+6,4 %), sämst råvaror & material (−5,9 %).",
       "**Riskaptit:** konjunkturkänsliga sektorer (industri, råvaror, banker) gick sämre än defensiva (hälsovård, dagligvaror, telekom) med 1,6 procentenheter. Det mönstret brukar betyda att investerarna söker trygghet.",
-      "**Omvärlden** samma period: S&P 500 +0,5 %, Euro Stoxx 50 +3,6 %, dollarn steg 3,7 % mot kronan (svagare krona), oljan −10,5 %, USA:s 10-årsränta +12 punkter.",
+      "**Omvärlden** samma period: S&P 500 +0,5 %, Euro Stoxx 50 +3,6 %, dollarn steg 3,5 % mot kronan (svagare krona), oljan −8,8 %, USA:s 10-årsränta +12 punkter.",
       "**Teman i nyheterna:** räntor och inflation, AI och teknik, olja och energi.",
-      "Saab B (+19,8 %) – i nyheterna under perioden: ”Saab avslutar året på rekordnivå: ”Genombrottsår globalt”” (DI).",
+      "Saab B (+19,8 %) – i nyheterna under perioden: ”Saab avslutar året på rekordnivå: ”Genombrottsår globalt”” (Dagens industri).",
       "Lifco B (+8,7 %) – i nyheterna under perioden: ”Ravelli är Lifcos 16:e nyförvärv i år” (Placera.se)."
      ],
      "explain": "Börsen rör sig av många skäl samtidigt, och ingen vet exakt varför. Här visas det som syns i datan: vilka bolag som flyttade index mest, vilka branscher som drog och vad som hände i omvärlden. Nyheter visas som \"i nyheterna\" – att två saker händer samtidigt betyder inte att den ena orsakade den andra."
@@ -1211,7 +1211,7 @@
       "**Lugnt:** svängningarna är mindre än vanligt (12 % per år), vilket gör det lättare att sitta still.",
       "**Nära toppen:** index är bara 0,0 % från sin högsta nivå det senaste året.",
       "**Svagare krona:** exportbolagens intäkter i dollar och euro blir fler kronor, vilket lyfter vinsterna räknat i SEK.",
-      "**Billigare olja** (−10,5 %): lägre kostnader för industri och transporter, och mindre tryck på inflationen."
+      "**Billigare olja** (−8,8 %): lägre kostnader för industri och transporter, och mindre tryck på inflationen."
      ],
      "explain": "Ljuspunkter i datan. Precis som riskerna säger de något om läget just nu, inte om vad som händer i morgon."
     },
