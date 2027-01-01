@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-31T23:19+01:00",
+ "generatedAt": "2027-01-01T23:31+01:00",
  "headline": "Stockholmsbörsen stod nästan still (+0,0 %)",
  "index": {
   "level": 3380.71,
@@ -12,9 +12,9 @@
   "sd": 0.010409036999956685
  },
  "breadth": {
-  "up": 14,
+  "up": 13,
   "down": 14,
-  "total": 30
+  "total": 29
  },
  "sectors": [
   {
@@ -33,13 +33,13 @@
    "n": 2
   },
   {
-   "name": "Råvaror & material",
-   "ret": 0.0007916705804387192,
-   "n": 2
+   "name": "Sällanköpsvaror",
+   "ret": 0.000867490782910485,
+   "n": 1
   },
   {
-   "name": "Sällanköpsvaror",
-   "ret": 0.0005772585946699493,
+   "name": "Råvaror & material",
+   "ret": 0.0007916705804387192,
    "n": 2
   },
   {
@@ -59,7 +59,7 @@
   }
  ],
  "dispersion": {
-  "today": 0.00412514750342575,
+  "today": 0.004196374687822489,
   "percentile": 0.0
  },
  "movers": [
@@ -90,10 +90,10 @@
    "name": "Telia",
    "sector": "Telekom & kommunikation",
    "ret": 0.0048652694610780145,
-   "abn": 0.004863582020904219,
-   "beta": 0.030023290822756087,
+   "abn": 0.004863582344806699,
+   "beta": 0.030017527881657353,
    "volRatio": 0.7830788849378291,
-   "sigma": 0.374907875245211,
+   "sigma": 0.37490841364659416,
    "news": null
   },
   {
@@ -215,35 +215,19 @@
    "name": "SKF B",
    "sector": "Industri",
    "ret": 0.00036205648081111264,
-   "abn": 0.00028696329555546514,
-   "beta": 1.3360737611614208,
+   "abn": 0.00028696338038980694,
+   "beta": 1.3360722517709516,
    "volRatio": 0.5445294299743085,
-   "sigma": 0.019457680682535297,
+   "sigma": 0.019457692665343855,
    "news": null
-  },
-  {
-   "ticker": "HM-B.ST",
-   "name": "H&M B",
-   "sector": "Sällanköpsvaror",
-   "ret": 0.0002870264064294137,
-   "abn": 0.00025164876931436605,
-   "beta": 0.6294463674751464,
-   "volRatio": 0.6774074737988208,
-   "sigma": 0.01962258906895251,
-   "news": {
-    "t": "2026-12-30T06:18+00:00",
-    "title": "H&M-ägarens lyxhem efter fasankonflikten",
-    "source": "Expressen",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHVhdDdCUV9CNE5iS21yMG1sQVZ2TlEtNTNQZUhKRG9kVVBLLXp2dUdfR3B6V0oyQXZkeUhEbE4teU5QNE91dzluZV96ZkdmSi1HUWpyNmY0Z3pKMGZsREdpUWE4NkNaeUNXaHVrNU45cXJsSzB2aTNXdm53aWp1anl3?oc=5"
-   }
   },
   {
    "ticker": "EPI-A.ST",
    "name": "Epiroc A",
    "sector": "Industri",
    "ret": 0.0,
-   "abn": -8.609879508886958e-05,
-   "beta": 1.531887888284791,
+   "abn": -8.609875549433667e-05,
+   "beta": 1.531887183810526,
    "volRatio": 0.5223334512413983,
    "sigma": 0.0,
    "news": null
@@ -273,12 +257,7 @@
    "beta": 0.11761033235151049,
    "volRatio": 0.5231979887668218,
    "sigma": -0.0224728086719124,
-   "news": {
-    "t": "2026-12-30T14:57+00:00",
-    "title": "Hacksaw, Handelsbanken, Tele2: här är högutdelarna 2027 enligt analytikerna",
-    "source": "Finanstid",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IR3duaTZrbldmcnZxN1ZWTXlTMnZTZFlWbEpmc3VESkFJWUw0eXEtTVlDRWYxMGlzRUNXaVZIQTlhTmI1V0VpU3M3YUdJQTJpNktaMllmU2ppTzJ6WnNmVjZnZHl5TnA5Z3IzSkNfTHBfMnM?oc=5"
-   }
+   "news": null
   },
   {
    "ticker": "SHB-A.ST",
@@ -290,10 +269,10 @@
    "volRatio": 0.674823767240774,
    "sigma": -0.08537076804844658,
    "news": {
-    "t": "2026-12-30T14:57+00:00",
-    "title": "Hacksaw, Handelsbanken, Tele2: här är högutdelarna 2027 enligt analytikerna",
-    "source": "Finanstid",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IR3duaTZrbldmcnZxN1ZWTXlTMnZTZFlWbEpmc3VESkFJWUw0eXEtTVlDRWYxMGlzRUNXaVZIQTlhTmI1V0VpU3M3YUdJQTJpNktaMllmU2ppTzJ6WnNmVjZnZHl5TnA5Z3IzSkNfTHBfMnM?oc=5"
+    "t": "2026-12-30T14:01+00:00",
+    "title": "Investor årets mest köpta bland Handelsbankens privatsparare",
+    "source": "Placera.se",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVY3ZnU1NU5PcDIyWWVKbEM0Ny1RX29jdUU0dDI3MmpVc1VxbTJvM1JWaGxtVGM3SzFXU05IaXA2NUVxbElhUGdJdG1IQktBZThSSkF6SkhtODB0YVdMSjRBcmY5YUhtMHFwcFdmN0g0Q285YjZWVTN0TWJtbGdDTGV2TENjSGh6dWZmWUlJX2dXOUJJYmladzFGZWxLTFE3U215bA?oc=5"
    }
   },
   {
@@ -305,17 +284,22 @@
    "beta": 0.7361784559200452,
    "volRatio": 0.4265568887190253,
    "sigma": -0.08515761231057264,
-   "news": null
+   "news": {
+    "t": "2026-12-30T16:29+00:00",
+    "title": "Nordea aktie (NDA SE)",
+    "source": "Dagens industri",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EdHEwZVdzZ2JCTEVDa3dzZ2N0M0M1TW1iN1VVZGVYbXh1OV9ZcXI4UWh1RjUzWXNTcElkMmRWUllGdGhKS2FFajdWaXI2dWIzbkZnbQ?oc=5"
+   }
   },
   {
    "ticker": "AZN.ST",
    "name": "AstraZeneca",
    "sector": "Hälsovård",
    "ret": -0.0013386880856760541,
-   "abn": -0.0013523725478949986,
-   "beta": 0.24347683273911422,
+   "abn": -0.0013523725416427286,
+   "beta": 0.2434767214974094,
    "volRatio": 0.8756732264740286,
-   "sigma": -0.07985459077564676,
+   "sigma": -0.07985459374758602,
    "news": null
   },
   {
@@ -323,10 +307,10 @@
    "name": "Saab B",
    "sector": "Industri",
    "ret": -0.0014259787399533153,
-   "abn": -0.0014654446940746582,
-   "beta": 0.7021865643495409,
+   "abn": -0.0014654446949967745,
+   "beta": 0.7021865807560276,
    "volRatio": 0.5218365624826892,
-   "sigma": -0.058230368545618694,
+   "sigma": -0.05823037484416128,
    "news": {
     "t": "2026-12-30T15:04+00:00",
     "title": "Saab avslutar året på rekordnivå: ”Genombrottsår globalt”",
@@ -339,10 +323,10 @@
    "name": "Investor B",
    "sector": "Finans",
    "ret": -0.0015226048254860514,
-   "abn": -0.001576351186805499,
-   "beta": 0.9562665756199832,
+   "abn": -0.001576351154328648,
+   "beta": 0.9562659977850171,
    "volRatio": 0.7357766927919825,
-   "sigma": -0.1383680284529849,
+   "sigma": -0.13836812200029297,
    "news": {
     "t": "2026-12-30T10:50+00:00",
     "title": "Investor-tricket som ger fler aktier för samma pengar",
@@ -443,7 +427,7 @@
   {
    "id": "day",
    "title": "Dagen i korthet",
-   "text": "[[index|OMXS30]] stod nästan still (+0,0 %) och stängde på 3380,7 punkter onsdag 30 december. 14 av 30 aktier gick upp och 14 ner. En vanlig dag rör sig index ungefär ±1,0 %, så dagens rörelse var 0,0 [[sigma-move|standardavvikelser]] – en helt normal dag.",
+   "text": "[[index|OMXS30]] stod nästan still (+0,0 %) och stängde på 3380,7 punkter onsdag 30 december. 13 av 29 aktier gick upp och 14 ner. En vanlig dag rör sig index ungefär ±1,0 %, så dagens rörelse var 0,0 [[sigma-move|standardavvikelser]] – en helt normal dag.",
    "explain": "OMXS30 är ett mått på hur de 30 största och mest handlade bolagen på Stockholmsbörsen gick tillsammans. Att jämföra dagens rörelse med en \"vanlig dag\" är ett sätt att avgöra om något speciellt hände, eller om det bara var vardagligt brus. Under 1 standardavvikelse händer ungefär två dagar av tre."
   },
   {
@@ -455,7 +439,7 @@
   {
    "id": "sectors",
    "title": "Sektorer",
-   "text": "Bäst gick informationsteknik (+0,6 % i snitt) och sämst finans (−0,2 %). Spridningen mellan aktierna ([[dispersion|dispersion]]) var 0,41 %, högre än 0 % av dagarna det senaste året.",
+   "text": "Bäst gick informationsteknik (+0,6 % i snitt) och sämst finans (−0,2 %). Spridningen mellan aktierna ([[dispersion|dispersion]]) var 0,42 %, högre än 0 % av dagarna det senaste året.",
    "explain": "Bolag i samma bransch påverkas av samma saker – räntor för bankerna, världskonjunkturen för verkstadsbolagen. Därför rör de sig ofta i flock. När spridningen mellan aktierna är stor går marknaden \"isär\": det är just då par som brukar följas åt kan få tillfälliga avvikelser att handla på."
   },
   {
